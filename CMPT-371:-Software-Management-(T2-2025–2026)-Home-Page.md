@@ -1,4 +1,5 @@
-# CMPT 371: Software Management (T2 2025–2026)
+# Overview
+
 
 <details open>
 <summary><strong>General Overview</strong></summary>
@@ -9,6 +10,7 @@ This repo contains all artifacts for the CMPT 371 team project.
 </details>
 
 ---
+# Team Members
 
 <details>
 <summary><strong>Current Team Roles & Accountability</strong></summary>
@@ -37,6 +39,7 @@ This repo contains all artifacts for the CMPT 371 team project.
 </details>
 
 ---
+# Deliverables
 
 <details>
 <summary><strong>Deliverable Status</strong></summary>
@@ -107,6 +110,8 @@ This repo contains all artifacts for the CMPT 371 team project.
 </details>
 
 ---
+
+# Requirements, Policies and Important Links
 
 <details>
 <summary><strong>Team Requirements (All IDs)</strong></summary>
