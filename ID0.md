@@ -7,6 +7,11 @@
 
 [Roles_Responsibilities_Deliverable_0 .pdf](https://github.com/user-attachments/files/24798962/Roles_Responsibilities_Deliverable_0.pdf)
 
+# Risk Document
+
+[Risk Document.pdf](https://github.com/user-attachments/files/24807459/Risk.Document.pdf)
+
+
 # Activity Log
 
 [Activity_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24807388/Activity_Log_Deliverable_0.pdf)
