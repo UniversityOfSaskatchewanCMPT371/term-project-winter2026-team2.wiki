@@ -10,7 +10,7 @@
 
 <details>
 
-<summary>ID0 - Introduction Presentation (Jan 22, 0%)</summary>
+<summary>ID0 - Infrastructure Presentation (Jan 22, 0%)</summary>
 
 </details>
 
