@@ -10,7 +10,7 @@
 
 <details>
 
-<summary>ID0 - Introduction Presentation(Jan 22, 0%)</summary>
+<summary>ID0 - Introduction Presentation (Jan 22, 0%)</summary>
 
 </details>
 
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-<summary>ID5 + Post-Mortem (Apr 7, 15%)</summary>
+<summary>ID5 + Post-Mortem - (Apr 7, 15%)</summary>
 
 </details>
 
