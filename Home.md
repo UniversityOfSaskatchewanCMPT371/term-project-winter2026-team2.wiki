@@ -1,117 +1,187 @@
-# CMPT 371: Software Management (T2 2025-2026)
-
+# CMPT 371: Software Management (T2 2025–2026)
 
 <details open>
+<summary><strong>General Overview</strong></summary>
 
-<summary>General Overview</summary>
+This repo contains all artifacts for the CMPT 371 team project.
 
-
+**All graded deliverables are submitted as frozen PDFs**, linked from this wiki.
 </details>
 
-<details>
-
-<summary>ID0 - Infrastructure Presentation (Jan 22, 0%)</summary>
-
-</details>
+---
 
 <details>
+<summary><strong>Current Team Roles & Accountability</strong></summary>
 
-<summary>ID1 - (Feb 1, 7%)</summary>
+- **Development Team**
+    - **Lead:** Connor Hamelin
+    - **Member:** Reynan Jr. Castro
+    - **Member:** Charles Gamboa
+    - **Member:** Joseph Obeng
+    - **Member:** Purity Ochang
+    - **Member:** Derek Wassill
 
-<details>
+- **Test Team**
+    - **Lead:** Leif Benson  
+    - **Member:** Antoinette Rubia  
+    - **Member:** John Thoms  
+    - **Member:** Anish Bhagat  
+    - **Member:** Logan Fossenier  
+  
+- **Risk Manager:** Logan Fossenier
+- **Build Master:** Purity Ochang
+- **Project Manager:** Logan Loopkey  
+  
 
-<summary>ID1 - Presentation (Feb 5, 0%)</summary>
-
-</details>
-
-</details>
-
-<details>
-
-<summary>ID2 - (Feb 25, 7%)</summary>
-
-</details>
-
-<details>
-
-<summary>ID3 - (Mar 8, 7%)</summary>
-
-</details>
-
-<details>
-
-<summary>ID4 - (Mar 22, 7%)</summary>
-
-</details>
-
-<details>
-<summary>ID5 + Post-Mortem - (Apr 7, 15%)</summary>
-
-</details>
-
-<details>
-<summary>Team Requirements (All IDs)</summary>
-
-**Core Process (Every Deliverable):**
-- Gitflow + no squash merges
-- 3+ unit tests per code + peer review
-- GitHub Actions CI (all test levels)
-- Code coverage framework
-- Feature freeze 3 days early (-5% per violation)
-- Dev/test teams swap each ID
-
-</details>
-
-<details>
-<summary>Submission Requirements</summary>
-
-**Deliverable Submission Rules**
-- **Single URL** pointing to all deliverable artifacts (repo, Google Drive, OneDrive)
-- **PDF format only** (frozen state, no Google Docs/Office 365 docs)  
-- **Share access** with instructor AND TA
-- **Consolidated team docs** (one requirements doc, one test plan, etc. - no individual student reports)
-- **Tag repo** for each deliverable (ID1, ID2, ID3, ID4, ID5)
-- **Main/master branch only** (marking ignores other branches)
-- **Indicate changes** from previous deliverables in updated docs
-- **Activity logs** required (per person est/actual hours + team totals)
-- **CI must work** for ID1-5 marking
-
-**Full Syllabus:** [PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
-
-</details>
-
-<details>
-<summary>Policies</summary>
-
-**Key Policies**
-- **GenAI:** Only MS Copilot (class account), document all use  
-- **Reviews:** 1 peer review + 1 formal inspection per ID  
-- **
-- **Submission:** Single URL → PDFs (share with instructor+TA) 
-
-**Full Syllabus:** [PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
-
-</details>
-
-<details>
-<summary>Important Syllabus Links</summary>
-
-**Planning & Process:**
-- Planning Poker: https://planningpokeronline.com 
-- Backlog Grooming: https://www.productplan.com/glossary/backlog-grooming/
-- Agile Retrospectives: https://www.teamretro.com/retrospectives/agile-retrospective
-
-**Testing & CI:**
-- Test-Driven PR Review: https://hackernoon.com/test-driven-code-review-3f05f6cee400
-- E2E Testing Guide: https://www.rainforestqa.com/blog/when-to-run-e2e-tests
-- Smoke Testing: https://medium.com/caselab/smoke-testing-how-to-deal-with-8cc0a2f2cee5
-- GitHub Actions Scheduling: https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs
-
-**Project Setup:**
-- Choose License: https://choosealicense.com
 
 </details>
 
 ---
 
+<details>
+<summary><strong>Deliverable Status</strong></summary>
+
+- **ID0:** In Progress
+- **ID1:** Planning (requirements + initial design)
+- **ID2:** TBD
+- **ID3:** TBD
+- **ID4:** TBD
+- **ID5 + Post-Mortem:** TBD
+</details>
+
+---
+
+<details>
+<summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
+
+- Infrastructure setup, tooling, and workflow confirmation
+</details>
+
+---
+
+<details>
+<summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
+
+- [ID1 Deliverable hand in page here?](ID1)
+- Requirements specification
+- Initial architecture and planning artifacts
+
+<details>
+<summary>ID1 – Presentation (Feb 5, 0%)</summary>
+
+- [ID1 Presentation Notes](ID1-Presentation)
+</details>
+</details>
+
+---
+
+<details>
+<summary><strong>ID2 – Increment 2 (Feb 25, 7%)</strong></summary>
+
+- [ID2 Deliverable Overview](ID2)
+</details>
+
+---
+
+<details>
+<summary><strong>ID3 – Increment 3 (Mar 8, 7%)</strong></summary>
+
+- [ID3 Deliverable Overview](ID3)
+</details>
+
+---
+
+<details>
+<summary><strong>ID4 – Increment 4 (Mar 22, 7%)</strong></summary>
+
+- [ID4 Deliverable Overview](ID4)
+</details>
+
+---
+
+<details>
+<summary><strong>ID5 + Post-Mortem (Apr 7, 15%)</strong></summary>
+
+- [ID5 Deliverable Overview](ID5)
+- [Post-Mortem](Post-Mortem)
+</details>
+
+---
+
+<details>
+<summary><strong>Team Requirements (All IDs)</strong></summary>
+
+**Core Process (Required for Every Deliverable):**
+- Gitflow workflow (no squash merges)
+- Minimum **3 unit tests per code contribution**
+- Peer review for all PRs
+- GitHub Actions CI enabled for all test levels
+- Code coverage framework in place
+- **Feature freeze 3 days before due date** (−5% per violation)
+- Development and testing teams swap roles each ID
+</details>
+
+---
+
+<details>
+<summary><strong>Submission Requirements</strong></summary>
+
+**Deliverable Submission Rules**
+- **Single URL** pointing to all deliverable artifacts (GitHub repo, Google Drive, or OneDrive)
+- **PDF format only** (frozen state — no Google Docs / Office 365)
+- Share access with **instructor AND TA**
+- **Consolidated team documents**  
+  (one requirements doc, one test plan, etc. — no individual reports)
+- **Tag the repository** for each deliverable (`ID1`, `ID2`, `ID3`, `ID4`, `ID5`)
+- **Main / master branch only**  
+  (grading ignores other branches)
+- **Indicate changes** from previous deliverables in updated documents
+- **Activity logs required**  
+  (per-person estimated vs actual hours + team totals)
+- **CI must pass** for IDs 1–5 at marking time
+
+Each deliverable PDF includes a **“Changes Since Previous ID”** section.
+
+**Full Syllabus:**  
+[CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
+</details>
+
+---
+
+<details>
+<summary><strong>Policies</strong></summary>
+
+**Key Policies**
+- **GenAI:** Only MS Copilot (class account); all usage must be documented
+- **Reviews:** Minimum **1 peer review + 1 formal inspection per ID**
+- **Submission:** Single URL → PDFs only (shared with instructor + TA)
+
+**Full Syllabus:**  
+[CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
+</details>
+
+---
+
+<details>
+<summary><strong>Important Syllabus Links</strong></summary>
+
+**Planning & Process**
+- Planning Poker: https://planningpokeronline.com  
+- Backlog Grooming: https://www.productplan.com/glossary/backlog-grooming/  
+- Agile Retrospectives: https://www.teamretro.com/retrospectives/agile-retrospective  
+
+**Testing & CI**
+- Test-Driven PR Review: https://hackernoon.com/test-driven-code-review-3f05f6cee400  
+- E2E Testing Guide: https://www.rainforestqa.com/blog/when-to-run-e2e-tests  
+- Smoke Testing: https://medium.com/caselab/smoke-testing-how-to-deal-with-8cc0a2f2cee5  
+- GitHub Actions Scheduling:  
+  https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs  
+
+**Project Setup**
+- Choose a License: https://choosealicense.com
+</details>
+
+---
+
 *Last updated: Jan 21, 2026*
+
