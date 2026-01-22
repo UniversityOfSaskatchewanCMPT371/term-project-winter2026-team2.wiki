@@ -9,6 +9,9 @@
 
 # Activity Log
 
+[Activity_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24807388/Activity_Log_Deliverable_0.pdf)
+
+
 # AI Use Log
 
 [AI Use Log.pdf](https://github.com/user-attachments/files/24798477/AI.Use.Log.pdf)
