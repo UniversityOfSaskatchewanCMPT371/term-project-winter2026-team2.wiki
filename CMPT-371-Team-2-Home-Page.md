@@ -56,7 +56,7 @@ This repo contains all artifacts for the CMPT 371 team project.
 
 <details>
 <summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
-
+- [ID0 Deliverable hand in page practice](ID0)
 - Infrastructure setup, tooling, and workflow confirmation
 </details>
 
