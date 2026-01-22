@@ -1,4 +1,7 @@
-# Practicing hand in
+# Slide Deck Hand-in
+
+[Deliverable_0_Slide_Deck.pdf](https://github.com/user-attachments/files/24807310/Deliverable_0_Slide_Deck.pdf)
+
 
 # Current Roles and Responsibilities
 
