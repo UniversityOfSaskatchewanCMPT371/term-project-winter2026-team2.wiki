@@ -10,13 +10,19 @@
 
 <details>
 
-<summary>ID0 - Infrastructure (Jan 22, 0%)</summary>
+<summary>ID0 - Introduction Presentation(Jan 22, 0%)</summary>
 
 </details>
 
 <details>
 
-<summary>ID1 - Architecture + Prototypes (Feb 1, 7%)</summary>
+<summary>ID1 - (Feb 1, 7%)</summary>
+
+<details>
+
+<summary>ID1 - Presentation (Feb 5, 0%)</summary>
+
+</details>
 
 </details>
 
