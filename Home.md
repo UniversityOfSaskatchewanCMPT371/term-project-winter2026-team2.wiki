@@ -72,6 +72,7 @@
 
 **Full Syllabus:** [PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
 
+</details>
 
 <details>
 <summary>Policies</summary>
