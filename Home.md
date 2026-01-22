@@ -28,19 +28,19 @@
 
 <details>
 
-<summary>ID2 - Working System (Feb 25, 7%)</summary>
+<summary>ID2 - (Feb 25, 7%)</summary>
 
 </details>
 
 <details>
 
-<summary>ID3 - Feature Expansion (Mar 8, 7%)</summary>
+<summary>ID3 - (Mar 8, 7%)</summary>
 
 </details>
 
 <details>
 
-<summary>ID4 - Further Features (Mar 22, 7%)</summary>
+<summary>ID4 - (Mar 22, 7%)</summary>
 
 </details>
 
