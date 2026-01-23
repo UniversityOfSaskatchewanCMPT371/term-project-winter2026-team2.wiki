@@ -12,7 +12,10 @@
 [Risk Document.pdf](https://github.com/user-attachments/files/24807459/Risk.Document.pdf)
 
 
-# Activity Log
+# Group Logs
+
+[Meeting_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24812514/Meeting_Log_Deliverable_0.pdf)
+
 
 [Activity_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24807388/Activity_Log_Deliverable_0.pdf)
 
