@@ -4,7 +4,7 @@
 <details open>
 <summary><strong>General Overview</strong></summary>
 
-This repo contains all artifacts for the CMPT 371 team project.
+Our groups repo containing all artifacts for our CMPT 371 team project.
 
 **All graded deliverables are submitted as frozen PDFs**, linked from this wiki.
 </details>
