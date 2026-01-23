@@ -13,13 +13,19 @@
 
 
 # Group Logs
-
-Group meeting log. Kept track of group meetings, short summary of purpose and topic and who attended
+<details>
+<summary> Meeting Log </summary> 
 
 [Meeting_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24812514/Meeting_Log_Deliverable_0.pdf)
 
+</details>
+
+<details>
+<summary> Activity Log </summary>
 
 [Activity_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24807388/Activity_Log_Deliverable_0.pdf)
+
+</details>
 
 
 # AI Use Log
