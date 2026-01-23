@@ -14,6 +14,8 @@
 
 # Group Logs
 
+Group meeting log. Kept track of group meetings, short summary of purpose and topic and who attended
+
 [Meeting_Log_Deliverable_0.pdf](https://github.com/user-attachments/files/24812514/Meeting_Log_Deliverable_0.pdf)
 
 
