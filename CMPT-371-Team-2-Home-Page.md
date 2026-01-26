@@ -44,8 +44,8 @@ Our groups repo containing all artifacts for our CMPT 371 team project.
 <details>
 <summary><strong>Deliverable Status</strong></summary>
 
-- **ID0:** In Progress
-- **ID1:** Planning (requirements + initial design)
+- **ID0:** Complete
+- **ID1:** In Progress
 - **ID2:** TBD
 - **ID3:** TBD
 - **ID4:** TBD
@@ -57,7 +57,7 @@ Our groups repo containing all artifacts for our CMPT 371 team project.
 <details>
 <summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
 
-- [ID0 Deliverable hand in page practice](ID0)
+- [Deliverable 0 Page](ID0)
 - Infrastructure setup, tooling, and workflow confirmation
 </details>
 
@@ -66,7 +66,7 @@ Our groups repo containing all artifacts for our CMPT 371 team project.
 <details>
 <summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
 
-- [ID1 Deliverable hand in page here?](ID1)
+- [ID1 Deliverable 1 hand in page here](ID1)
 - Requirements specification
 - Initial architecture and planning artifacts
 
