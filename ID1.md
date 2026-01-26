@@ -1,8 +1,23 @@
 # Current Roles and Responsibilities
 
+Team Members
+
+- Reynan Jr. Castro (rnc947) 
+- Joseph Obeng (yui253) 
+- Derek Wassill (ygi418) 
+- Charles Gamboa (kgv201) 
+- Purity Ochang (axb736) 
+- Connor Hamelin (crh082) 
+- John Thoms (gvr812) 
+- Anish Bhagat (cyn482) 
+- Antoinette Rubia (mar092) 
+- Logan Fossenier (hzv143) 
+- Leif Benson (xpr548) 
+- Logan Loopkey (lol699) 
+
 [Roles_Responsibilities_Deliverable_1.pdf](https://github.com/user-attachments/files/24865054/Roles_Responsibilities_Deliverable_1.pdf)
 
-Dev/Test role rotation will occur after ID1
+__**Dev/Test role rotation will occur after ID1**__
 
 
 # Documentation
