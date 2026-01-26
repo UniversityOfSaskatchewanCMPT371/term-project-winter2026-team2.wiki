@@ -73,7 +73,7 @@ Our groups repo containing all artifacts for our CMPT 371 team project.
 <details>
 <summary>ID1 – Presentation (Feb 5, 0%)</summary>
 
-- [ID1 Presentation Notes](ID1-Presentation)
+- [ID1 - Presentation](ID1 - Presentation)
 </details>
 </details>
 
