@@ -1,7 +1,3 @@
-# Slide Deck Hand-in
-
--> slide deck link here
-
 # Current Roles and Responsibilities
 
 [Roles_Responsibilities_Deliverable_1.pdf](https://github.com/user-attachments/files/24865054/Roles_Responsibilities_Deliverable_1.pdf)
