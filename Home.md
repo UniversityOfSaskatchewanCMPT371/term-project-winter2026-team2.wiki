@@ -66,14 +66,14 @@ Our groups repo containing all artifacts for our CMPT 371 team project.
 <details>
 <summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
 
-- [ID1 Deliverable 1 hand in page here](ID1)
+- [ID1 Hand-In Page](ID1)
 - Requirements specification
 - Initial architecture and planning artifacts
 
 <details>
 <summary>ID1 – Presentation (Feb 5, 0%)</summary>
 
-- [ID1 - Presentation](ID1 - Presentation)
+- [ID1 Presentation Page] (ID1 - Presentation)
 </details>
 </details>
 
