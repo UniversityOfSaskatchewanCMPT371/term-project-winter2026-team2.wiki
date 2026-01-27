@@ -6,7 +6,13 @@
 
 Our groups repo containing all artifacts for our CMPT 371 team project.
 
-**All graded deliverables are submitted as frozen PDFs**, linked from this wiki.
+This project is a component of a larger grant project which consists of working along side other teams to design virtual learning tools that support community-based health promotion for indigenous youth in Saskatchewan and interest in health science professions. ​
+
+Our component consists of exploration-based learning, where youth explore parts of the brain, interact with structures, and complete short mini-challenges that reinforce health-promotion messages such as emotional wellness and brain health​
+
+VR game will aim to introduce key concepts of brain anatomy, basic neurophysiology, and everyday wellness in a way that feels playful, immersive, and age appropriate. ​
+The overall goal is to create a fun, engaging, and culturally respectful educational VR game designed for Indigenous youth between the ages of 8-19. 
+
 </details>
 
 ---
