@@ -1,6 +1,7 @@
-# Current Roles and Responsibilities
+# Team Members and Current Role
 
-Team Members
+<details>
+<summary><strong>Team Members</strong></summary>
 
 - Reynan Jr. Castro (rnc947) 
 - Joseph Obeng (yui253) 
@@ -15,9 +16,17 @@ Team Members
 - Leif Benson (xpr548) 
 - Logan Loopkey (lol699) 
 
+</details>
+
+
+<details>
+<summary><strong>Current Roles and Responsibilities</strong></summary>
+
 [Roles_Responsibilities_Deliverable_1.pdf](https://github.com/user-attachments/files/24865054/Roles_Responsibilities_Deliverable_1.pdf)
 
 __**Dev/Test role rotation will occur after ID1**__
+
+</details>
 
 
 # Documentation
