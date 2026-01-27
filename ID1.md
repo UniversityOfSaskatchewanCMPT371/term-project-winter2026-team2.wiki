@@ -29,7 +29,7 @@ __**Dev/Test role rotation will occur after ID1**__
 </details>
 
 
-# Documentation
+# Risk Management
 
 <details>
 <summary> Top 10 Risks </summary>
@@ -37,6 +37,9 @@ __**Dev/Test role rotation will occur after ID1**__
 -> top 10 doc here
 
 </details>
+
+
+# Communication with Client
 
 <details>
 <summary> Communication with Client </summary>
