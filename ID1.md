@@ -71,7 +71,8 @@ __**Dev/Test role rotation will occur after ID1**__
 <details>
 <summary> Meeting Log </summary> 
 
-->doc here
+[Meeting_Log_Deliverable_1.pdf](https://github.com/user-attachments/files/24953379/Meeting_Log_Deliverable_1.pdf)
+
 
 </details>
 
