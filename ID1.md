@@ -28,6 +28,24 @@ __**Dev/Test role rotation will occur after ID1**__
 
 </details>
 
+# Reports
+
+<details>
+<summary> Inspection Reports </summary>
+
+[Inspection_Reports_Deliverable_1.pdf](https://github.com/user-attachments/files/24952110/Inspection_Reports_Deliverable_1.pdf)
+
+</details>
+
+<details>
+
+<summary> Bug Report Outine </summary>
+
+[Bug_Report_Outline_ID1.pdf](https://github.com/user-attachments/files/24952142/Bug_Report_Outline_ID1.pdf)
+
+
+</details>
+
 
 # Risk Management
 
