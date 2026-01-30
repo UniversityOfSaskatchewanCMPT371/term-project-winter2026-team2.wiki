@@ -60,9 +60,10 @@ __**Dev/Test role rotation will occur after ID1**__
 # Communication with Client
 
 <details>
-<summary> Communication with Client </summary>
+<summary> Client Meeting </summary>
 
--> doc here
+[Client_Meeting_Documentation_ID1.pdf](https://github.com/user-attachments/files/24953800/Client_Meeting_Documentation_ID1.pdf)
+
 
 </details>
 
