@@ -35,7 +35,22 @@ __**Dev/Test role rotation will occur after ID1**__
 [Testing Strategy & Multi-level Approach.pdf](https://github.com/user-attachments/files/24992753/Testing.Strategy.Multi-level.Approach.pdf)
 
  
-</details
+</details>
+
+# Test Cases & Test Matrices
+<details>
+<summary><strong> Test-Cases and Matrices </strong></summary>
+[Test-Cases & Matrices.pdf](https://github.com/user-attachments/files/24997214/Test-Cases.Matrices.pdf)
+<summary><strong> Functional Matrix </strong></summary>
+[funtional_matrix.xlsx](https://github.com/user-attachments/files/24997220/funtional_matrix.xlsx)
+<summary><strong> Non-Functional Matrix - UNIT </strong></summary>
+[Non-functional-UNIT.xlsx](https://github.com/user-attachments/files/24997225/Non-functional-UNIT.xlsx)
+<summary><strong> Non-Functional Matrix - INTEGRATION </strong></summary>
+[Non-functional-INTEGRATION.xlsx](https://github.com/user-attachments/files/24997227/Non-functional-INTEGRATION.xlsx)
+
+</details>
+
+
 
 # Reports
 
