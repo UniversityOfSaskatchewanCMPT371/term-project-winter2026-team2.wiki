@@ -230,9 +230,11 @@ https://cucumber.io/docs/gherkin/reference
 # Risk Management
 
 <details>
-<summary> Top 10 Risks </summary>
+<summary> Risk Document </summary>
 
--> top 10 doc here
+
+[ID1 - Risk Document.pdf](https://github.com/user-attachments/files/24999116/ID1.-.Risk.Document.pdf)
+
 
 </details>
 
