@@ -54,7 +54,8 @@ __**Dev/Test role rotation will occur after ID1**__
 
 <summary><strong> Non-Functional Matrix - INTEGRATION </strong></summary>
 
-[Non-functional-INTEGRATION.xlsx](https://github.com/user-attachments/files/24997227/Non-functional-INTEGRATION.xlsx)
+[NonFunctionalINTEGRATION_ID1.pdf](https://github.com/user-attachments/files/24998736/NonFunctionalINTEGRATION_ID1.pdf)
+
 
 </details>
 
