@@ -28,6 +28,17 @@ __**Dev/Test role rotation will occur after ID1**__
 
 </details>
 
+# Overall Team Sprint Requirements ID1
+
+<details>
+
+<summary><strong>Overall Team Sprint Requirements ID1</strong></summary>
+
+[ProjectSprint_Requirements_ID1.pdf](https://github.com/user-attachments/files/24999079/ProjectSprint_Requirements_ID1.pdf)
+
+</details>
+
+
 # Testing Strategy & Multi-Level Testing Approach
 <details>
 <summary><strong> Testing Strategy & Multi-Level Testing Approach </strong></summary>
