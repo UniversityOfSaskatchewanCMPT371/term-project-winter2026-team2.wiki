@@ -46,7 +46,7 @@ __**Dev/Test role rotation will occur after ID1**__
 
 <summary><strong> Functional Matrix </strong></summary>
 
-[funtional_matrix.xlsx](https://github.com/user-attachments/files/24997220/funtional_matrix.xlsx)
+[Functional_Matrix_ID1.pdf](https://github.com/user-attachments/files/24998563/Functional_Matrix_ID1.pdf)
 
 <summary><strong> Non-Functional Matrix - UNIT </strong></summary>
 
