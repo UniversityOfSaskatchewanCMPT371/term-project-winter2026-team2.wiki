@@ -328,7 +328,8 @@ https://cucumber.io/docs/gherkin/reference
 <details>
 <summary> AI Use Log </summary>
 
--> doc here
+[AI_Use_Log_ID1.pdf](https://github.com/user-attachments/files/25000004/AI_Use_Log_ID1.pdf)
+
 
 </details>
 
