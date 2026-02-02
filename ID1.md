@@ -24,6 +24,8 @@
 
 [Roles_Responsibilities_Deliverable_1.pdf](https://github.com/user-attachments/files/24865054/Roles_Responsibilities_Deliverable_1.pdf)
 
+Our team has discussed shadowing and are setting our shadowers for next deliverable. Joseph is shadowing Risk Manager, but we are yet to decide who will be shadowing the Build Master and Project Manager and Leads. 
+
 __**Dev/Test role rotation will occur after ID1**__
 
 </details>
