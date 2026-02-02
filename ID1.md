@@ -296,5 +296,32 @@ https://cucumber.io/docs/gherkin/reference
 
 </details>
 
+# Learning Hub
+<details>
+<summary> Summary </summary>
+Attached below are links that our team has shared with one another along with descriptions of how they are relevant to our project. Our team shares content with one another via our Discord chat in a text channel called important-links. This has allowed us to document our learning and findings and valuable sites and share them with others. This has been extroardinarily handy as our project requires switching of roles and for our members to catch up where the other members have left off. 
+</details>
+
+<details>
+<summary> Learning Links </summary>
+
+https://blog.devgenius.io/model-view-controller-mvc-pattern-in-unity-4ec9061dd0c
+
+https://sketchfab.com/3d-models/3d-brain-anatomy-36870e0970f044a8957b0af3a180a7eb
+
+https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+https://choosealicense.com/
+
+https://unity.com/products/unity-student
+
+https://www.youtube.com/watch?v=XGWpFCuYzV0
+
+https://www.youtube.com/watch?v=QXiR_GHQ5U0
+
+</details>
+
+
+
 
 _Last updated: Feb 1, 2026_
