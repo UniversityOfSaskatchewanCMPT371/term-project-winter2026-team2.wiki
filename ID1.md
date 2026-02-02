@@ -1,4 +1,4 @@
-# Team Members and Current Role
+# Team Members and Current Roles
 
 <details>
 <summary><strong>Team Members</strong></summary>
@@ -27,6 +27,18 @@
 __**Dev/Test role rotation will occur after ID1**__
 
 </details>
+
+# Current State of System Being Built
+
+<details>
+
+<summary><strong>Current State of System ID1</strong></summary>
+
+[CurStateOfSystem_ID1.pdf](https://github.com/user-attachments/files/24999258/CurStateOfSystem_ID1.pdf)
+
+
+</details>
+
 
 # Overall Team Sprint Requirements ID1
 
