@@ -62,6 +62,15 @@ __**Dev/Test role rotation will occur after ID1**__
 
 </details>
 
+# Architecture and Design
+
+<details>
+<summary> Architecture and Design, and Architecture Spike Prototype findings </summary>
+
+[ArchitectureAndDesign.pdf](https://github.com/user-attachments/files/25000172/ArchitectureAndDesign.pdf)
+
+</details>
+
 
 # Testing Strategy & Multi-Level Testing Approach
 <details>
@@ -274,6 +283,7 @@ https://cucumber.io/docs/gherkin/reference
 </details>
 
 
+
 # UI Mockups
 
 <details>
@@ -321,7 +331,8 @@ https://cucumber.io/docs/gherkin/reference
 <details>
 <summary> Activity Log </summary>
 
--> doc here
+[Activity_Log_ID1.pdf](https://github.com/user-attachments/files/25000134/Activity_Log_ID1.pdf)
+
 
 </details>
 
