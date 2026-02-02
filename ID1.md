@@ -261,4 +261,4 @@ https://cucumber.io/docs/gherkin/reference
 </details>
 
 
-_Last updated: Jan 27, 2026_
+_Last updated: Feb 1, 2026_
