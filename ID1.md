@@ -30,7 +30,7 @@ __**Dev/Test role rotation will occur after ID1**__
 
 </details>
 
-# Current State of System Being Built
+# Current State of System
 
 <details>
 
