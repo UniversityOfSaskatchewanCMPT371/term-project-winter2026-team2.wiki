@@ -318,6 +318,16 @@ https://cucumber.io/docs/gherkin/reference
 
 </details>
 
+# Mini Milestones for ID2
+
+<details>
+<summary> Mini-milestones Document</summary>
+
+[Mini_Milestones_ID2_ID1handin.pdf](https://github.com/user-attachments/files/25000869/Mini_Milestones_ID2_ID1handin.pdf)
+
+
+</details>
+
 
 # Group Logs
 <details>
