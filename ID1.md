@@ -30,6 +30,16 @@ __**Dev/Test role rotation will occur after ID1**__
 
 </details>
 
+# Deliverable 0 Retrospective
+
+<details>
+<summary> Retrospective </summary>
+
+[ID0_Retrospective.pdf](https://github.com/user-attachments/files/24999885/ID0_Retrospective.pdf)
+
+
+</details>
+
 # Current State of System
 
 <details>
@@ -61,6 +71,18 @@ __**Dev/Test role rotation will occur after ID1**__
 
  
 </details>
+
+
+# Logging Hooks
+
+<details>
+<summary> Logging Hooks Doc </summary>
+
+[Logging Hooks.pdf](https://github.com/user-attachments/files/24999929/Logging.Hooks.pdf)
+
+
+</details>
+
 
 # Test Cases & Test Matrices
 <details>
@@ -247,6 +269,18 @@ https://cucumber.io/docs/gherkin/reference
 <summary> Spike Prototype Documentation and Instructions</summary>
 
 [ID1 E2E Spike - In-progress.pdf](https://github.com/user-attachments/files/24999145/ID1.E2E.Spike.-.In-progress.pdf)
+
+
+</details>
+
+
+# UI Mockups
+
+<details>
+
+<summary> UI Mockup Docs </summary>
+
+[Mockups.pdf](https://github.com/user-attachments/files/24999907/Mockups.pdf)
 
 
 </details>
