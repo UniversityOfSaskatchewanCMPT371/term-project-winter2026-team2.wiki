@@ -21,16 +21,16 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 <details>
 <summary><strong>Current Team Roles & Accountability</strong></summary>
 
-- **Development Team**
-    - **Lead:** Connor Hamelin
+- **Test Team**
+    - **Member:** Connor Hamelin
     - **Member:** Reynan Jr. Castro
-    - **Member:** Charles Gamboa
+    - **Member:** Charles Gamboa (Shadowing Test Lead)
     - **Member:** Joseph Obeng
     - **Member:** Purity Ochang
-    - **Member:** Derek Wassill
+    - **Lead:** Derek Wassill
 
-- **Test Team**
-    - **Lead:** Leif Benson  
+- **Development Team**
+    - **Member:** Leif Benson  
     - **Member:** Antoinette Rubia  
     - **Member:** John Thoms  
     - **Member:** Anish Bhagat  
