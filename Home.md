@@ -1,9 +1,6 @@
 # Overview
 
 
-<details open>
-<summary><strong>General Overview</strong></summary>
-
 Our groups repo containing all artifacts for our CMPT 371 team project.
 
 This project is a component of a larger grant project which consists of working along side other teams to design virtual learning tools that support community-based health promotion for indigenous youth in Saskatchewan and interest in health science professions. ​
@@ -13,117 +10,103 @@ Our component consists of exploration-based learning, where youth explore parts 
 VR game will aim to introduce key concepts of brain anatomy, basic neurophysiology, and everyday wellness in a way that feels playful, immersive, and age appropriate. ​
 The overall goal is to create a fun, engaging, and culturally respectful educational VR game designed for Indigenous youth between the ages of 8-19. 
 
-</details>
+
 
 ---
 # Team Members
 
-<details>
-<summary><strong>Current Team Roles & Accountability</strong></summary>
-
-- **Test Team**
-    - **Member:** Connor Hamelin
-    - **Member:** Reynan Jr. Castro
-    - **Member:** Charles Gamboa (Shadowing Test Lead)
-    - **Member:** Joseph Obeng
-    - **Member:** Purity Ochang
-    - **Lead:** Derek Wassill
-
-- **Development Team**
-    - **Member:** Leif Benson  
-    - **Member:** Antoinette Rubia  
-    - **Member:** John Thoms  
-    - **Member:** Anish Bhagat  
-    - **Member:** Logan Fossenier  
-  
-- **Risk Manager:** Logan Fossenier
-- **Build Master:** Purity Ochang
-- **Project Manager:** Logan Loopkey  
+- Connor Hamelin
+- Reynan Jr. Castro
+- Charles Gamboa
+- Joseph Obeng
+- Purity Ochang
+- Derek Wassill
+- Leif Benson  
+- Antoinette Rubia  
+- John Thoms  
+- Anish Bhagat  
+- Logan Fossenier  
+- Logan Loopkey  
   
 
 
-</details>
+
 
 ---
 # Deliverables
 
-<details>
-<summary><strong>Deliverable Status</strong></summary>
-
 - **ID0:** Complete
-- **ID1:** In Progress
-- **ID2:** TBD
-- **ID3:** TBD
-- **ID4:** TBD
-- **ID5 + Post-Mortem:** TBD
-</details>
+- **ID1:** Complete
+- **ID2:** In Progress
+- **ID3:** Incomplete
+- **ID4:** Incomplete
+- **ID5 + Post-Mortem:** Incomplete
+
 
 ---
 
-<details>
+
 <summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
 
 - [Deliverable 0 Page](ID0)
 - Infrastructure setup, tooling, and workflow confirmation
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
 
 - [ID1 Hand-In Page](ID1)
 - Requirements specification
 - Initial architecture and planning artifacts
 
-<details>
+
 <summary>ID1 – Presentation (Feb 5, 0%)</summary>
 
 - [ID1 Presentation Page](ID1-Presentation)
-</details>
-</details>
+
+
 
 ---
 
-<details>
+
 <summary><strong>ID2 – Increment 2 (Feb 25, 7%)</strong></summary>
 
 - [ID2 Deliverable Overview](ID2)
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>ID3 – Increment 3 (Mar 8, 7%)</strong></summary>
 
 - [ID3 Deliverable Overview](ID3)
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>ID4 – Increment 4 (Mar 22, 7%)</strong></summary>
 
 - [ID4 Deliverable Overview](ID4)
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>ID5 + Post-Mortem (Apr 7, 15%)</strong></summary>
 
 - [ID5 Deliverable Overview](ID5)
 - [Post-Mortem](Post-Mortem)
-</details>
+
 
 ---
 
 # Requirements, Policies and Important Links
 
-<details>
-<summary><strong>Team Requirements (All IDs)</strong></summary>
 
-**Core Process (Required for Every Deliverable):**
+**Required for Every Deliverable:**
 - Gitflow workflow (no squash merges)
 - Minimum **3 unit tests per code contribution**
 - Peer review for all PRs
@@ -131,14 +114,12 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 - Code coverage framework in place
 - **Feature freeze 3 days before due date** (−5% per violation)
 - Development and testing teams swap roles each ID
-</details>
+
 
 ---
 
-<details>
-<summary><strong>Submission Requirements</strong></summary>
 
-**Deliverable Submission Rules**
+**Submission Rules**
 - **Single URL** pointing to all deliverable artifacts (GitHub repo, Google Drive, or OneDrive)
 - **PDF format only** (frozen state — no Google Docs / Office 365)
 - Share access with **instructor AND TA**
@@ -156,11 +137,11 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 
 **Full Syllabus:**  
 [CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>Policies</strong></summary>
 
 **Key Policies**
@@ -170,11 +151,11 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 
 **Full Syllabus:**  
 [CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
-</details>
+
 
 ---
 
-<details>
+
 <summary><strong>Important Syllabus Links</strong></summary>
 
 **Planning & Process**
@@ -191,7 +172,7 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 
 **Project Setup**
 - Choose a License: https://choosealicense.com
-</details>
+
 
 ---
 
@@ -212,5 +193,5 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
    + review all code files 
 
 
-*Last updated: Jan 27, 2026*
+*Last updated: Feb 17, 2026*
 
