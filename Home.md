@@ -195,5 +195,21 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 
 ---
 
+
+## How to Review a Pull Request
+
+- make sure the Pull Request has the appropriate ID tag
+- make sure that there are no merge conflicts, if there are the writer should merge the ID branch (ex. "Development") into their branch
+- look at the "Files changed" tab and review all code files. There will be automatically generated files like ".meta" that can be looked at briefly but can be assumed to be correct if the code is correct. So focus on .cs files, .jsons that are human written, and check that folder structure is being respected
+- comment on the files which will start a "review"
+- make sure that informal/formal specifications of methods (pre-conditions, post-conditions + return values) and classes (invariants, history properties, algebraic properties)
+- make sure that comments are sufficient and code is readable (obscure parts can be refactored or commented)
+- make sure that there are no loose ends (stubs that are forgotten, TODOs)
+- make sure that any visual components are functional (test locally / request video + photo)
+- make sure that test coverage is sensible (at least 3 per feature)
+- make sure that semantic versioning && changelog is updated
+   + review all code files 
+
+
 *Last updated: Jan 27, 2026*
 
