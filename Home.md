@@ -135,7 +135,7 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 
 Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 
-**Full Syllabus:**  
+**Syllabus:**  
 [CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
 
 
@@ -148,9 +148,6 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 - **GenAI:** Only MS Copilot (class account); all usage must be documented
 - **Reviews:** Minimum **1 peer review + 1 formal inspection per ID**
 - **Submission:** Single URL → PDFs only (shared with instructor + TA)
-
-**Full Syllabus:**  
-[CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
 
 
 ---
