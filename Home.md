@@ -207,6 +207,7 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 - make sure that there are no loose ends (stubs that are forgotten, TODOs)
 - make sure that any visual components are functional (test locally / request video + photo)
 - make sure that test coverage is sensible (at least 3 per feature)
+- make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
 - make sure that semantic versioning && changelog is updated
    + review all code files 
 
