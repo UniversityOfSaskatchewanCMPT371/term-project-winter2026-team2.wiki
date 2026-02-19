@@ -39,3 +39,53 @@
 
 # ID1 Retrospective
 
+# Current State of System
+
+# Requirements
+
+### Project Requirements
+-> doc here
+
+### ID2 Sprint Requirements
+-> doc here
+
+# Reports and Reviews
+
+### Inspection Reports
+-> doc here 
+
+### Peer Reviews
+-> doc here
+
+# Risk Management
+
+### Top 10 Risk Document
+-> doc here
+
+### Risk Mitigation Plan
+
+### Something else here I am forgetting
+
+# ID3 Plans
+-> Plans here
+### Mini Milestones for ID3
+-> mini milestones here
+
+# Group Logs
+
+### Meeting Log
+-> doc here
+
+### Activity Log
+-> doc here
+
+### AI Use Log
+-> doc here
+
+# Team Learning
+-> summary here
+-> files
+### Team Bible
+-> doc here
+
+
