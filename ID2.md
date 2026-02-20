@@ -41,6 +41,12 @@
 
 [ID1_Retrospective.pdf](https://github.com/user-attachments/files/25429680/ID1_Retrospective.pdf)
 
+# Feedback from Osgood
+### Concerns from Osgood to Address
+[Osgood_Feedback_ID1.pdf](https://github.com/user-attachments/files/25429703/Osgood_Feedback_ID1.pdf)
+
+### Addressed Concerns
+->addressed concerns here
 
 # Current State of System
 
