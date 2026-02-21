@@ -2,7 +2,7 @@
 
 ### Deliverables
 
-- **[ID0](ID1)** – Jan 22 <br>
+- **[ID0](ID0)** – Jan 22 <br>
 - **[ID1](ID1)** – Feb 1 <br>
 - **[ID2](ID2)** – Feb 25 <br>
 - **[ID3](ID3)** – Mar 8 <br>
