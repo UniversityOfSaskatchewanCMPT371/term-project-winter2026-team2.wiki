@@ -1,5 +1,6 @@
 # Overview
 
+e
 
 Our groups repo containing all artifacts for our CMPT 371 team project.
 
@@ -8,11 +9,10 @@ This project is a component of a larger grant project which consists of working 
 Our component consists of exploration-based learning, where youth explore parts of the brain, interact with structures, and complete short mini-challenges that reinforce health-promotion messages such as emotional wellness and brain health​
 
 VR game will aim to introduce key concepts of brain anatomy, basic neurophysiology, and everyday wellness in a way that feels playful, immersive, and age appropriate. ​
-The overall goal is to create a fun, engaging, and culturally respectful educational VR game designed for Indigenous youth between the ages of 8-19. 
-
-
+The overall goal is to create a fun, engaging, and culturally respectful educational VR game designed for Indigenous youth between the ages of 8-19.
 
 ---
+
 # Team Members
 
 - Connor Hamelin
@@ -21,18 +21,15 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 - Joseph Obeng
 - Purity Ochang
 - Derek Wassill
-- Leif Benson  
-- Antoinette Rubia  
-- John Thoms  
-- Anish Bhagat  
-- Logan Fossenier  
-- Logan Loopkey  
-  
-
-
-
+- Leif Benson
+- Antoinette Rubia
+- John Thoms
+- Anish Bhagat
+- Logan Fossenier
+- Logan Loopkey
 
 ---
+
 # Deliverables
 
 - **ID0:** Complete
@@ -42,18 +39,14 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 - **ID4:** Incomplete
 - **ID5 + Post-Mortem:** Incomplete
 
-
 ---
-
 
 <summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
 
 - [Deliverable 0 Page](ID0)
 - Infrastructure setup, tooling, and workflow confirmation
 
-
 ---
-
 
 <summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
 
@@ -61,52 +54,41 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 - Requirements specification
 - Initial architecture and planning artifacts
 
-
 <summary>ID1 – Presentation (Feb 5, 0%)</summary>
 
 - [ID1 Presentation Page](ID1-Presentation)
 
-
-
 ---
-
 
 <summary><strong>ID2 – Increment 2 (Feb 25, 7%)</strong></summary>
 
 - [ID2 Deliverable Overview](ID2)
 
-
 ---
-
 
 <summary><strong>ID3 – Increment 3 (Mar 8, 7%)</strong></summary>
 
 - [ID3 Deliverable Overview](ID3)
 
-
 ---
-
 
 <summary><strong>ID4 – Increment 4 (Mar 22, 7%)</strong></summary>
 
 - [ID4 Deliverable Overview](ID4)
 
-
 ---
-
 
 <summary><strong>ID5 + Post-Mortem (Apr 7, 15%)</strong></summary>
 
 - [ID5 Deliverable Overview](ID5)
 - [Post-Mortem](Post-Mortem)
 
-
 ---
 
 # Requirements, Policies and Important Links
 
-
 **Required for Every Deliverable:**
+
 - Gitflow workflow (no squash merges)
 - Minimum **3 unit tests per code contribution**
 - Peer review for all PRs
@@ -115,11 +97,10 @@ The overall goal is to create a fun, engaging, and culturally respectful educati
 - **Feature freeze 3 days before due date** (−5% per violation)
 - Development and testing teams swap roles each ID
 
-
 ---
 
-
 **Submission Rules**
+
 - **Single URL** pointing to all deliverable artifacts (GitHub repo, Google Drive, or OneDrive)
 - **PDF format only** (frozen state — no Google Docs / Office 365)
 - Share access with **instructor AND TA**
@@ -138,41 +119,39 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 **Syllabus:**  
 [CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
 
-
 ---
-
 
 <summary><strong>Policies</strong></summary>
 
 **Key Policies**
+
 - **GenAI:** Only MS Copilot (class account); all usage must be documented
 - **Reviews:** Minimum **1 peer review + 1 formal inspection per ID**
 - **Submission:** Single URL → PDFs only (shared with instructor + TA)
 
-
 ---
-
 
 <summary><strong>Important Syllabus Links</strong></summary>
 
 **Planning & Process**
-- Planning Poker: https://planningpokeronline.com  
-- Backlog Grooming: https://www.productplan.com/glossary/backlog-grooming/  
-- Agile Retrospectives: https://www.teamretro.com/retrospectives/agile-retrospective  
+
+- Planning Poker: https://planningpokeronline.com
+- Backlog Grooming: https://www.productplan.com/glossary/backlog-grooming/
+- Agile Retrospectives: https://www.teamretro.com/retrospectives/agile-retrospective
 
 **Testing & CI**
-- Test-Driven PR Review: https://hackernoon.com/test-driven-code-review-3f05f6cee400  
-- E2E Testing Guide: https://www.rainforestqa.com/blog/when-to-run-e2e-tests  
-- Smoke Testing: https://medium.com/caselab/smoke-testing-how-to-deal-with-8cc0a2f2cee5  
+
+- Test-Driven PR Review: https://hackernoon.com/test-driven-code-review-3f05f6cee400
+- E2E Testing Guide: https://www.rainforestqa.com/blog/when-to-run-e2e-tests
+- Smoke Testing: https://medium.com/caselab/smoke-testing-how-to-deal-with-8cc0a2f2cee5
 - GitHub Actions Scheduling:  
-  https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs  
+  https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs
 
 **Project Setup**
+
 - Choose a License: https://choosealicense.com
 
-
 ---
-
 
 ## How to Review a Pull Request
 
@@ -187,8 +166,6 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 - make sure that test coverage is sensible (at least 3 per feature)
 - make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
 - make sure that semantic versioning && changelog is updated
-   + review all code files 
+  - review all code files
 
-
-*Last updated: Feb 17, 2026*
-
+_Last updated: Feb 17, 2026_
