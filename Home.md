@@ -75,4 +75,3 @@ Requirements, Policies and Important Links
 - make sure that test coverage is sensible (at least 3 per feature)
 - make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
 - make sure that semantic versioning && changelog is updated
-  - review all code files
