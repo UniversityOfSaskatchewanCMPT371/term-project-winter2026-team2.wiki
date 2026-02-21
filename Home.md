@@ -1,159 +1,68 @@
-# Overview
+# Team 2 - VR Brain Adventure Game for Indigenous Youth
 
-e
+## Overview
 
-Our groups repo containing all artifacts for our CMPT 371 team project.
+This wiki contains all of our hand-ins, development process documentation, and
+our repo hand-off documentation. For a high-level overview of the project and
+its state we are putting that in the README.md to stay DRY.
 
-This project is a component of a larger grant project which consists of working along side other teams to design virtual learning tools that support community-based health promotion for indigenous youth in Saskatchewan and interest in health science professions. ​
+#### Team Members
 
-Our component consists of exploration-based learning, where youth explore parts of the brain, interact with structures, and complete short mini-challenges that reinforce health-promotion messages such as emotional wellness and brain health​
-
-VR game will aim to introduce key concepts of brain anatomy, basic neurophysiology, and everyday wellness in a way that feels playful, immersive, and age appropriate. ​
-The overall goal is to create a fun, engaging, and culturally respectful educational VR game designed for Indigenous youth between the ages of 8-19.
-
----
-
-# Team Members
-
-- Connor Hamelin
-- Reynan Jr. Castro
-- Charles Gamboa
-- Joseph Obeng
-- Purity Ochang
-- Derek Wassill
-- Leif Benson
-- Antoinette Rubia
-- John Thoms
 - Anish Bhagat
+- Antoinette Rubia
+- Charles Gamboa
+- Connor Hamelin
+- Derek Wassill
+- John Thoms
+- Joseph Obeng
+- Leif Benson
 - Logan Fossenier
 - Logan Loopkey
+- Purity Ochang
+- Reynan Jr. Castro
 
----
+#### Stakeholders
 
-# Deliverables
+- Dr. Soo Kim, School of Rehabilitation Science (soo.kim@usask.ca), primary
+  contact for ongoing guidance during project
+- Dr. Stacey Lovo, School of Rehabilitation Science
+- Whitecap Dakota First Nation Community
 
-- **ID0:** Complete
-- **ID1:** Complete
-- **ID2:** In Progress
-- **ID3:** Incomplete
-- **ID4:** Incomplete
-- **ID5 + Post-Mortem:** Incomplete
+## Deliverables
 
----
+- **[ID0](ID1)** – Infrastructure Presentation (Jan 22, 0%)
+- **[ID1](ID1)** – Increment 1 (Feb 1, 7%)
+- **[ID2](ID2)** – Increment 2 (Feb 25, 7%)
+- **[ID3](ID3)** – Increment 3 (Mar 8, 7%)
+- **[ID4](ID4)** – Increment 4 (Mar 22, 7%)
+- **[ID5](ID5)** + Post-Mortem (Apr 7, 15%)
 
-<summary><strong>ID0 – Infrastructure Presentation (Jan 22, 0%)</strong></summary>
+Requirements, Policies and Important Links
 
-- [Deliverable 0 Page](ID0)
-- Infrastructure setup, tooling, and workflow confirmation
+## Important Reminders
 
----
+#### Git Usage
 
-<summary><strong>ID1 – Increment 1 (Feb 1, 7%)</strong></summary>
+- Gitflow workflow to a feature branch and then an ID branch
+- No squash merges
+- Minimum **3 tests at code commit**
+- 2 accepted reviews for each Pull Request
 
-- [ID1 Hand-In Page](ID1)
-- Requirements specification
-- Initial architecture and planning artifacts
+#### Deliverable Submission
 
-<summary>ID1 – Presentation (Feb 5, 0%)</summary>
-
-- [ID1 Presentation Page](ID1-Presentation)
-
----
-
-<summary><strong>ID2 – Increment 2 (Feb 25, 7%)</strong></summary>
-
-- [ID2 Deliverable Overview](ID2)
-
----
-
-<summary><strong>ID3 – Increment 3 (Mar 8, 7%)</strong></summary>
-
-- [ID3 Deliverable Overview](ID3)
-
----
-
-<summary><strong>ID4 – Increment 4 (Mar 22, 7%)</strong></summary>
-
-- [ID4 Deliverable Overview](ID4)
-
----
-
-<summary><strong>ID5 + Post-Mortem (Apr 7, 15%)</strong></summary>
-
-- [ID5 Deliverable Overview](ID5)
-- [Post-Mortem](Post-Mortem)
-
----
-
-# Requirements, Policies and Important Links
-
-**Required for Every Deliverable:**
-
-- Gitflow workflow (no squash merges)
-- Minimum **3 unit tests per code contribution**
-- Peer review for all PRs
-- GitHub Actions CI enabled for all test levels
-- Code coverage framework in place
 - **Feature freeze 3 days before due date** (−5% per violation)
-- Development and testing teams swap roles each ID
-
----
-
-**Submission Rules**
-
-- **Single URL** pointing to all deliverable artifacts (GitHub repo, Google Drive, or OneDrive)
-- **PDF format only** (frozen state — no Google Docs / Office 365)
-- Share access with **instructor AND TA**
-- **Consolidated team documents**  
-  (one requirements doc, one test plan, etc. — no individual reports)
+- All deliverable artifacts at a **single URL** (the ID page)
+- Only frozen state documents (such as .pdf)
+- Share access with Professor Osgood and Lauressa
+- One file for each required doc (no individual reports)
 - **Tag the repository** for each deliverable (`ID1`, `ID2`, `ID3`, `ID4`, `ID5`)
-- **Main / master branch only**  
-  (grading ignores other branches)
-- **Indicate changes** from previous deliverables in updated documents
-- **Activity logs required**  
-  (per-person estimated vs actual hours + team totals)
-- **CI must pass** for IDs 1–5 at marking time
+- All needs to be in main
+- Indicate changes from previous deliverables in updated .pdfs
+- CI must pass for IDs 1–5 at marking time
+- At least 1 formal inspection per ID
+- Populated AI Log from MS Copilot
 
-Each deliverable PDF includes a **“Changes Since Previous ID”** section.
-
-**Syllabus:**  
-[CMPT 371 Syllabus PDF](./CMPT-371-Syllabus-T2-2025-2026-v1.pdf)
-
----
-
-<summary><strong>Policies</strong></summary>
-
-**Key Policies**
-
-- **GenAI:** Only MS Copilot (class account); all usage must be documented
-- **Reviews:** Minimum **1 peer review + 1 formal inspection per ID**
-- **Submission:** Single URL → PDFs only (shared with instructor + TA)
-
----
-
-<summary><strong>Important Syllabus Links</strong></summary>
-
-**Planning & Process**
-
-- Planning Poker: https://planningpokeronline.com
-- Backlog Grooming: https://www.productplan.com/glossary/backlog-grooming/
-- Agile Retrospectives: https://www.teamretro.com/retrospectives/agile-retrospective
-
-**Testing & CI**
-
-- Test-Driven PR Review: https://hackernoon.com/test-driven-code-review-3f05f6cee400
-- E2E Testing Guide: https://www.rainforestqa.com/blog/when-to-run-e2e-tests
-- Smoke Testing: https://medium.com/caselab/smoke-testing-how-to-deal-with-8cc0a2f2cee5
-- GitHub Actions Scheduling:  
-  https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs
-
-**Project Setup**
-
-- Choose a License: https://choosealicense.com
-
----
-
-## How to Review a Pull Request
+#### How to Review a Pull Request
 
 - make sure the Pull Request has the appropriate ID tag
 - make sure that there are no merge conflicts, if there are the writer should merge the ID branch (ex. "Development") into their branch
@@ -167,5 +76,3 @@ Each deliverable PDF includes a **“Changes Since Previous ID”** section.
 - make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
 - make sure that semantic versioning && changelog is updated
   - review all code files
-
-_Last updated: Feb 17, 2026_
