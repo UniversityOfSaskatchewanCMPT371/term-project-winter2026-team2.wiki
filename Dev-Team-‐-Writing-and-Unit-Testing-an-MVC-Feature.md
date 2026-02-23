@@ -279,3 +279,97 @@ Another important thing that can be noted in DoorView is the use of wrapper inte
     }
 ```
 This method handles collision of other game objects with this door. Since `Collider` is a unity type, you can't mock out its return values for unit testing purposes. In situtations like this, you need to define a wrapper interface which holds the object, and allows you to access all needed information from it. 
+
+```cs
+/// <summary>
+/// Wrapper for unity's `Collider` type. Allows functionality involving colliders to be mocked out for unit tests
+/// </summary>
+public interface IColliderWrapper
+{
+    /// <summary>
+    /// Constructor for ColliderWrapper. Simply calls functions from collider.
+    /// </summary>
+    /// <param name="collider">A Unity collider object</param>
+    /// <remarks>
+    /// Preconditions
+    /// - collider must be non-null
+    /// Posconditiosn
+    /// - internal collider reference set to input value
+    
+    // You can't have constructor signatures in interfaces for some reason
+    //ColliderWrapper(Collider collider);
+
+    /// <summary>
+    /// Retrieve `IPlayerController` component if present in parent collider
+    /// </summary>
+    /// <returns>IPlayerController component present in parent collider</returns>
+    /// <remarks>
+    /// Preconditions:
+    /// - None
+    /// Postconditions:
+    /// - IplayerController component in collider's parent returned if present, NULL otherwise
+    /// </remarks>
+    IPlayerController GetPlayerFromParent();
+
+    /// <summary>
+    /// Compares the collider's gameObject.tag to the input tag
+    /// </summary>
+    /// <param name="tag">tag to compare the collider's gameObject.tag to</param>
+    /// <returns>true if the same, false otherwise</returns>
+    /// <remarks>
+    /// Preconditions:
+    /// - None
+    /// Postconditions:
+    /// - Either true or false returned depending on whether tags strings are the same
+    /// </remarks>
+    bool CompareGameObjectTag(string tag);
+}
+```
+
+And then the class:
+```cs
+/// <summary>
+/// Wrapper for unity's `Collider` type. Allows functionality involving colliders to be mocked out for unit tests
+/// </summary>
+public class ColliderWrapper : IColliderWrapper
+{
+    /// <summary>
+    /// Unity Collider object
+    /// </summary>
+    private Collider collider;
+
+    /// <summary>
+    /// Constructor for ColliderWrapper. Simply calls functions from collider.
+    /// </summary>
+    /// <param name="collider">A Unity collider object</param>
+    /// <remarks>
+    /// Preconditions
+    /// - collider must be non-null
+    /// Posconditiosn
+    /// - internal collider reference set to input value
+    public ColliderWrapper(Collider collider)
+    {
+        Assert.IsNotNull(collider, "collider must not be null");
+        this.collider = collider;
+    }
+
+    /// <inheritdoc/>
+    public IPlayerController GetPlayerFromParent()
+    {
+        return collider.GetComponentInParent<IPlayerController>();
+
+    }
+
+    /// <inheritdoc/>
+    public bool CompareGameObjectTag(String tag)
+    {
+        return collider.gameObject.CompareTag(tag);
+    }
+}
+
+```
+
+Another important note, notice that `OnTriggerEnter()` ends by calling a different method `OnTriggerEnterLogic()`. This is because `OnTriggerEnter()` is a unity method which can't be called in editmode tests - which is what your unit tests are. Similar to `Start()` and `Awake()`, separate the actual functionality into a seperate method that can be tested.
+
+### Controller - `Controllers/Scripts/DoorController.cs`
+There isn't anything important in this portion that I haven't already went over, so I won't point anything out in particular. It holds a reference to the model portion, the state of which it modifies based on input from the view.
