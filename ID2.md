@@ -122,8 +122,27 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 # ID3 Plans
 -> Plans here
-### Mini Milestones for ID3
--> mini milestones here
+## Mini Milestones for ID3
+
+MM-001 - Planning poker with group at first meeting of ID3 to go through requirements and issues to negotiate complexity and restructure any issues needed 
+
+MM-002 - Resolve merge conflict PR #50 script templates. Logan F, Charles, and Leif will resolve and merge into development then main.   
+
+MM-003 - Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass.  
+
+MM-004 - Reorganize folders involving editmode, playmode, and controllers folder to ensure navigation ease and overall project cleanliness to avoid blunders. 
+
+MM-005 - Clean up asmdefs files for each test file to make sure they all in one testfile.  
+
+MM-006 - Complete 3 peer reviews in the first week of ID3 to ensure members are on the right track and having their work  reviewed.  
+
+MM-007 - Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes.  
+
+MM-008 - Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point.  
+
+MM-009 - Clean up Issue board and start fresh for ID3. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates.  
+
+MM-010 – Walk through ID2 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID3 and what the team needs to do moving forward.  
 
 # Group Logs
 
