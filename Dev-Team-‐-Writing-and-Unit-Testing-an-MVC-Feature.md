@@ -188,4 +188,94 @@ This is `DoorModel`'s Initialization function. It checks for errors within the i
         Init();
     }
 ```
-`Init()` is called within the `MonoBehavior` method `Start()`, which sets an object up when it is first instantiated. The startup logic is separated from `Start()`, as you can't call start within the testing scripts. The actual game will call `Start()`, but during unit testing you will call `Init().
+`Init()` is called within the `MonoBehavior` method `Start()`, which sets an object up when it is first instantiated. The startup logic is separated from `Start()`, as you can't call start within the testing scripts. The actual game will call `Start()`, but during unit testing you will call `Init().`
+
+
+### View - `Views/Scripts/DoorView.cs`
+
+```cs
+[assembly: InternalsVisibleTo("Tests")]
+/// <summary>
+/// View portion of the reusable door module. Collisions are handled here
+/// </summary>
+/// <remarks>
+/// - doorController is always non-null upon calling Init()
+/// </remarks>
+public class DoorView : MonoBehaviour, IDoorView
+{
+```
+This file includes the assembly tag `InternalsVisibleTo("Tests")`
+That is this class includes fields that we want to be able to access in the test scripts, but not during execution of the actual program
+
+```cs
+ /// <summary>
+    /// This field exists because Unity can't serialize interfaces. A wrapper
+    /// for doorController. Allows this field to be set from editor window
+    /// in unity
+    /// </summary>
+    [SerializeField]
+    private MonoBehaviour serializableDoorController;
+
+    /// Controller portion of door module. The view portion will
+    /// call methods of this.
+    private IDoorController doorController;
+
+    /// <summary>
+    ///  Public accessor of the controller portion of the door module.
+    /// </summary>
+    internal IDoorController DoorController
+    {
+        /// <summary>
+        /// Set the value of the DoorView's DoorController instance variable
+        /// Note: This is for unit testing purposes - the instance variables of MonoBehaviour
+        /// scripts are usually set in a GUI window within the Unity editor 
+        /// </summary>
+        /// <remarks>
+        /// Preconditions:
+        /// - `value` must be non-null
+        /// Postconditions:
+        /// - DoorView's `doorController` instance variable set to input value.
+        /// </remarks>
+        set
+        {
+            if (value == null)
+            {
+                Debug.LogError("value passed to setDoorController is null");
+            }
+            Assert.IsNotNull(value, "doorController cannot be null.");
+            doorController = value;
+        }
+    }
+```
+The DoorView class includes a reference to the Controller portion of the feature. This should be private, only used within methods. You shouldn't be able to access the controller at all from the view.
+This brings up a very important issue. This refernce to the controller is already set in the prefab within the inspector window. All references between internal segments of this feature are set there
+[PUT IMAGE HERE]
+In unit tests however, where you are testing each class individually, these references won't be set. Since the instance variable is private, they can't be accessed in code. This is where internal methods come in. As you can see above, the getters and setters for DoorController are defined in an `internal` accessor. This means only code within `DoorView` or any other code given permission can use these methods. Since we used
+```cs
+[assembly: InternalsVisibleTo("Tests")]
+```
+which references `Tests.asmdef`, files within the Tests directory will be able to access these internal methods. You can use these getters and setters to set the references to mocks in your unit tests
+
+
+Aside from the internal method, note there is additionaly a second private accessor for DoorController which is of type monobehavior. This is used because interface types cannot be set in unity's inspector window, only objects. In the initialization function, the value of this serializable value is set to DoorController.
+- This means you can both set the refernce manually in unit tests, or through the inspector window for actual program execution.
+
+Another important thing that can be noted in DoorView is the use of wrapper interfaces
+
+```cs
+    /// <inheritdoc/>
+    public void OnTriggerEnter(Collider other)
+    {
+        if (other == null)
+        {
+            Debug.LogError("Collider other is null");
+        }
+        Assert.IsNotNull(other, "Collider other can not be null.");
+
+        IColliderWrapper colliderWrapper = new ColliderWrapper(other);
+
+        OnTriggerEnterLogic(colliderWrapper);
+
+    }
+```
+This method handles collision of other game objects with this door. Since `Collider` is a unity type, you can't mock out its return values for unit testing purposes. In situtations like this, you need to define a wrapper interface which holds the object, and allows you to access all needed information from it. 
