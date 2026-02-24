@@ -35,7 +35,7 @@ This file includes a public class which inherits from the class `MonoBehavior` a
     /// </summary>
     private static Dictionary<int, IDoorModel> doorLookup;
 ```
-Static instance variables in C# are visible to all object instantiations of the class they belong to. In this case, I'm using this static dictionary for error checking purposes. It is used to make sure that the target door this door is referring to actually exists.
+Static instance variables in C# are visible to all object instantiations of the class they belong to. In this case, I'm using this static dictionary for error checking purposes. It sure the ids for target doors actually correspond to existing doors
 ```cs
     /// <summary>
     /// Integer Id associated with this door.
