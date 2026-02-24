@@ -35,7 +35,7 @@ This file includes a public class which inherits from the class `MonoBehavior` a
     /// </summary>
     private static Dictionary<int, IDoorModel> doorLookup;
 ```
-Static instance variables in C# are visible to all object instantiations of the class they belong to. In this case, I'm using this static dictionary for error checking purposes. It sure the ids for target doors actually correspond to existing doors
+Static instance variables in C# are visible to all object instantiations of the class they belong to. In this case, I'm using this static dictionary for error checking purposes. It ensures the ids for target doors actually correspond to existing doors
 ```cs
     /// <summary>
     /// Integer Id associated with this door.
@@ -100,10 +100,10 @@ public var Name //uppercase
 	
 	set
 	{
-		lowercase = value;
+		name = value; // NOTE LOWERCASE
 	}
 ```
-Define a separate variable from the private one, giving it getter and setter properties that act on the private variable. In the setter, the input is always defined as `value`.  You should for sure do error checking within any setter you write to make sure the input value is valid.
+Define a separate variable from the private one, giving it getter and setter properties that act on the private variable. In the setter, the input is always defined as `value`.  You should do error checking within any setter you write to make sure the input value is valid.
 
 
 ```cs
@@ -279,7 +279,9 @@ That is this class includes fields that we want to be able to access in the test
 ```
 The DoorView class includes a reference to the Controller portion of the feature. This should be private, only used within methods. You shouldn't be able to access the controller at all from the view.
 This brings up a very important issue. This refernce to the controller is already set in the prefab within the inspector window. All references between internal segments of this feature are set there
-[PUT IMAGE HERE]
+<img width="460" height="282" alt="image" src="https://github.com/user-attachments/assets/2735c896-0f4c-4e3c-8e57-18b90da67e74" />
+
+
 In unit tests however, where you are testing each class individually, these references won't be set. Since the instance variable is private, they can't be accessed in code. This is where internal methods come in. As you can see above, the getters and setters for DoorController are defined in an `internal` accessor. This means only code within `DoorView` or any other code given permission can use these methods. Since we used
 ```cs
 [assembly: InternalsVisibleTo("Tests")]
