@@ -72,8 +72,6 @@ plenty of initial hiccups and time constrainst. Having to learn new things has p
 delay with work completed as expected, but it is something we are more than happy to be 
 battling through. These are good hiccups we are ready to tackle for the next ID. 
 
-[ID1_Retrospective.pdf](https://github.com/user-attachments/files/25429680/ID1_Retrospective.pdf)
-
 # Planning Poker
 
 The team used Planning Poker to estimate the complexity of issues and break down tasks that were too large or unclear. This helped ensure no issue was overly complex and reduced the risk of future setbacks. Since most of the group was unfamiliar with the type of project, this process was especially valuable in refining our initial scope and clarifying expectations. 
@@ -81,9 +79,6 @@ The team used Planning Poker to estimate the complexity of issues and break down
 We met in person for over an hour and a half to complete the session, discussing each issue in detail. After voting, we addressed any outlier votes, allowed team members to explain their reasoning, and then revoted. The final estimates reflect this renegotiation process. We broke down all tasks until they were no larger than approximately a 5 on the Fibonacci scale, which we used for scoring. 
 
 Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
-
-[Planning_Poker_ID2.pdf](https://github.com/user-attachments/files/25474963/Planning_Poker_ID2.pdf)
-
 
 
 # Feedback from Osgood
