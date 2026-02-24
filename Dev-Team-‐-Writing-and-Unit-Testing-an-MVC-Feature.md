@@ -191,6 +191,33 @@ This is `DoorModel`'s Initialization function. It checks for errors within the i
 `Init()` is called within the `MonoBehavior` method `Start()`, which sets an object up when it is first instantiated. The startup logic is separated from `Start()`, as you can't call start within the testing scripts. The actual game will call `Start()`, but during unit testing you will call `Init().`
 
 
+#### Testing - `Tests/MVC/Models/DoorModelTests.cs`
+Here's a basic overview of how you would unit test this class.
+Within the desired folder in unity
+[IMAGE HERE]
+
+The unit tests will belong to the functions with `[Test]` above them
+```cs
+    [Test]
+    public void SetDoorId()
+    {
+        GameObject go = new GameObject();
+        DoorModel door = go.AddComponent<DoorModel>();
+
+        door.DoorId = 1;
+        door.Init();
+
+        Assert.AreEqual(door.DoorId, 1);
+
+        door.ResetDoorLookup();
+        Object.DestroyImmediate(go);
+    }
+```
+Instantiate a new `GameObject()`, then add a component with you class's type to it. Then, make sure some property holds with assertions.
+- If you have a static data structure in your class, make sure you define a function to delete it. It will persist between test functions, which you likely don't want.
+
+
+
 ### View - `Views/Scripts/DoorView.cs`
 
 ```cs
@@ -370,6 +397,46 @@ public class ColliderWrapper : IColliderWrapper
 ```
 
 Another important note, notice that `OnTriggerEnter()` ends by calling a different method `OnTriggerEnterLogic()`. This is because `OnTriggerEnter()` is a unity method which can't be called in editmode tests - which is what your unit tests are. Similar to `Start()` and `Awake()`, separate the actual functionality into a seperate method that can be tested.
+
+
+#### Testing - `Tests/Views/DoorViewTests.cs`
+Testing this class is a bit more complicated, since it has references to other classes. This is where NSubstitute comes in. Follow the guide written by Derek if you don't already have it installed in Unity.
+
+```cs
+ [Test]
+    public void OnTriggerEnter_Player()
+    {
+        GameObject go = new GameObject();
+        DoorView doorV = go.AddComponent<DoorView>();
+
+        IDoorController doorC = Substitute.For<IDoorController>();
+        doorV.DoorController = doorC;
+
+        doorV.Init();
+
+        // create improperly set up collider; has MainCamera tag but not IPlayerController component in
+        // it's gameObject parent. This should cause an error
+        IColliderWrapper otherC = Substitute.For<IColliderWrapper>();
+        otherC.CompareGameObjectTag("MainCamera").Returns(true);
+
+        // playerController getPlayerFromParent will return
+        IPlayerController pMock = Substitute.For<IPlayerController>();
+        otherC.GetPlayerFromParent().Returns(pMock);
+
+
+        doorV.OnTriggerEnterLogic(otherC);
+        // this log lets us know it worked
+        LogAssert.Expect(LogType.Log, "Player collision handled");
+    }
+```
+As you can see, everything that is not the DoorView is instantiated through `Substitute.For<x>`. This is a mock, and you need to do this if you want to actually unit test your class - it removes any possibility of the functionality of a dependency class affecting your tests.
+- The classes you are mocking need to have interfaces - this is why you need an interface for every class you write
+
+You can make it so calling functions of these mocks returns a specifc value
+```cs
+otherC.CompareGameObjectTag("MainCamera").Returns(true);
+```
+Here, I'm making this specific method with this specific argument return `true`, since that's what it needs to return for my test case to work properly. If you need a dependency class to give a certain value in your tests, do this.
 
 ### Controller - `Controllers/Scripts/DoorController.cs`
 There isn't anything important in this portion that I haven't already went over, so I won't point anything out in particular. It holds a reference to the model portion, the state of which it modifies based on input from the view.
