@@ -115,8 +115,99 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 ### Something else here I am forgetting
 
+# Documented Process for Governing Requirements Changes
+
+
 # ID3 Plans
--> Plans here
+
+<img width="558" height="386" alt="Screenshot 2026-02-24 134806" src="https://github.com/user-attachments/assets/93211d57-67fc-45b8-908c-b1673255a36f" />
+
+
+
+<img width="558" height="386" alt="Screenshot 2026-02-24 134424" src="https://github.com/user-attachments/assets/e5da60e0-77e8-4bbe-83c9-3be3ec7cf171" />
+
+
+### Accountable Positions and Responsibilities
+
+**Development Team​**
+
+- **Lead:** Charles Gamboa (kgv201)​
+- Connor Hamelin (crh082)​
+- Purity Ochang (axb736)​
+- Joseph Obeng (yui253)​
+- Reynan Jr. Castro (rnc947)​
+- Derek Wassill (ygi418)​
+
+**​Build Master​**
+
+- Purity Ochang (axb736)
+
+
+**Test Team​**
+
+- **Lead:** John Thoms (gvr812)​
+- Leif Benson (xpr548)​
+- Logan Fossenier (hzv143)​
+- Anish Bhagat (cyn482)​
+- Antoinette Rubia (mar092)​
+
+**Risk Manager​**
+
+- Logan Fossenier (hzv143)​
+
+**Project Manager​**
+
+- Logan Loopkey (lol699)
+
+
+### Pair Programming Pairs
+
+- Charles(Lead) <-> John(Lead)
+- Derek <-> Anish
+- Purity <-> Antoinette
+- Joseph <-> Logan F
+- Reynan Jr. + Connor <-> Leif
+
+
+
+
+### Shadowing Plans
+
+
+ 
+
+
+
+
+### Tasks being considered for ID3
+- Recall Brain Function game in Temporal lobe. 
+    - Reorganize room from previous room
+- Another game in parietal lobe in decision
+
+### Meeting and Pair Programming Times
+**Pair Programming Times​**
+- February 26th, 4:00pm-5:00pm​
+
+- March 3rd, 5:00pm-630pm​
+
+- March 5th, 4:00pm-5:00pm​
+
+
+**Team Meetings:** ​
+
+- February 26th 5:00pm-6:30pm​
+
+- March 3rd 4:00pm-5:00pm (lab time)​
+
+- March 5th 5:00pm-6:30pm 
+
+### Deadlines
+- Feature Freeze: March 5th @ 6pm to ensure enough time for reviews and merge conflicts
+- ID3 Deadline: March 8th @ 1159pm
+
+
+Organize and perform a bug party for social testing. 
+
 ## Mini Milestones for ID3
 
 MM-001 - Planning poker with group at first meeting of ID3 to go through requirements and issues to negotiate complexity and restructure any issues needed 
