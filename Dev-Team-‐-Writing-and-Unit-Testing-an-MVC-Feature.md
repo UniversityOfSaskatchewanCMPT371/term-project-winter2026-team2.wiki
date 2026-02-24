@@ -197,7 +197,7 @@ Within the desired folder in unity, right click and create a new test script lik
 <img width="960" height="540" alt="Screenshot_20260224_151458" src="https://github.com/user-attachments/assets/da34be62-c063-4bd3-944a-6c491d907e97" />
 
 
-[IMAGE HERE]
+
 
 The unit tests will belong to the functions with `[Test]` above them
 ```cs
@@ -446,4 +446,4 @@ otherC.CompareGameObjectTag("MainCamera").Returns(true);
 Here, I'm making this specific method with this specific argument return `true`, since that's what it needs to return for my test case to work properly. If you need a dependency class to give a certain value in your tests, do this.
 
 ### Controller - `Controllers/Scripts/DoorController.cs`
-There isn't anything important in this portion that I haven't already went over, so I won't point anything out in particular. It holds a reference to the model portion, the state of which it modifies based on input from the view.
+There isn't anything important in this portion that I haven't already gone over, so I won't point anything out in particular. This class holds a reference to the model portion, the state of which it modifies based on input from the view.
