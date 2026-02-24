@@ -193,7 +193,10 @@ This is `DoorModel`'s Initialization function. It checks for errors within the i
 
 #### Testing - `Tests/MVC/Models/DoorModelTests.cs`
 Here's a basic overview of how you would unit test this class.
-Within the desired folder in unity
+Within the desired folder in unity, right click and create a new test script like this
+<img width="960" height="540" alt="Screenshot_20260224_151458" src="https://github.com/user-attachments/assets/da34be62-c063-4bd3-944a-6c491d907e97" />
+
+
 [IMAGE HERE]
 
 The unit tests will belong to the functions with `[Test]` above them
