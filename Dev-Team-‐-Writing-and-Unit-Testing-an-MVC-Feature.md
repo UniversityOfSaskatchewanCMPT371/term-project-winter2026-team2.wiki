@@ -278,7 +278,9 @@ That is this class includes fields that we want to be able to access in the test
     }
 ```
 The DoorView class includes a reference to the Controller portion of the feature. This should be private, only used within methods. You shouldn't be able to access the controller at all from the view.
-This brings up a very important issue. This refernce to the controller is already set in the prefab within the inspector window. All references between internal segments of this feature are set there
+This brings up a very important issue. This refernce to the controller is already set in the prefab within the inspector window. All references between internal segments of this feature are set there.
+
+
 <img width="460" height="282" alt="image" src="https://github.com/user-attachments/assets/2735c896-0f4c-4e3c-8e57-18b90da67e74" />
 
 
