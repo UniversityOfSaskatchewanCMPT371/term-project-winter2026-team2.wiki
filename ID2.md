@@ -11,6 +11,8 @@ information to be given to the user. <br>
 
 <img width="1192" height="558" style="width:45%;" alt="image" src="https://github.com/user-attachments/assets/305cc073-4210-4670-9709-ff553a5da4df" />
 
+Development on functionality for changing scenes through doors is complete, but has yet to be fully integrated with our main hub.
+
 # Current Roles and Responsibilities
 
 ### Development Team
