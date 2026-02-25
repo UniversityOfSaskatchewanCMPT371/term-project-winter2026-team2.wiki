@@ -4,6 +4,11 @@
 
 The core user facing component in our project is the main hub.
 
+
+https://github.com/user-attachments/assets/d806e175-3a75-49b6-8f2a-8b4374951f00
+
+
+
 # Current Roles and Responsibilities
 
 ### Development Team
