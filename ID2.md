@@ -72,13 +72,6 @@ plenty of initial hiccups and time constrainst. Having to learn new things has p
 delay with work completed as expected, but it is something we are more than happy to be 
 battling through. These are good hiccups we are ready to tackle for the next ID. 
 
-# Planning Poker
-
-The team used Planning Poker to estimate the complexity of issues and break down tasks that were too large or unclear. This helped ensure no issue was overly complex and reduced the risk of future setbacks. Since most of the group was unfamiliar with the type of project, this process was especially valuable in refining our initial scope and clarifying expectations. 
-
-We met in person for over an hour and a half to complete the session, discussing each issue in detail. After voting, we addressed any outlier votes, allowed team members to explain their reasoning, and then revoted. The final estimates reflect this renegotiation process. We broke down all tasks until they were no larger than approximately a 5 on the Fibonacci scale, which we used for scoring. 
-
-Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
 
 # Communication with Stakeholder
 
@@ -206,6 +199,16 @@ Rules: 
 [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 
 
+# Planning Poker
+
+The team used Planning Poker to estimate the complexity of issues and break down tasks that were too large or unclear. This helped ensure no issue was overly complex and reduced the risk of future setbacks. Since most of the group was unfamiliar with the type of project, this process was especially valuable in refining our initial scope and clarifying expectations. 
+
+We met in person for over an hour and a half to complete the session, discussing each issue in detail. After voting, we addressed any outlier votes, allowed team members to explain their reasoning, and then revoted. The final estimates reflect this renegotiation process. We broke down all tasks until they were no larger than approximately a 5 on the Fibonacci scale, which we used for scoring. 
+
+Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
+
+
+
 # ID3 Plans
 
 <img width="558" height="386" alt="Screenshot 2026-02-24 134806" src="https://github.com/user-attachments/assets/93211d57-67fc-45b8-908c-b1673255a36f" />
@@ -299,6 +302,8 @@ Rules: 
 | MM-008 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point |  
 | MM-009 | Clean up Issue board and start fresh for ID3. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates |
 | MM-010 | Walk through ID2 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID3 and what the team needs to do moving forward |  
+
+
 
 # Group Logs
 
