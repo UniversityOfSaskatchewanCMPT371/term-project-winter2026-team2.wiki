@@ -4,48 +4,43 @@
 
 The core user facing component in our project is the main hub. <br>
 ![output](https://github.com/user-attachments/assets/f613f37a-351d-4c19-8c80-63a661979387) <br>
-This hub will eventually support the tooltip functionality currently in development for ID3 where hovering on sections of the brain will allow information to be given to the user. <br>
+
+This hub will eventually support the tooltip functionality currently in
+development for ID3 where hovering on sections of the brain will allow
+information to be given to the user. <br>
 
 <img width="1192" height="558" style="width:45%;" alt="image" src="https://github.com/user-attachments/assets/305cc073-4210-4670-9709-ff553a5da4df" />
-
-
-
-
-
-
 
 # Current Roles and Responsibilities
 
 ### Development Team
 
-- John Thoms (gvr812)
-- Anish Bhagat (cyn482)
-- Logan Fossenier (hzv143)
-- Leif Benson (xpr548)
-  #### Lead
-  - Antoinette Rubia (mar092)
+- Antoinette Rubia (mar092)
+  - Anish Bhagat (cyn482)
+  - John Thoms (gvr812)
+  - Leif Benson (xpr548)
+  - Logan Fossenier (hzv143)
 
 ### Test Team
 
-- Charles Gamboa (kgv201)
-- Connor Hamelin (crh082)
-- Reynan Jr. Castro (rnc947)
-- Purity Ochang (axb736)
-- Joseph Obeng (yui253)
-  #### Lead
-  - Derek Wassill (ygi418)
+- Derek Wassill (ygi418)
+  - Charles Gamboa (kgv201)
+  - Connor Hamelin (crh082)
+  - Joseph Obeng (yui253)
+  - Purity Ochang (axb736)
+  - Reynan Jr. Castro (rnc947)
 
-### Build Master
-
-- Purity Ochang (axb736)
-
-### Risk Manager
-
-- Logan Fossenier (hzv143)
-
-### Project Manager
+#### Project Manager
 
 - Logan Loopkey (lol699)
+
+#### Build Master
+
+- Purity Ochang (axb736)
+
+#### Risk Manager
+
+- Logan Fossenier (hzv143)
 
 ## Shadowing
 
