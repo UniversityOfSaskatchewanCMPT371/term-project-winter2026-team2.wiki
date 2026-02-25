@@ -313,7 +313,9 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 # Group Logs
 
 ### Meeting Log
--> doc here
+
+[Meeting_Log_ID2.pdf](https://github.com/user-attachments/files/25537563/Meeting_Log_ID2.pdf)
+
 
 ### Activity Log
 -> doc here
