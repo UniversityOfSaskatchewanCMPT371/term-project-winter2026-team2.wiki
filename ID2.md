@@ -73,6 +73,11 @@ delay with work completed as expected, but it is something we are more than happ
 battling through. These are good hiccups we are ready to tackle for the next ID. 
 
 
+# Tech Stack
+
+[Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
+
+
 # Communication with Stakeholder
 
 ### In person
