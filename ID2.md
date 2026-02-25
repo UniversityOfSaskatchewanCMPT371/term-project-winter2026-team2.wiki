@@ -140,7 +140,41 @@ Soo and I have continously been in contact with one another discussing the proje
 
 ### Something else here I am forgetting
 
-# Documented Process for Governing Requirements Changes
+# Requirements Change Control Process
+
+
+### Approval Workflow:  
+
+1. Product Owner reviews and assigns impact level (Low/Med/High).  
+
+    - if change internal then member proposing change assigns  
+
+2. Team assesses in daily standup or refinement.  
+
+3. Decision: Approved (add to backlog), Rejected (with reason), Deferred.  
+
+4. Log all in shared tracker; notify stakeholders.  
+
+Rules:  
+- Pre-sprint: Free reprioritization.  
+- Mid-sprint: Only if critical and equivalent swap available.​  
+
+### Change Request Form
+
+| | |
+|--------------|---------------|
+| Change ID | ie. CR-001 |
+| Requestor | |
+| Date | |
+| Description | |
+| Impact | ie. scope, timeline |
+| Justification | |
+| Proposed Sprint | |
+| Team Approval | |
+| Stakeholder Sign-Off | | 
+ 
+
+[Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 
 
 # ID3 Plans
