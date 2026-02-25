@@ -216,6 +216,11 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 # ID3 Plans
 
+
+[ID3 Plan Table.pdf](https://github.com/user-attachments/files/25537974/ID3.Plan.Table.pdf)
+
+
+
 <img width="558" height="386" alt="Screenshot 2026-02-24 134806" src="https://github.com/user-attachments/assets/93211d57-67fc-45b8-908c-b1673255a36f" />
 
 
