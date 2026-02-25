@@ -321,10 +321,11 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 ### AI Use Log
 -> doc here
 
-# Team Learning
--> summary here
--> files
-### Team Bible
--> doc here
+# Team Knowledge Sharing
+
+The team made a better effort in documenting findings and sharing knowledge. We did a couple team meetings in which the only objective was a team learning activity, and did some learning activities during regular meetings when the time was right. The team has continued to use the Discord chat for more immediate concerns that are easy to address in such format. We also continue to take advantage of sharing important links in our #important-links text channel and continuously helping one another out when one has a concern. We have made some documentation for consistent concerns, and as well the documentation to our knowledge sharing meetings below. 
+
+[Team_Learning.pdf](https://github.com/user-attachments/files/25536018/Team_Learning.pdf)
+
 
 
