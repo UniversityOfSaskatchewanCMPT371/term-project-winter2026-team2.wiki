@@ -2,9 +2,15 @@
 
 ### Main hub
 
-The core user facing component in our project is the main hub.
+The core user facing component in our project is the main hub. <br>
+![output](https://github.com/user-attachments/assets/f613f37a-351d-4c19-8c80-63a661979387) <br>
+This hub will eventually support the tooltip functionality currently in development for ID3 where hovering on sections of the brain will allow information to be given to the user. <br>
 
-<video src="https://github.com/user-attachments/assets/d806e175-3a75-49b6-8f2a-8b4374951f00" autoplay loop muted playsinline/>
+<img width="1192" height="558" style="width:45%;" alt="image" src="https://github.com/user-attachments/assets/305cc073-4210-4670-9709-ff553a5da4df" />
+
+
+
+
 
 
 
