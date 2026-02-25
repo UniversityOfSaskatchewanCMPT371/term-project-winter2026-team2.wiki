@@ -85,7 +85,9 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 The biggest things to be aware of are:
 - we are developing in the Unity 2022 LTS version
 - our packages are almost entirely the XR suite for (out of the box) AR/VR functionality
-- 
+- multi level logging is Unity's Debug.Log (Error/Warning)
+- mocking is NSubstitute
+- CI/CD is provided by GameCI
 
 <img width="85%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" /><br>
 [Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
