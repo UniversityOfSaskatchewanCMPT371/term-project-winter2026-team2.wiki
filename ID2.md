@@ -9,7 +9,7 @@ This hub will eventually support the tooltip functionality currently in
 development for ID3 where hovering on sections of the brain will allow
 information to be given to the user. <br>
 
-<img width="66%" height="auto" alt="image" src="https://github.com/user-attachments/assets/305cc073-4210-4670-9709-ff553a5da4df" />
+<img width="85%" height="auto" alt="image" src="https://github.com/user-attachments/assets/305cc073-4210-4670-9709-ff553a5da4df" />
 
 Development on functionality for changing scenes through doors is complete, but has yet to be fully integrated with our main hub.
 
@@ -82,7 +82,7 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 
 # Tech Stack
 
-<img width="66%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" />
+<img width="85%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" />
 [Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
 
 # Communication with Stakeholder
