@@ -451,96 +451,55 @@ There isn't anything important in this portion that I haven't already gone over,
 
 # VR Interaction
 
-XRGrabInteractable will be used for anything that needs to be held, read into online documentation. By default, the player is able to adjust the held distance of an object via analog sticks, pressing forward to push the object and pressing backward to pull the object. 
+`XRGrabInteractable` will be used for anything that needs to be held, read into online documentation. By default, the player is able to adjust the held distance of an object via analog sticks, pressing forward to push the object and pressing backward to pull the object. 
 
-For controller input regarding object scripts (ex: pulling the trigger on a held gun), use the generated C# class “XRIInputActions.” Its parent inputaction file (representing bindings to actions) can be found in the samples package (I can’t remember what the exact path is right now). For subscribing to inputaction events, you could write something like: 
+For controller input regarding object scripts (ex: pulling the trigger on a held gun), use the generated C# class `XRIInputActions`. Its parent `inputaction` file (representing bindings to actions) can be found in the samples package (I can’t remember what the exact path is right now). For subscribing to `inputaction` events, you could write something like: 
 
+```c#
 using System.Collections; 
-
 using System.Collections.Generic; 
-
 using UnityEngine; 
-
 using UnityEngine.InputSystem; 
-
 using UnityEngine.XR.Interaction.Toolkit; 
-
 using UnityEngine.XR.Interaction.Toolkit.Interactables; 
 
- 
-
 public class BallTest : MonoBehaviour { 
-
     private XRGrabInteractable grabInteractable; 
-
     private XRIInputActions inputActions; 
-
  
-
     private void Awake(){ 
-
         inputActions = new XRIInputActions(); 
-
     } 
-
  
-
     void Start(){ 
-
         grabInteractable = GetComponent<XRGrabInteractable>(); 
-
         if(grabInteractable != null){ 
-
             Debug.Log("We're good to go!"); 
-
         } 
-
     } 
-
  
-
     private void OnEnable(){ 
-
         inputActions.Enable(); 
-
         inputActions.XRIRightInteraction.UIPress.performed += OnTrigger; 
-
     } 
-
  
-
  
-
     private void OnDisable(){ 
-
         inputActions.XRIRightInteraction.UIPress.performed -= OnTrigger; 
-
         inputActions.Disable(); 
-
     } 
-
  
-
     private void OnTrigger(InputAction.CallbackContext context){ 
-
         if(IsHeld()){ 
-
             Debug.Log("Bam!"); 
-
         } 
-
     } 
-
  
-
     public bool IsHeld(){ 
-
         return grabInteractable.interactorsSelecting.Count > 0; 
-
     } 
-
 } 
-
+```
 Movement for the player is handled in two ways: traditional analog movement via the left analog stick, and instant teleportation (blink) handled by pressing up on the right stick, aiming where you’d like to go, then releasing. Players are also able to make smooth, coarse turns by tilting the right stick left and right. 
 
 In previous XR sample packages, pressing the A button (or equivalent) on the right controller makes the player jump. If this functionality is reimplemented in the future, please note that players can jump off of objects they are holding because they have rigid body components attached to them. This apparently can be fixed via collision layers. 
