@@ -82,7 +82,7 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 
 # Tech Stack
 
-<img width="85%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" />
+<img width="85%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" /><br>
 [Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
 
 # Communication with Stakeholder
