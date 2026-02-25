@@ -1,32 +1,41 @@
+# Current State of System
+
+### Main hub
+
+The core user facing component in our project is the main hub.
+
 # Current Roles and Responsibilities
+
 ### Development Team
+
 - John Thoms (gvr812)
 - Anish Bhagat (cyn482)
 - Logan Fossenier (hzv143)
 - Leif Benson (xpr548)
-    #### Lead
-    - Antoinette Rubia (mar092)
-
+  #### Lead
+  - Antoinette Rubia (mar092)
 
 ### Test Team
+
 - Charles Gamboa (kgv201)
 - Connor Hamelin (crh082)
 - Reynan Jr. Castro (rnc947)
 - Purity Ochang (axb736)
 - Joseph Obeng (yui253)
-    #### Lead
-    - Derek Wassill (ygi418)
-
+  #### Lead
+  - Derek Wassill (ygi418)
 
 ### Build Master
+
 - Purity Ochang (axb736)
 
 ### Risk Manager
+
 - Logan Fossenier (hzv143)
 
 ### Project Manager
-- Logan Loopkey (lol699)
 
+- Logan Loopkey (lol699)
 
 ## Shadowing
 
@@ -36,47 +45,44 @@
 **Risk Manager:** Joseph Obeng (yui253)\
 **Project Manager:** Reynan Jr. Castro (rnc947)
 
-
 # ID1 Retrospective
 
 **What went well?**
-What went well for us in ID1 was the contribution and ambition from our members. We 
-have consistently held meetings twice a week (Tuesdays and Thursdays) and we have on 
-average 10 of 12 members show up every time. Those are great numbers that we are very 
-proud of, and think it is important for success in this course.  As well, we have had great 
-communication with our Stakeholder. Expectations are clear, and 
-tasks/concerns/timelines are all transparent and well known within both parties. Also, our 
-team has done a great job treating one another with respect and working well as a team to 
-one another. Lastly, our team did a great job powering through and getting a lot of work 
-done regardless of its perfect completion. 
- 
-**What went less well?** 
-Though team communication and engagement were good, it could always be better. There 
-are a couple members who we would like to see more efforts from, but that will come in 
-the next deliverable. We were very last minute and struggled to get things done earlier 
-rather than later. It left a lot of cramming and unavailability which left a lot on the table that 
-did not get completed. Overall, we underestimated the project and expectations and what 
-completeness would entail, and that is what went less well for us. 
- 
-**What do we want to try next?** 
-We want to try doing daily standups and make sure everybody is involved consistently. This 
-does not have to be strict with content but is to make sure people are remaining active and 
-keeping the group updated with what they are working on. This also is good for keeping 
-people responsible. We would also like to get feedback from our stakeholders on what 
-they think of our progress after the end of ID2. They are very excited and happy with what 
-we do, but we would like to be challenged with new ideas.  
+What went well for us in ID1 was the contribution and ambition from our members. We
+have consistently held meetings twice a week (Tuesdays and Thursdays) and we have on
+average 10 of 12 members show up every time. Those are great numbers that we are very
+proud of, and think it is important for success in this course. As well, we have had great
+communication with our Stakeholder. Expectations are clear, and
+tasks/concerns/timelines are all transparent and well known within both parties. Also, our
+team has done a great job treating one another with respect and working well as a team to
+one another. Lastly, our team did a great job powering through and getting a lot of work
+done regardless of its perfect completion.
 
-**What puzzles us?** 
-The only thing puzzling us at this point is working with a new tech stack. This has caused 
-plenty of initial hiccups and time constrainst. Having to learn new things has put a slight 
-delay with work completed as expected, but it is something we are more than happy to be 
-battling through. These are good hiccups we are ready to tackle for the next ID. 
+**What went less well?**
+Though team communication and engagement were good, it could always be better. There
+are a couple members who we would like to see more efforts from, but that will come in
+the next deliverable. We were very last minute and struggled to get things done earlier
+rather than later. It left a lot of cramming and unavailability which left a lot on the table that
+did not get completed. Overall, we underestimated the project and expectations and what
+completeness would entail, and that is what went less well for us.
 
+**What do we want to try next?**
+We want to try doing daily standups and make sure everybody is involved consistently. This
+does not have to be strict with content but is to make sure people are remaining active and
+keeping the group updated with what they are working on. This also is good for keeping
+people responsible. We would also like to get feedback from our stakeholders on what
+they think of our progress after the end of ID2. They are very excited and happy with what
+we do, but we would like to be challenged with new ideas.
+
+**What puzzles us?**
+The only thing puzzling us at this point is working with a new tech stack. This has caused
+plenty of initial hiccups and time constrainst. Having to learn new things has put a slight
+delay with work completed as expected, but it is something we are more than happy to be
+battling through. These are good hiccups we are ready to tackle for the next ID.
 
 # Tech Stack
 
 [Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
-
 
 # Communication with Stakeholder
 
@@ -89,8 +95,7 @@ battling through. These are good hiccups we are ready to tackle for the next ID.
 
 **Major Items Discussed:**
 
-We met so I could grab the VR headset from Soo and be able to discuss the project in person. Our discussion mostly consisted of what our overall vision and plan with the project is and discuss the functional requirements that need to be met for this to happen. I presented our plan and goals with the stakeholder for this sprint, the next, and the overall completion. We also discussed availability during the break and planned everything we needed prior to it. We ensured we were set up and addressed all major concerns but would still be able to reach out if need be. There were no functional requirements that were needing to be changed at that time, but the procedure of how to do propose any changes was shared. We further discussed the future of their project beyond our involvement and what that would look like and entail. We also discussed any questions we had such as license, and we are going with MIT. Soo is hopeful of expanding on this project and having other parts of the body be explored the same way we are doing with the brain. She is hopeful to use this project as an example and help future groups to get inspiration and learn from. We discussed proper use and care of the headset, and using proper documentation if any other members are going to be needing to borrow it. We fortunately had a moment to discuss with one another what brought each other to be in the positions we are in and was nice to get to know the stakeholders desires, motivations, and involvement with the overall project allowing me to gain a strong grasp of what the stakeholder is truly looking for. 
-
+We met so I could grab the VR headset from Soo and be able to discuss the project in person. Our discussion mostly consisted of what our overall vision and plan with the project is and discuss the functional requirements that need to be met for this to happen. I presented our plan and goals with the stakeholder for this sprint, the next, and the overall completion. We also discussed availability during the break and planned everything we needed prior to it. We ensured we were set up and addressed all major concerns but would still be able to reach out if need be. There were no functional requirements that were needing to be changed at that time, but the procedure of how to do propose any changes was shared. We further discussed the future of their project beyond our involvement and what that would look like and entail. We also discussed any questions we had such as license, and we are going with MIT. Soo is hopeful of expanding on this project and having other parts of the body be explored the same way we are doing with the brain. She is hopeful to use this project as an example and help future groups to get inspiration and learn from. We discussed proper use and care of the headset, and using proper documentation if any other members are going to be needing to borrow it. We fortunately had a moment to discuss with one another what brought each other to be in the positions we are in and was nice to get to know the stakeholders desires, motivations, and involvement with the overall project allowing me to gain a strong grasp of what the stakeholder is truly looking for.
 
 ### Remote
 
@@ -103,15 +108,15 @@ We met so I could grab the VR headset from Soo and be able to discuss the projec
 
 Soo and I have continously been in contact with one another discussing the project and giving updates. I also send her updates every Tuesday discussing where we are at, when and where we plan to be for the next sprint, and how this looks for the scope of our overall project. We also discuss any questions or concerns we have and ensure that one another is always in the loop and that all concerns are addressed.
 
-
 # Feedback from Osgood
+
 ### Concerns from Osgood to Address
+
 [Osgood_Feedback_ID1.pdf](https://github.com/user-attachments/files/25429703/Osgood_Feedback_ID1.pdf)
 
 ### Addressed Concerns
-->addressed concerns here
 
-# Current State of System
+->addressed concerns here
 
 # Requirements
 
@@ -119,48 +124,52 @@ Soo and I have continously been in contact with one another discussing the proje
 
 ### Functional Requirements
 
-| | |
-|------------------------------------|-------------------------------------------------|
-| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about | 
-| FR-002 |  As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game | 
-| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give | 
+|        |                                                                                                                                                                                                                          |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
+| FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
+| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
 | FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore |
-| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene |
-| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain |
-| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible | 
-| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc |
-| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive |
-| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits |
+| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             |
+| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         |
+| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        |
+| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        |
+| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                                |
+| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         |
 
-### Non – Functional 
+### Non – Functional
 
-| | |
-|--------------------|-----------------------------------------------------------|
+|         |                                                                    |
+| ------- | ------------------------------------------------------------------ |
 | NFR-001 | The game must run natively (no tethered setup to another computer) |
-| NFR-002 | The maximum storage space for this game (TBD) |
-| MFR-003 | The game must deliver Educational Content (needs tweaking) |
-| NFR-004 | Game load within 5 seconds – no noticeable loadings |
-| NFR-005 | Less than 5 second animation in between scene transitions |
-| NFR-006 | There must be accessibility for motion sickness | 
-| NFR-007 | Minigame duration must not take longer than 5 mins |
-| NFR-008 | Minigame resets after player exits scene |
-| NFR-009 | Minigame should be continuous when steps away from it temporarily |
-| NFR-010 | UI displays must be readable within 1m distance |
+| NFR-002 | The maximum storage space for this game (TBD)                      |
+| MFR-003 | The game must deliver Educational Content (needs tweaking)         |
+| NFR-004 | Game load within 5 seconds – no noticeable loadings                |
+| NFR-005 | Less than 5 second animation in between scene transitions          |
+| NFR-006 | There must be accessibility for motion sickness                    |
+| NFR-007 | Minigame duration must not take longer than 5 mins                 |
+| NFR-008 | Minigame resets after player exits scene                           |
+| NFR-009 | Minigame should be continuous when steps away from it temporarily  |
+| NFR-010 | UI displays must be readable within 1m distance                    |
 
 ### ID2 Sprint Requirements
+
 -> doc here
 
 # Reports and Reviews
 
 ### Inspection Reports
--> doc here 
+
+-> doc here
 
 ### Peer Reviews
+
 -> doc here
 
 # Risk Management
 
 ### Top 10 Risk Document
+
 -> doc here
 
 ### Risk Mitigation Plan
@@ -169,70 +178,56 @@ Soo and I have continously been in contact with one another discussing the proje
 
 # Requirements Change Control Process
 
+### Approval Workflow: 
 
-### Approval Workflow:  
+1. Product Owner reviews and assigns impact level (Low/Med/High).
 
-1. Product Owner reviews and assigns impact level (Low/Med/High).  
+   - if change internal then member proposing change assigns 
 
-    - if change internal then member proposing change assigns  
+2. Team assesses in daily standup or refinement. 
 
-2. Team assesses in daily standup or refinement.  
+3. Decision: Approved (add to backlog), Rejected (with reason), Deferred. 
 
-3. Decision: Approved (add to backlog), Rejected (with reason), Deferred.  
+4. Log all in shared tracker; notify stakeholders. 
 
-4. Log all in shared tracker; notify stakeholders.  
+Rules: 
 
-Rules:  
-- Pre-sprint: Free reprioritization.  
-- Mid-sprint: Only if critical and equivalent swap available.​  
+- Pre-sprint: Free reprioritization. 
+- Mid-sprint: Only if critical and equivalent swap available.​ 
 
 ### Change Request Form
 
-| | |
-|--------------|---------------|
-| Change ID | ie. CR-001 |
-| Requestor | |
-| Date | |
-| Description | |
-| Impact | ie. scope, timeline |
-| Justification | |
-| Proposed Sprint | |
-| Team Approval | |
-| Stakeholder Sign-Off | | 
- 
+|                      |                     |
+| -------------------- | ------------------- |
+| Change ID            | ie. CR-001          |
+| Requestor            |                     |
+| Date                 |                     |
+| Description          |                     |
+| Impact               | ie. scope, timeline |
+| Justification        |                     |
+| Proposed Sprint      |                     |
+| Team Approval        |                     |
+| Stakeholder Sign-Off |                     |
 
 [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 
-
 # Planning Poker
 
-The team used Planning Poker to estimate the complexity of issues and break down tasks that were too large or unclear. This helped ensure no issue was overly complex and reduced the risk of future setbacks. Since most of the group was unfamiliar with the type of project, this process was especially valuable in refining our initial scope and clarifying expectations. 
+The team used Planning Poker to estimate the complexity of issues and break down tasks that were too large or unclear. This helped ensure no issue was overly complex and reduced the risk of future setbacks. Since most of the group was unfamiliar with the type of project, this process was especially valuable in refining our initial scope and clarifying expectations.
 
-We met in person for over an hour and a half to complete the session, discussing each issue in detail. After voting, we addressed any outlier votes, allowed team members to explain their reasoning, and then revoted. The final estimates reflect this renegotiation process. We broke down all tasks until they were no larger than approximately a 5 on the Fibonacci scale, which we used for scoring. 
+We met in person for over an hour and a half to complete the session, discussing each issue in detail. After voting, we addressed any outlier votes, allowed team members to explain their reasoning, and then revoted. The final estimates reflect this renegotiation process. We broke down all tasks until they were no larger than approximately a 5 on the Fibonacci scale, which we used for scoring.
 
 Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
 
-
-
 # ID3 Plans
-
 
 [ID3 Plan Table.pdf](https://github.com/user-attachments/files/25537974/ID3.Plan.Table.pdf)
 
-
-
 <img width="558" height="386" alt="Screenshot 2026-02-24 134806" src="https://github.com/user-attachments/assets/93211d57-67fc-45b8-908c-b1673255a36f" />
-
-
 
 <img width="558" height="386" alt="Screenshot 2026-02-24 134424" src="https://github.com/user-attachments/assets/e5da60e0-77e8-4bbe-83c9-3be3ec7cf171" />
 
-
 <img width="558" height="386" alt="Screenshot 2026-02-25 002614" src="https://github.com/user-attachments/assets/d4c50dbd-fcd7-4ddd-a495-c30d87471766" />
-
-
-
-
 
 ### Accountable Positions and Responsibilities
 
@@ -248,7 +243,6 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 **​Build Master​**
 
 - Purity Ochang (axb736)
-
 
 **Test Team​**
 
@@ -266,7 +260,6 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 - Logan Loopkey (lol699)
 
-
 ### Pair Programming Pairs
 
 - Charles(Lead) <-> John(Lead)
@@ -275,15 +268,15 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 - Joseph <-> Logan F
 - Reynan Jr. / Connor <-> Leif
 
-
 ### Meeting and Pair Programming Times
+
 **Pair Programming Times​**
+
 - February 26th, 4:00pm-5:00pm​
 
 - March 3rd, 5:00pm-630pm​
 
 - March 5th, 4:00pm-5:00pm​
-
 
 **Team Meetings:** ​
 
@@ -291,31 +284,29 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 - March 3rd 4:00pm-5:00pm (lab time)​
 
-- March 5th 5:00pm-6:30pm 
+- March 5th 5:00pm-6:30pm
 
 ### Deadlines
+
 - Feature Freeze: March 5th @ 6pm to ensure enough time for reviews and merge conflicts
 - ID3 Deadline: March 8th @ 1159pm
 
-
-**Organize and perform a bug party for social testing** 
+**Organize and perform a bug party for social testing**
 
 ## Mini Milestones for ID3
 
-| | |
-|------------------------------------|----------------------------------------------------------|
-| MM-001 | Planning poker with group at first meeting of ID3 to go through requirements and issues to negotiate complexity and restructure any issues needed |
-| MM-002 | Resolve merge conflict PR #50 script templates. Logan F, Charles, and Leif will resolve and merge into development then main |   
-| MM-003 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass |  
-| MM-004 | Reorganize folders involving editmode, playmode, and controllers folder to ensure navigation ease and overall project cleanliness to avoid blunders | 
-| MM-005 | Clean up asmdefs files for each test file to make sure they all in one testfile |  
-| MM-006 | Complete 3 peer reviews in the first week of ID3 to ensure members are on the right track and having their work  reviewed |  
-| MM-007 | Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes |  
-| MM-008 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point |  
-| MM-009 | Clean up Issue board and start fresh for ID3. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates |
-| MM-010 | Walk through ID2 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID3 and what the team needs to do moving forward |  
-
-
+|        |                                                                                                                                                                                                            |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| MM-001 | Planning poker with group at first meeting of ID3 to go through requirements and issues to negotiate complexity and restructure any issues needed                                                          |
+| MM-002 | Resolve merge conflict PR #50 script templates. Logan F, Charles, and Leif will resolve and merge into development then main                                                                               |
+| MM-003 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass                                                                               |
+| MM-004 | Reorganize folders involving editmode, playmode, and controllers folder to ensure navigation ease and overall project cleanliness to avoid blunders                                                        |
+| MM-005 | Clean up asmdefs files for each test file to make sure they all in one testfile                                                                                                                            |
+| MM-006 | Complete 3 peer reviews in the first week of ID3 to ensure members are on the right track and having their work reviewed                                                                                   |
+| MM-007 | Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes                                                                         |
+| MM-008 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
+| MM-009 | Clean up Issue board and start fresh for ID3. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
+| MM-010 | Walk through ID2 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID3 and what the team needs to do moving forward |
 
 # Group Logs
 
@@ -323,16 +314,17 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 [Meeting_Log_ID2.pdf](https://github.com/user-attachments/files/25537563/Meeting_Log_ID2.pdf)
 
-
 ### Activity Log
+
 -> doc here
 
 ### AI Use Log
+
 -> doc here
 
 # Team Knowledge Sharing
 
-The team made a better effort in documenting findings and sharing knowledge. We did a couple team meetings in which the only objective was a team learning activity, and did some learning activities during regular meetings when the time was right. The team has continued to use the Discord chat for more immediate concerns that are easy to address in such format. We also continue to take advantage of sharing important links in our #important-links text channel and continuously helping one another out when one has a concern. We have made some documentation for consistent concerns, and as well the documentation to our knowledge sharing meetings below. 
+The team made a better effort in documenting findings and sharing knowledge. We did a couple team meetings in which the only objective was a team learning activity, and did some learning activities during regular meetings when the time was right. The team has continued to use the Discord chat for more immediate concerns that are easy to address in such format. We also continue to take advantage of sharing important links in our #important-links text channel and continuously helping one another out when one has a concern. We have made some documentation for consistent concerns, and as well the documentation to our knowledge sharing meetings below.
 
 [Team_Knowledge_Sharing.pdf](https://github.com/user-attachments/files/25537322/Team_Knowledge_Sharing.pdf)
 
@@ -349,7 +341,3 @@ The team made a better effort in documenting findings and sharing knowledge. We 
 - make sure that test coverage is sensible (at least 3 per feature)
 - make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
 - make sure that semantic versioning && changelog is updated
-
-
-
-
