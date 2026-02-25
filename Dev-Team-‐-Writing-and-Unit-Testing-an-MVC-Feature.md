@@ -544,3 +544,5 @@ public class BallTest : MonoBehaviour {
 Movement for the player is handled in two ways: traditional analog movement via the left analog stick, and instant teleportation (blink) handled by pressing up on the right stick, aiming where you’d like to go, then releasing. Players are also able to make smooth, coarse turns by tilting the right stick left and right. 
 
 In previous XR sample packages, pressing the A button (or equivalent) on the right controller makes the player jump. If this functionality is reimplemented in the future, please note that players can jump off of objects they are holding because they have rigid body components attached to them. This apparently can be fixed via collision layers. 
+
+
