@@ -82,6 +82,11 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 
 # Tech Stack
 
+The biggest things to be aware of are:
+- we are developing in the Unity 2022 LTS version
+- our packages are almost entirely the XR suite for (out of the box) AR/VR functionality
+- 
+
 <img width="85%" height="auto"  alt="techstack" src="https://github.com/user-attachments/assets/2faa0feb-f310-4d14-bbf1-a5385f16588b" /><br>
 [Tech Stack.pdf](https://github.com/user-attachments/files/25535833/Tech.Stack.pdf)
 
@@ -96,7 +101,7 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 
 **Major Items Discussed:**
 
-We met so I could grab the VR headset from Soo and be able to discuss the project in person. Our discussion mostly consisted of what our overall vision and plan with the project is and discuss the functional requirements that need to be met for this to happen. I presented our plan and goals with the stakeholder for this sprint, the next, and the overall completion. We also discussed availability during the break and planned everything we needed prior to it. We ensured we were set up and addressed all major concerns but would still be able to reach out if need be. There were no functional requirements that were needing to be changed at that time, but the procedure of how to do propose any changes was shared. We further discussed the future of their project beyond our involvement and what that would look like and entail. We also discussed any questions we had such as license, and we are going with MIT. Soo is hopeful of expanding on this project and having other parts of the body be explored the same way we are doing with the brain. She is hopeful to use this project as an example and help future groups to get inspiration and learn from. We discussed proper use and care of the headset, and using proper documentation if any other members are going to be needing to borrow it. We fortunately had a moment to discuss with one another what brought each other to be in the positions we are in and was nice to get to know the stakeholders desires, motivations, and involvement with the overall project allowing me to gain a strong grasp of what the stakeholder is truly looking for.
+We met so I could grab the VR headset from Soo and be able to discuss the project in person. Our discussion mostly consisted of what our overall vision and plan with the project is and we discussed the functional requirements that need to be met for this to happen. I presented our plan and goals with the stakeholder for this sprint, the next, and the overall completion. We also discussed availability during the break and planned everything we needed prior to it. We ensured we were set up and addressed all major concerns but would still be able to reach out if need be. There were no functional requirements that were needing to be changed at that time, but the procedure of how to do propose any changes was shared. We further discussed the future of their project beyond our involvement and what that would look like and entail. We also discussed any questions we had such as license, and we are going with MIT. Soo is hopeful of expanding on this project and having other parts of the body be explored the same way we are doing with the brain. She is hopeful to use this project as an example and help future groups to get inspiration and learn from. We discussed proper use and care of the headset, and using proper documentation if any other members are going to be needing to borrow it. We fortunately had a moment to discuss with one another what brought each other to be in the positions we are in and was nice to get to know the stakeholders desires, motivations, and involvement with the overall project allowing me to gain a strong grasp of what the stakeholder is truly looking for.
 
 ### Remote
 
