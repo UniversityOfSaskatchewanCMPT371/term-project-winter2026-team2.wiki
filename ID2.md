@@ -228,7 +228,9 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 <img width="558" height="386" alt="Screenshot 2026-02-24 134424" src="https://github.com/user-attachments/assets/e5da60e0-77e8-4bbe-83c9-3be3ec7cf171" />
 
 
-<img width="558" height="386" alt="Screenshot 2026-02-24 141434" src="https://github.com/user-attachments/assets/f81bc893-d9e1-4f28-9a8d-890a08bd70e3" />
+<img width="558" height="386" alt="Screenshot 2026-02-25 002614" src="https://github.com/user-attachments/assets/d4c50dbd-fcd7-4ddd-a495-c30d87471766" />
+
+
 
 
 
