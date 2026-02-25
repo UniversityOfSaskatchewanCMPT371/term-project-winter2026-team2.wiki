@@ -80,6 +80,31 @@ We met in person for over an hour and a half to complete the session, discussing
 
 Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
 
+# Communication with Stakeholder
+
+### In person
+
+**Date:** February 11th, 2026\
+**Time:** 10:00am-11:00am\
+**Location:** In person @ Murray Library\
+**Attendees:** Dr. Soo Kim, Logan Loopkey
+
+**Major Items Discussed:**
+
+We met so I could grab the VR headset from Soo and be able to discuss the project in person. Our discussion mostly consisted of what our overall vision and plan with the project is and discuss the functional requirements that need to be met for this to happen. I presented our plan and goals with the stakeholder for this sprint, the next, and the overall completion. We also discussed availability during the break and planned everything we needed prior to it. We ensured we were set up and addressed all major concerns but would still be able to reach out if need be. There were no functional requirements that were needing to be changed at that time, but the procedure of how to do propose any changes was shared. We further discussed the future of their project beyond our involvement and what that would look like and entail. We also discussed any questions we had such as license, and we are going with MIT. Soo is hopeful of expanding on this project and having other parts of the body be explored the same way we are doing with the brain. She is hopeful to use this project as an example and help future groups to get inspiration and learn from. We discussed proper use and care of the headset, and using proper documentation if any other members are going to be needing to borrow it. We fortunately had a moment to discuss with one another what brought each other to be in the positions we are in and was nice to get to know the stakeholders desires, motivations, and involvement with the overall project allowing me to gain a strong grasp of what the stakeholder is truly looking for. 
+
+
+### Remote
+
+**Date:** Continuous every Tuesday and other times if needed
+**Time:** asynchronous\
+**Location:** Remote Via Email\
+**Attendees:** Dr. Soo Kim, Logan Loopkey
+
+**Major Items Discussed:**
+
+Soo and I have continously been in contact with one another discussing the project and giving updates. I also send her updates every Tuesday discussing where we are at, when and where we plan to be for the next sprint, and how this looks for the scope of our overall project. We also discuss any questions or concerns we have and ensure that one another is always in the loop and that all concerns are addressed.
+
 
 # Feedback from Osgood
 ### Concerns from Osgood to Address
