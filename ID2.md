@@ -5,6 +5,11 @@
 The core user facing component in our project is the main hub. <br>
 ![output](https://github.com/user-attachments/assets/f613f37a-351d-4c19-8c80-63a661979387) <br>
 
+
+In this scene, the player is transported in the middle of the room with a view of a spinning, interactive 3D brain model. Along the curved wall are six portals, each a different colour corresponding to a specific brain region. Though not implemented yet, when the player interacts with a portal, they are to be teleported from the main hub scene to the scene representing that brain region. <br>
+
+https://github.com/user-attachments/assets/f4a946e2-6cb7-40da-9bff-b09bf9326d02
+
 We implemented a ScaleOnHover System where each region of the brain scales up by 1.25 times its size on player hover.
 <img width="1232" height="520" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
 
