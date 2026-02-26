@@ -70,6 +70,15 @@ https://github.com/user-attachments/assets/ca09bbbd-9eb8-4f72-abfd-dc46cb860450
 **Risk Manager:** Joseph Obeng (yui253)\
 **Project Manager:** Reynan Jr. Castro (rnc947)
 
+## PaiR Programming Pairs
+
+- Antoinette - Derek
+- Logan F - Charles
+- John - Purity
+- Anish - Joseph / Reynan Jr.
+- Leif - Connor
+
+
 # ID1 Retrospective
 
 **What went well?**
