@@ -6,9 +6,9 @@ The core user facing component in our project is the main hub.
 
 Unity packages such as the XR Device Simulator, XR Device Controller and XR Interaction Toolkit Starter Assets were installed and utilized.
 
-- The XR Device Simulator was added to scene hierarchy to help simulate VR headset and controller movement to test gameplay on computer with keyboard and mouse inputs
+- The XR Device Simulator was added to scene hierarchy to help simulate VR headset and controller movement/interactions to test gameplay on computer with keyboard and mouse inputs
 - The XR Device Controller was used to manage the actual VR hardware input (e.g., head tracking and controller movements).
-- The Starter Assets package provided pre-configured locomotion systems and prefabs (such as XR Origin vr camera to track player movements within the game) that have pre-configured interaction scripts attached to them already.
+- The Starter Assets package provided pre-configured locomotion systems and prefabs (such as XR Origin VR camera to track player movements within the game) that have pre-configured interaction scripts attached to them already.
 
 In this scene, the player is transported in the middle of the room with an upfront view of a spinning, interactive 3D brain model. Along the curved wall are six portals, each a different colour corresponding to a specific brain region.
 
