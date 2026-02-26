@@ -199,8 +199,9 @@ Attached is the template, and inspection reports and peer reviews.
 [Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/25565412/Peer_Review_Inspection_Form.pdf)
 
 # Test Docs
-
+[VR_Brain_Game_Test_Matrix.pdf](https://github.com/user-attachments/files/25566985/VR_Brain_Game_Test_Matrix.pdf)
 [TestCase_Documentation.pdf](https://github.com/user-attachments/files/25566724/TestCase_Documentation.pdf)
+[VRGame_TestCase_Documentation.pdf](https://github.com/user-attachments/files/25566984/VRGame_TestCase_Documentation.pdf)
 
 # CI/CD Pipeline
 
