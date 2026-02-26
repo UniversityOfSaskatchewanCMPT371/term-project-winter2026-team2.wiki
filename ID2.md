@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/ca09bbbd-9eb8-4f72-abfd-dc46cb860450
 **Risk Manager:** Joseph Obeng (yui253)\
 **Project Manager:** Reynan Jr. Castro (rnc947)
 
-## PaiR Programming Pairs
+## Pair Programming Pairs
 
 - Antoinette - Derek
 - Logan F - Charles
@@ -301,7 +301,7 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 ### Activity Log
 
-[Activity_Log.pdf](https://github.com/user-attachments/files/25566973/Activity_Log.pdf)
+[Activity_Log.pdf](https://github.com/user-attachments/files/25566973/Activity_Log.pdf)\
 [Whole_Project_Activity_Log.pdf](https://github.com/user-attachments/files/25566976/Whole_Project_Activity_Log.pdf)
 
 ### AI Use Log
