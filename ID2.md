@@ -13,7 +13,6 @@ https://github.com/user-attachments/assets/f4a946e2-6cb7-40da-9bff-b09bf9326d02
 The image shown below shows the ScaleOnHover System implemented on the 3D brain model where each region of the brain scales up by 1.25 times its size on player hover.
 <img width="85%" height="auto" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
 
-
 This hub will eventually support the tooltip functionality currently in
 development for ID3 where hovering on sections of the brain will allow
 information to be given to the user. <br>
@@ -22,12 +21,9 @@ information to be given to the user. <br>
 
 Development on functionality for changing scenes through doors is complete, but has yet to be fully integrated with our main hub.
 
-Here is a sample video from one of the headsets  
+Here is a sample video from one of the headsets
 
 https://github.com/user-attachments/assets/ca09bbbd-9eb8-4f72-abfd-dc46cb860450
-
-
-
 
 # Current Roles and Responsibilities
 
@@ -99,6 +95,7 @@ plenty of initial hiccups and time sinks. Having to learn new things has delayed
 # Tech Stack
 
 The biggest things to be aware of are:
+
 - we are developing in the Unity 2022 LTS version
 - our packages are almost entirely the XR suite for (out of the box) AR/VR functionality
 - multi level logging is Unity's Debug.Log (Error/Warning)
@@ -253,38 +250,38 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 <img width="558" height="386" alt="Screenshot 2026-02-25 002614" src="https://github.com/user-attachments/assets/d4c50dbd-fcd7-4ddd-a495-c30d87471766" />
 
-### Accountable Positions and Responsibilities
+### ID3 Accountable Positions and Responsibilities
 
-**Development Team​**
+### Development Team
 
-- **Lead:** Charles Gamboa (kgv201)​
-- Connor Hamelin (crh082)​
-- Purity Ochang (axb736)​
-- Joseph Obeng (yui253)​
-- Reynan Jr. Castro (rnc947)​
-- Derek Wassill (ygi418)​
+- Charles Gamboa (kgv201)
 
-**​Build Master​**
+  - Derek Wassill (ygi418)
+  - Connor Hamelin (crh082)
+  - Joseph Obeng (yui253)
+  - Purity Ochang (axb736)
+  - Reynan Jr. Castro (rnc947)
 
-- Purity Ochang (axb736)
+### Test Team
 
-**Test Team​**
+- John Thoms (gvr812)​
 
-- **Lead:** John Thoms (gvr812)​
-- Leif Benson (xpr548)​
-- Logan Fossenier (hzv143)​
-- Anish Bhagat (cyn482)​
-- Antoinette Rubia (mar092)​
+  - Anish Bhagat (cyn482)​
+  - Antoinette Rubia (mar092)​
+  - Leif Benson (xpr548)​
+  - Logan Fossenier (hzv143)​
 
-**Risk Manager​**
-
-- Logan Fossenier (hzv143)​
-
-**Project Manager​**
+#### Project Manager
 
 - Logan Loopkey (lol699)
 
-### Pair Programming Pairs
+#### Build Master
+
+- Purity Ochang (axb736)
+
+#### Risk Manager
+
+### ID3 Pair Programming Pairs
 
 - Charles(Lead) <-> John(Lead)
 - Derek <-> Anish
@@ -292,7 +289,7 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 - Joseph <-> Logan F
 - Reynan Jr. / Connor <-> Leif
 
-### Meeting and Pair Programming Times
+### ID3 Meeting and Pair Programming Times
 
 **Pair Programming Times​**
 
@@ -310,14 +307,14 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 - March 5th 5:00pm-6:30pm
 
-### Deadlines
+### ID3 Deadlines
 
 - Feature Freeze: March 5th @ 6pm to ensure enough time for reviews and merge conflicts
 - ID3 Deadline: March 8th @ 1159pm
 
 **Organize and perform a bug party for social testing**
 
-## Mini Milestones for ID3
+## ID3 Mini Milestones
 
 |        |                                                                                                                                                                                                            |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
