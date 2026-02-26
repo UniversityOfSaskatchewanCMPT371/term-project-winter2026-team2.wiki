@@ -355,6 +355,9 @@ below.
 
 [Dev-Team-‐-Writing-and-Unit-Testing-an-MVC-Feature.html](https://github.com/user-attachments/files/25561179/Dev-Team-.-Writing-and-Unit-Testing-an-MVC-Feature.html)
 
+[Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25561977/Dev_Team_Handoff.pdf)
+
+[Test_Team_Handoff.pdf](https://github.com/user-attachments/files/25561978/Test_Team_Handoff.pdf)
 
 ### How To Review A Pull Request Team Procedures
 
