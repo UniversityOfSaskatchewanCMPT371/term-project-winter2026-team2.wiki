@@ -6,7 +6,7 @@ The core user facing component in our project is the main hub.
 
 In this scene, the player is transported in the middle of the room with an upfront view of a spinning, interactive 3D brain model. Along the curved wall are six portals, each a different colour corresponding to a specific brain region.
 
-Though not implemented yet, when the player interacts with a portal, they are to be teleported from the main hub scene to the scene representing that brain region. The same way goes for when the player 'clicks' on a brain region, they are also to be teleported to another scene representing that brain region. This teleportation plan is to be implemented and tested in the next deliverable. 
+Though not implemented yet (future plans for this), when the player interacts with a portal, they are to be teleported from the main hub scene to the scene representing that brain region. The same way goes for when the player 'clicks' on a brain region, they are also to be teleported to another scene representing that brain region.
 
 https://github.com/user-attachments/assets/f4a946e2-6cb7-40da-9bff-b09bf9326d02
 
