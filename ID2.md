@@ -5,6 +5,10 @@
 The core user facing component in our project is the main hub. <br>
 ![output](https://github.com/user-attachments/assets/f613f37a-351d-4c19-8c80-63a661979387) <br>
 
+We implemented a ScaleOnHover System where each region of the brain scales up by 1.25 times its size on player hover.
+<img width="1232" height="520" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
+
+
 This hub will eventually support the tooltip functionality currently in
 development for ID3 where hovering on sections of the brain will allow
 information to be given to the user. <br>
