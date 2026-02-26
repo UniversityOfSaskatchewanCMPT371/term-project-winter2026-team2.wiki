@@ -246,6 +246,47 @@ We met in person for over an hour and a half to complete the session, discussing
 
 Our session was derailed when the online Planning Poker tool that was in the syllabus hit a paywall, causing us to lose some earlier data. However, we continued the process, and then ran in to the same issue. We then reconstructed our decisions through discussion and finalized the refined tasks on our GitHub Kanban board. Overall, the session was highly productive and will be repeated throughout the project. We have decided to attempt using [Free Planning Poker | Quick & Easy Estimates](https://free-planning-poker.com/) and if that does not work out, we will try another alternative in person such as using cards.
 
+# Group Logs
+
+### Meeting Log
+
+[Meeting_Log_ID2.pdf](https://github.com/user-attachments/files/25537563/Meeting_Log_ID2.pdf)
+
+### Activity Log
+
+-> doc here
+
+### AI Use Log
+
+-> doc here
+
+# Team Knowledge Sharing
+
+The team made a better effort in documenting findings and sharing knowledge. We did a couple team meetings in which the only objective was a team learning activity, and did some learning activities during regular meetings when the time was right. The team has continued to use the Discord chat for more immediate concerns that are easy to address in such format. We also continue to take advantage of sharing important links in our #important-links text channel and continuously helping one another out when one has a concern. We have made some documentation for consistent concerns, and as well the documentation to our knowledge sharing meetings
+below.
+
+[Team_Knowledge_Sharing.pdf](https://github.com/user-attachments/files/25537322/Team_Knowledge_Sharing.pdf)
+
+[Dev-Team-‐-Writing-and-Unit-Testing-an-MVC-Feature.html](https://github.com/user-attachments/files/25561179/Dev-Team-.-Writing-and-Unit-Testing-an-MVC-Feature.html)
+
+[Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25561977/Dev_Team_Handoff.pdf)
+
+[Test_Team_Handoff.pdf](https://github.com/user-attachments/files/25561978/Test_Team_Handoff.pdf)
+
+### How To Review A Pull Request Team Procedures
+
+- make sure the Pull Request has the appropriate ID tag
+- make sure that there are no merge conflicts, if there are the writer should merge the ID branch (ex. "Development") into their branch
+- look at the "Files changed" tab and review all code files. There will be automatically generated files like ".meta" that can be looked at briefly but - can be assumed to be correct if the code is correct. So focus on .cs files, .jsons that are human written, and check that folder structure is being respected
+- comment on the files which will start a "review"
+- make sure that informal/formal specifications of methods (pre-conditions, post-conditions + return values) and classes (invariants, history properties, algebraic properties)
+- make sure that comments are sufficient and code is readable (obscure parts can be refactored or commented)
+- make sure that there are no loose ends (stubs that are forgotten, TODOs)
+- make sure that any visual components are functional (test locally / request video + photo)
+- make sure that test coverage is sensible (at least 3 per feature)
+- make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
+- make sure that semantic versioning && changelog is updated
+
 # ID3 Plans
 
 [ID3 Plan Table.pdf](https://github.com/user-attachments/files/25537974/ID3.Plan.Table.pdf)
@@ -336,44 +377,3 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 | MM-008 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
 | MM-009 | Clean up Issue board and start fresh for ID3. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
 | MM-010 | Walk through ID2 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID3 and what the team needs to do moving forward |
-
-# Group Logs
-
-### Meeting Log
-
-[Meeting_Log_ID2.pdf](https://github.com/user-attachments/files/25537563/Meeting_Log_ID2.pdf)
-
-### Activity Log
-
--> doc here
-
-### AI Use Log
-
--> doc here
-
-# Team Knowledge Sharing
-
-The team made a better effort in documenting findings and sharing knowledge. We did a couple team meetings in which the only objective was a team learning activity, and did some learning activities during regular meetings when the time was right. The team has continued to use the Discord chat for more immediate concerns that are easy to address in such format. We also continue to take advantage of sharing important links in our #important-links text channel and continuously helping one another out when one has a concern. We have made some documentation for consistent concerns, and as well the documentation to our knowledge sharing meetings
-below.
-
-[Team_Knowledge_Sharing.pdf](https://github.com/user-attachments/files/25537322/Team_Knowledge_Sharing.pdf)
-
-[Dev-Team-‐-Writing-and-Unit-Testing-an-MVC-Feature.html](https://github.com/user-attachments/files/25561179/Dev-Team-.-Writing-and-Unit-Testing-an-MVC-Feature.html)
-
-[Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25561977/Dev_Team_Handoff.pdf)
-
-[Test_Team_Handoff.pdf](https://github.com/user-attachments/files/25561978/Test_Team_Handoff.pdf)
-
-### How To Review A Pull Request Team Procedures
-
-- make sure the Pull Request has the appropriate ID tag
-- make sure that there are no merge conflicts, if there are the writer should merge the ID branch (ex. "Development") into their branch
-- look at the "Files changed" tab and review all code files. There will be automatically generated files like ".meta" that can be looked at briefly but - can be assumed to be correct if the code is correct. So focus on .cs files, .jsons that are human written, and check that folder structure is being respected
-- comment on the files which will start a "review"
-- make sure that informal/formal specifications of methods (pre-conditions, post-conditions + return values) and classes (invariants, history properties, algebraic properties)
-- make sure that comments are sufficient and code is readable (obscure parts can be refactored or commented)
-- make sure that there are no loose ends (stubs that are forgotten, TODOs)
-- make sure that any visual components are functional (test locally / request video + photo)
-- make sure that test coverage is sensible (at least 3 per feature)
-- make sure that multi-level logging is being used (Debug.Log / Debug.Warning / Debug.Error)
-- make sure that semantic versioning && changelog is updated
