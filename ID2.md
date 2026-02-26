@@ -192,19 +192,14 @@ This document contains short explainers that briefly state how/where/why/what (w
 | NFR-009 | Minigame should be continuous when steps away from it temporarily  |
 | NFR-010 | UI displays must be readable within 1m distance                    |
 
-### ID2 Sprint Requirements
-
--> doc here
 
 # Reports and Reviews
 
-### Inspection Reports
+### Inspection and Peer Reviews
 
--> doc here
 
-### Peer Reviews
+[Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/25565412/Peer_Review_Inspection_Form.pdf)
 
--> doc here
 
 # Risk Management
 
