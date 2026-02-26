@@ -153,11 +153,15 @@ Soo and I have continously been in contact with one another discussing the proje
 
 ### Concerns from Osgood to Address
 
+This document contains the concerns furnished by Professor Osgood.
+
 [Osgood_Feedback_ID1.pdf](https://github.com/user-attachments/files/25429703/Osgood_Feedback_ID1.pdf)
 
 ### Addressed Concerns
 
-->addressed concerns here
+This document contains short explainers that briefly state how/where/why/what (we) adress(es) the concerns, one by one.
+
+[Addressed_Osgood_Concerns.pdf](https://github.com/user-attachments/files/25564053/Addressed_Osgood_Concerns.pdf)
 
 # Requirements
 
