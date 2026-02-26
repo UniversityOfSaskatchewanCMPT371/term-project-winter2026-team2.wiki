@@ -233,7 +233,17 @@ Attached is the template, and inspection reports and peer reviews.
 
 This document contains the current and former Top 10 risks. It also has our mitigation strategies and contingency plans for each risk laid out clearly.
 
+[Risk Document.pdf](https://github.com/user-attachments/files/25566962/Risk.Document.pdf)
+
+
 Below are the slides I made for the presentation, because they include the risk severity analysis and further show the changes in severity / likelihood (as some risks got more severe and others lessened). At first glance it looks like we are now in a much riskier state than initially, but that is just because we are being realistic as opposed to optimitic about the dangers we face.
+
+![Slide15](https://github.com/user-attachments/assets/75333dc9-ba69-42af-9b07-884a250526a4)
+![Slide16](https://github.com/user-attachments/assets/ca64458f-b0dd-465c-b68c-1444bc57f681)
+![Slide17](https://github.com/user-attachments/assets/7d5c158c-dd07-4d5e-acf7-8faf6eb14c64)
+![Slide18](https://github.com/user-attachments/assets/a9736726-f8c2-420d-a958-e24797314a15)
+![Slide19](https://github.com/user-attachments/assets/8b094674-73f2-422a-8b02-056ecd0cad2d)
+![Slide20](https://github.com/user-attachments/assets/b5f9f38d-3863-419a-a5c5-6d2de348637a)
 
 As a fun note, most risks identified came to fruition, but most did not bite us in the butt because of our mitigation measures.
 
@@ -290,7 +300,8 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 ### Activity Log
 
--> doc here
+[Activity_Log.pdf](https://github.com/user-attachments/files/25566973/Activity_Log.pdf)
+[Whole_Project_Activity_Log.pdf](https://github.com/user-attachments/files/25566976/Whole_Project_Activity_Log.pdf)
 
 ### AI Use Log
 
