@@ -205,6 +205,30 @@ Attached is the template, and inspection reports and peer reviews.
 [TestCase_Documentation.pdf](https://github.com/user-attachments/files/25566724/TestCase_Documentation.pdf)
 
 
+# CI/CD Pipeline
+
+### Work Done
+- Set up GitHub Actions CI/CD workflows for automated testing
+- Implemented Unity test automation using `game-ci/unity-test-runner`
+- Created a reusable `unity-setup` composite action for checkout and caching
+- Implemented Unity Library caching to reduce pipeline execution time
+- Secured Unity authentication using GitHub Secrets
+
+### Work In Progress
+- Expanding Unity test coverage (Edit Mode and Play Mode)
+- Automate the building process for WebGL
+- Implement automated Unity WebGL builds using `game-ci/unity-builder`
+- Improving pipeline performance through caching
+- Add Android as a build target for Meta Quest 3S compatibility
+
+### Work Planned
+- Add automatic deployment of WebGL builds
+- Implement test coverage reporting
+- Expand multi-platform builds (Windows, mac, etc.)
+- Add static code analysis and linting
+
+
+
 # Risk Management
 
 ### Top 10 Risk Document
