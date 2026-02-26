@@ -306,7 +306,9 @@ Our session was derailed when the online Planning Poker tool that was in the syl
 
 ### AI Use Log
 
--> doc here
+12:03 a.m. addition sorry
+
+[AI_Log.pdf](https://github.com/user-attachments/files/25567084/AI_Log.pdf)
 
 # Team Knowledge Sharing
 
