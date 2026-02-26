@@ -192,8 +192,6 @@ This document contains short explainers that briefly state how/where/why/what (w
 | NFR-009 | Minigame should be continuous when steps away from it temporarily  |
 | NFR-010 | UI displays must be readable within 1m distance                    |
 
-
-
 # Inspection and Peer Reviews
 
 Attached is the template, and inspection reports and peer reviews.
@@ -204,10 +202,10 @@ Attached is the template, and inspection reports and peer reviews.
 
 [TestCase_Documentation.pdf](https://github.com/user-attachments/files/25566724/TestCase_Documentation.pdf)
 
-
 # CI/CD Pipeline
 
 ### Work Done
+
 - Set up GitHub Actions CI/CD workflows for automated testing
 - Implemented Unity test automation using `game-ci/unity-test-runner`
 - Created a reusable `unity-setup` composite action for checkout and caching
@@ -215,6 +213,7 @@ Attached is the template, and inspection reports and peer reviews.
 - Secured Unity authentication using GitHub Secrets
 
 ### Work In Progress
+
 - Expanding Unity test coverage (Edit Mode and Play Mode)
 - Automate the building process for WebGL
 - Implement automated Unity WebGL builds using `game-ci/unity-builder`
@@ -222,22 +221,23 @@ Attached is the template, and inspection reports and peer reviews.
 - Add Android as a build target for Meta Quest 3S compatibility
 
 ### Work Planned
+
 - Add automatic deployment of WebGL builds
 - Implement test coverage reporting
 - Expand multi-platform builds (Windows, mac, etc.)
 - Add static code analysis and linting
 
-
-
 # Risk Management
 
 ### Top 10 Risk Document
 
--> doc here
+This document contains the current and former Top 10 risks. It also has our mitigation strategies and contingency plans for each risk laid out clearly.
 
-### Risk Mitigation Plan
+Below are the slides I made for the presentation, because they include the risk severity analysis and further show the changes in severity / likelihood (as some risks got more severe and others lessened). At first glance it looks like we are now in a much riskier state than initially, but that is just because we are being realistic as opposed to optimitic about the dangers we face.
 
-### Something else here I am forgetting
+As a fun note, most risks identified came to fruition, but most did not bite us in the butt because of our mitigation measures.
+
+Another note, you may find that the hours entered in the time log were perhaps smaller than expected. Through the huge number of hours I spent reviewing PRs, I got to see a lot of the state of the system, watch our development processes, and talk to team members. So lots of the risk elicitation came through that inspection work.
 
 # Requirements Change Control Process
 
