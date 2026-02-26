@@ -11,7 +11,7 @@ Though not implemented yet, when the player interacts with a portal, they are to
 https://github.com/user-attachments/assets/f4a946e2-6cb7-40da-9bff-b09bf9326d02
 
 The image shown below shows the ScaleOnHover System implemented on the 3D brain model where each region of the brain scales up by 1.25 times its size on player hover.
-<img width="1200" height="570" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
+<img width="85%" height="auto" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
 
 
 This hub will eventually support the tooltip functionality currently in
