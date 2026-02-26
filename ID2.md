@@ -14,10 +14,15 @@ In this scene, the player is transported in the middle of the room with an upfro
 
 Though not implemented yet (future plans for this), when the player interacts with a portal, they are to be teleported from the main hub scene to the scene representing that brain region. The same way goes for when the player 'clicks' on a brain region, they are also to be teleported to another scene representing that brain region.
 
-https://github.com/user-attachments/assets/f4a946e2-6cb7-40da-9bff-b09bf9326d02
 
-The image shown below shows the ScaleOnHover System implemented on the 3D brain model where each region of the brain scales up by 1.25 times its size on player hover.
-<img width="85%" height="auto" alt="hover_parietal" src="https://github.com/user-attachments/assets/f178d976-183e-43c3-a7f3-98b06aee61cf" />
+https://github.com/user-attachments/assets/eca1f98b-1c16-4fb0-a270-5263957ce1fc
+
+
+The video shown below shows the ScaleOnHover System implemented on the 3D brain model where each region of the brain scales up by 1.25 times its size on player hover.
+
+https://github.com/user-attachments/assets/fc8db4ab-ed51-4953-a966-cf24af67142e
+
+
 
 This hub will eventually support the tooltip functionality currently in
 development for ID3 where hovering on sections of the brain will allow
