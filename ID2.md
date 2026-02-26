@@ -17,6 +17,13 @@ information to be given to the user. <br>
 
 Development on functionality for changing scenes through doors is complete, but has yet to be fully integrated with our main hub.
 
+Here is a sample video from one of the headsets  
+
+https://github.com/user-attachments/assets/ca09bbbd-9eb8-4f72-abfd-dc46cb860450
+
+
+
+
 # Current Roles and Responsibilities
 
 ### Development Team
