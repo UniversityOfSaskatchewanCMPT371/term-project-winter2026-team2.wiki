@@ -192,14 +192,11 @@ This document contains short explainers that briefly state how/where/why/what (w
 | NFR-009 | Minigame should be continuous when steps away from it temporarily  |
 | NFR-010 | UI displays must be readable within 1m distance                    |
 
-
-
 # Inspection and Peer Reviews
 
 Attached is the template, and inspection reports and peer reviews.
 
 [Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/25565412/Peer_Review_Inspection_Form.pdf)
-
 
 # Risk Management
 
@@ -207,7 +204,11 @@ Attached is the template, and inspection reports and peer reviews.
 
 This document contains the current and former Top 10 risks. It also has our mitigation strategies and contingency plans for each risk laid out clearly.
 
--> doc here
+Below are the slides I made for the presentation, because they include the risk severity analysis and further show the changes in severity / likelihood (as some risks got more severe and others lessened). At first glance it looks like we are now in a much riskier state than initially, but that is just because we are being realistic as opposed to optimitic about the dangers we face.
+
+As a fun note, most risks identified came to fruition, but most did not bite us in the butt because of our mitigation measures.
+
+Another note, you may find that the hours entered in the time log were perhaps smaller than expected. Through the huge number of hours I spent reviewing PRs, I got to see a lot of the state of the system, watch our development processes, and talk to team members. So lots of the risk elicitation came through that inspection work.
 
 # Requirements Change Control Process
 
