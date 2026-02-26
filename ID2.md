@@ -205,11 +205,9 @@ Attached is the template, and inspection reports and peer reviews.
 
 ### Top 10 Risk Document
 
+This document contains the current and former Top 10 risks. It also has our mitigation strategies and contingency plans for each risk laid out clearly.
+
 -> doc here
-
-### Risk Mitigation Plan
-
-### Something else here I am forgetting
 
 # Requirements Change Control Process
 
