@@ -193,10 +193,10 @@ This document contains short explainers that briefly state how/where/why/what (w
 | NFR-010 | UI displays must be readable within 1m distance                    |
 
 
-# Reports and Reviews
 
-### Inspection and Peer Reviews
+# Inspection and Peer Reviews
 
+Attached is the template, and inspection reports and peer reviews.
 
 [Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/25565412/Peer_Review_Inspection_Form.pdf)
 
