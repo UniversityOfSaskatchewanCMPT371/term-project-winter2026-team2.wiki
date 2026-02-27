@@ -39,6 +39,14 @@ its state we are putting that in the README.md to stay DRY.
 
 Requirements, Policies and Important Links
 
+## Presentations
+
+ID1 - [ID1 Presentation.pdf](https://github.com/user-attachments/files/25590645/ID1.Presentation.pdf)
+
+ID2 - [ID2.Presentation (1).pdf](https://github.com/user-attachments/files/25590647/ID2.Presentation.1.pdf)
+
+
+
 ## Important Reminders
 
 #### Git Usage
