@@ -1,8 +1,8 @@
 ## ID3
 - February 28th @ midnight: Mini-game outlines due for all lobes
 - March 1st @ midnight: All PR's closed and all outstanding merge conflicts resolved (all stuff from previous ID)
+- March 1st @ midnight: First room (occipital lobe) should be complete that others can draw from to start their own lobes
 - March 3rd @ midnight: 50% of game implementations should be complete for all members
-- March 3rd @ midnight: First room should be complete that others can draw from to start their own lobes
 - March 5th @ midnight: Game should be incorperated in the respective lobe room
 - March 5th @ midnight: Game should be complete or no less than 80% and communicated with stakeholder and filed requirements change request & accepted
 - March 5th @ midnight: FEATURE FREEZE
