@@ -33,5 +33,256 @@
 - Derek <-> Anish
 - Purity <-> Antoinette
 - joseph <-> Logan F
-- Reynan Jr/Connor <-> Leif
+- Connor <-> Leif\
+
+Reynan Jr. will be implementing a room first that will be able to be cloned for others to use in their rooms. Reynan will be a hybrid with all groups focused on room implementation.
+
+# ID Plans and Outlines
+
+# Cerebrum
+
+### Cerebrum Room
+
+**Overview**
+
+Your cerebrum is the largest part of your brain and handles conscious thoughts and actions.
+Different areas within your cerebrum also have different responsibilities, like language,
+behaviour, sensory processing and more. Areas of your brain also commonly work together on
+the same tasks, helping you understand what’s happening in the world around you.
+
+<img width="376" height="284" alt="Image" src="https://github.com/user-attachments/assets/cac212a7-ffdd-4a62-9051-411bf9783fd3" />
+
+
+- Layout will look like a science experimental lab with portals leading to other parts of the
+    cerebrum. As well as the brain on the side for easy navigation.
+- Orange color theme (optional)
+- Minigame in the middle of the room
+
+## Cerebrum Game
+
+## Sensory Sorting Game (subject to change)
+
+The Cerebrum is the largest part of the brain and within it is where the lobes are. The reasoning of this game is it uses skills from all four lobes.
+
+
+The minigame of choice is called Sensory Sorting. The objective is to sort objects in their
+respective containers. The challenge is the changing categories: the player only progresses if the
+object gathered fits the specified category. Objects spawned are randomized, but one or two will
+always fit the category. They can be anything from food to couches, but they can only spawn in
+the dedicated minigame area. Objects outside the minigame can still be used as part of the game
+to progress.
+
+<img width="621" height="377" alt="Image" src="https://github.com/user-attachments/assets/12c14c15-5b7f-4e26-b8d1-daafd0fd73e9" />
+
+
+## Gameplay Mechanics
+
+- Draggable objects
+    o Everything can be picked up or dragged.
+- Dedicated play area (but not limited to)
+    o The game will have its own space where the player can just stay and play. But
+       they are not limited to staying in that area to progress; objects around the room
+       can also be used to progress to promote exploration.
+- Changing categories
+    o Categories can change, and the frequency depends on the difficulty level.
+    o Categories include:
+       ▪ Color
+       ▪ Shape
+       ▪ Sound
+       ▪ Size
+       ▪ Weight
+- How to win
+    o Objects that fit the category will give points.
+    o Each difficulty will have its own preset number of points to complete the game.
+    o Once the goal point is reached, all the objects spawned will disappear. The game
+       resets to its original state.
+
+
+## Difficulty
+
+Difficulty can range from:
+
+- Number of items to find and sort
+- Category combination
+- Objects spawn around the room instead of just the play area
+- Timer length
+
+### User Experience
+
+#### In-Game UI
+
+- A timer that displays the time left until the game ends.
+- A green and red circle text that displays the player’s points and the points needed to win.
+- A text displaying the category
+- An exit and reset button
+
+#### Feedback
+
+- Objects that are of correct category are highlighted when picked up or dragged
+- Audio + colour + light cues for correct/incorrect objects
+- Audio + colour + light cues for low time remaining
+
+#### Controller Interactions
+
+- Trigger Buttons
+     Drag/Pick up objects
+     Click exit or reset button
+- Regular Locomotion
+     Player can walk around to find objects
+- Release Trigger
+     Release objects to throw objects
+
+### Content Scope
+
+### Game
+
+- 5 - 15 unique objects (used for all difficulties)
+- Playtime should take around 5 minutes (+3 for each difficulty level)
+
+
+#### Visual Design
+
+- Visually appealing and contrasting text for display
+- Particle effects for winning
+- Low-poly 3D models
+
+#### Audio
+
+- Background music
+- Interactive sounds
+
+
+
+
+# Frontal Lobe
+
+## Frontal Lobe Room
+
+to be done
+
+## Frontal Lobe Logic Path Game
+
+### Overview
+
+For one of our minigames, we decided to go with the idea of a logic path game.
+Inspired by the mobile game Flow Free, we decided we wanted to implement
+something like that in our VR experience. Best designed for our Frontal Lobe
+area of our game, the logic path game will challenge the user’s thinking and
+problem-solving ability.
+
+### Inspiration
+
+<img width="204" height="191" alt="Image" src="https://github.com/user-attachments/assets/9c867798-ecb2-4099-b63d-2f2f19ef4501" />
+
+```
+Figure 1 : Flow Free by Big Duck Games https://www.bigduckgames.com/flowfree
+```
+### Gameplay Mechanics
+
+### Pipe Connection Mechanics
+
+- Grid based puzzle board
+    o 3D grid inside of the Frontal Lobe area
+- Coloured endpoint connections
+    o Matching coloured dots for the user to connect to
+- Pipe drawings
+    o As the user moves from endpoints, a pipeline should be drawn
+- Grid cells
+    o Each grid should have a clear distinction between other cells, as
+       well as no overlapping should occur
+- How to win
+    o After all matching endpoints are connected, the puzzle is complete
+
+
+### Game Rules
+
+- Colour matching
+    o Each coloured endpoint should be connected to the matching
+       colour
+- No overlaps
+    o Pipes cannot cross over each other
+- No blank spaces
+    o For the puzzle to be complete, all spaces of the grid must be
+       occupied by a section of a pipe
+- No branching
+    o All pipes are single line paths, there will be no branching
+
+### Difficulty
+
+- 4x4 grids with 3 or 4 coloured pairs
+- 5x5 grids with 4 or 5 coloured pairs
+- 6x6 grids with 5 or 6 coloured pairs
+
+### User Experience
+
+#### In-Game UI
+
+- Puzzle Display
+    o Clear visualization of the endpoints, grids, paths
+- Reset Button
+    o The user can press a reset button to restart the puzzle if they get
+       stuck
+- Hint System
+    o The user can press a hint button to show one of the possible paths
+- Progress Indicator
+    o The count of the puzzle will be displayed so the user can see how
+       far they need to go to finish the game
+
+
+#### Feedback
+
+- Real-Time Pipe Visualization
+    o As the user is dragging the endpoints, pipes will render smoothly
+       with the associated colour
+- Validation Feedback
+    o Background colour flashes green when a coloured pair is
+       connected, flashes red if wrong colour is connected
+- Audio Cues
+    o Click/snapping sounds as pipe is drawn through the grids, a chime
+       plays when the puzzle is complete
+- Level Completion Screen
+    o After completing a level, the grid shows that the level is complete,
+       with the time it took, and the number of moves taken
+
+#### Controller Interactions
+
+- Trigger Buttons
+    o Holding the trigger button allows the pipes to be drawn
+- Moving Controller
+    o Physically moving the controller determines what direction the
+       pipes will be drawn
+- Releasing Trigger
+    o Releasing the trigger button confirms the placement of the pipe
+
+### Content Scope
+
+#### Puzzle Count
+
+- 3 - 5 total puzzles
+- May focus on only 4x4 and 5x5 grids for the time we have
+- Per-puzzle time should be around 2-5 minutes
+- Total minigame duration should be 10 - 15 minutes
+- Focus on quality more than quantity
+
+
+#### Visual Design
+
+- Vibrant Colours
+- Grid Visualization
+    o Clear indication on which grids are being interacted with
+- Smooth pipe rendering
+- Simple 3D models
+
+#### Audio
+
+- Background ambiance
+- Interactive sounds
+
+
+
+
+
+
+
+
  
