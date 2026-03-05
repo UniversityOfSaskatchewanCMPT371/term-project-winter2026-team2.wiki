@@ -26,7 +26,7 @@
 ### Project Manager 
 - Logan Loopkey (lol699)
 
-## Pair Programming Pairs
+## Buddy Programming Pairs
 
    Dev        Test
 - Charles (Lead) <-> John (Lead)
