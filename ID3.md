@@ -39,6 +39,8 @@ Reynan Jr. will be implementing a room first that will be able to be cloned for 
 
 # ID Plans and Outlines
 
+
+
 Below are plans and outlines that were made for implementation this deliverable. Each pair of members are responsible for a room and a game, and final completion of rooms and 2-3 games will extend to ID4. Members will have a "base" room that is in heavy need of decoration and designing but will be functionable enough to incorperate their game in to the room. 
 
 ## Cerebrum
