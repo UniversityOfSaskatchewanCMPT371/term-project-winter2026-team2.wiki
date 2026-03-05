@@ -39,9 +39,14 @@ Reynan Jr. will be implementing a room first that will be able to be cloned for 
 
 # ID Plans and Outlines
 
-A concern and drag on productivity and knowing of task deadlines and procrastination was resulted from the lack of creating internal deadlines throughout the deliverables. Our response, simply to make a schedule planner and deadlines for our deliverable. Below is our Wiki page outlining our deadlines.\
+A concern and drag on productivity and knowing of task deadlines and procrastination was resulted from the lack of creating internal deadlines throughout the deliverables. Our response, simply to make a schedule planner and deadlines for our deliverable. Below is our Wiki page outlining our deadlines.
 
-**[Project Schedule] (Project Schedule)** – Schedule Deadlines
+**[Project Schedule](Project-Schedule)** – Schedule Deadlines Wiki page
+
+
+ID3 plans for team 2 ->
+[ID3 Plan Table.pdf](https://github.com/user-attachments/files/25779756/ID3.Plan.Table.pdf)
+
 
 
 Below are plans and outlines that were made for implementation this deliverable. Each pair of members are responsible for a room and a game, and final completion of rooms and 2-3 games will extend to ID4. Members will have a "base" room that is in heavy need of decoration and designing but will be functionable enough to incorperate their game in to the room. 
