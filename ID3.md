@@ -1,8 +1,28 @@
 # Accountable Roles and Responsibilities
 
+For the accountable positions (Project Manager, Build Master, Risk Manager,
+Dev Team Lead, Test Team Lead) you may find the respective shadow position
+listed **_italicized_** beneath the accountable individual.
+
+### Project Manager
+
+- Logan Loopkey (lol699) <br>
+  _Derek Wassill (ygi418)_
+
+### Build Master
+
+- Purity Ochang (axb736) <br>
+  _Antoinette Rubia (mar092)_
+
+### Risk Manager
+
+- Logan Fossenier (hzv143) <br>
+  _Logan Loopkey (lol699)_
+
 ## Development Team
 
-- **Lead** Charles Gamboa (kgv201)
+- **Lead** Charles Gamboa (kgv201) <br>
+  _Connor Hamelin (crh082)_
   - Connor Hamelin (crh082)
   - Derek Wassill (ygi418)
   - Joseph Obeng (yui253)
@@ -11,23 +31,12 @@
 
 ## Test Team
 
-- **Lead** John Thoms (gvr812)
+- **Lead** John Thoms (gvr812) <br>
+  _Leif Benson (xpr548)_
   - Anish Bhagat (cyn482)
   - Antoinette Rubia (mar092)
   - Leif Benson (xpr548)
   - Logan Fossenier (hzv143)
-
-### Project Manager
-
-- Logan Loopkey (lol699)
-
-### Build Master
-
-- Purity Ochang (axb736)
-
-### Risk Manager
-
-- Logan Fossenier (hzv143)
 
 ## Buddy Programming Pairs
 
