@@ -349,6 +349,8 @@ Scenario: Completing game
 - And all lines are now complete
 - Then game is completed
 
+# Scenes of Brain Regions
+
 ## Cerebrum
 <img width="25%" alt="Screenshot 2026-03-05 234641" src="https://github.com/user-attachments/assets/dc615464-5e56-4ce8-a6a3-c6763772a75e" />
 <img width="25%" alt="Screenshot 2026-03-05 234748" src="https://github.com/user-attachments/assets/f79e8e62-afca-454d-868a-4ab35d2b2153" />
