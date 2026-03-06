@@ -368,8 +368,8 @@ Scenario: Completing game
 <img width="25%" alt="Screenshot 2026-03-05 234835" src="https://github.com/user-attachments/assets/ac51a0e2-0ace-4f46-9ad2-405dec766f98" />
 
 ## Temporal Lobe
-<img width="50" alt="Screenshot 2026-03-05 234712" src="https://github.com/user-attachments/assets/607edcf6-104d-4ad6-9156-8c6c6933dcf3" />
-<img width="50" alt="Screenshot 2026-03-05 234918" src="https://github.com/user-attachments/assets/f7ef1f7c-cf82-4925-9f5d-579085fbebb3" />
+<img width="25%" alt="Screenshot 2026-03-05 234712" src="https://github.com/user-attachments/assets/607edcf6-104d-4ad6-9156-8c6c6933dcf3" />
+<img width="25%" alt="Screenshot 2026-03-05 234918" src="https://github.com/user-attachments/assets/f7ef1f7c-cf82-4925-9f5d-579085fbebb3" />
 
 
 
