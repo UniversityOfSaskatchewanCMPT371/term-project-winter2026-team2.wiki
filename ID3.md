@@ -1,3 +1,20 @@
+# State of the system
+
+## Implemented and Merged to Main
+
+### MVC Script Templating
+
+Unity allows you to setup template scripts to create code files from. Charles
+finished the script templates PR and so we can now ensure our usage of the
+architecture is standardized plus dev time is shortened.
+
+This image shows the editor view to create any of the templates.
+
+This image shows the controller template's output .cs when the filename given
+is `newController`.
+
+## Being Polished for ID4
+
 # Accountable Roles and Responsibilities
 
 For the accountable positions (Project Manager, Build Master, Risk Manager,
