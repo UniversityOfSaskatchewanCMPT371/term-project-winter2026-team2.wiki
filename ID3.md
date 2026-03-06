@@ -10,8 +10,13 @@ architecture is standardized plus dev time is shortened.
 
 This image shows the editor view to create any of the templates.
 
+<img width="66%" height="auto" alt="script-create" src="https://github.com/user-attachments/assets/40549e3c-ed4c-449a-9fc5-4374d71c58b8" />
+
 This image shows the controller template's output .cs when the filename given
 is `newController`.
+
+<img width="66%" height="auto" alt="controller-templated" src="https://github.com/user-attachments/assets/a8bd6ef5-d494-4e02-bfce-e6cc539dad7e" />
+
 
 ## Being Polished for ID4
 
