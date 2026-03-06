@@ -70,100 +70,6 @@ the same tasks, helping you understand what’s happening in the world around yo
 - Orange color theme (optional)
 - Minigame in the middle of the room
 
-## Cerebrum Game
-
-## Sensory Sorting Game (subject to change)
-
-The Cerebrum is the largest part of the brain and within it is where the lobes are. The reasoning of this game is it uses skills from all four lobes.
-
-
-The minigame of choice is called Sensory Sorting. The objective is to sort objects in their
-respective containers. The challenge is the changing categories: the player only progresses if the
-object gathered fits the specified category. Objects spawned are randomized, but one or two will
-always fit the category. They can be anything from food to couches, but they can only spawn in
-the dedicated minigame area. Objects outside the minigame can still be used as part of the game
-to progress.
-
-<img width="621" height="377" alt="Image" src="https://github.com/user-attachments/assets/12c14c15-5b7f-4e26-b8d1-daafd0fd73e9" />
-
-
-## Gameplay Mechanics
-
-- Draggable objects
-    o Everything can be picked up or dragged.
-- Dedicated play area (but not limited to)
-    o The game will have its own space where the player can just stay and play. But
-       they are not limited to staying in that area to progress; objects around the room
-       can also be used to progress to promote exploration.
-- Changing categories
-    o Categories can change, and the frequency depends on the difficulty level.
-    o Categories include:
-       ▪ Color
-       ▪ Shape
-       ▪ Sound
-       ▪ Size
-       ▪ Weight
-- How to win
-    o Objects that fit the category will give points.
-    o Each difficulty will have its own preset number of points to complete the game.
-    o Once the goal point is reached, all the objects spawned will disappear. The game
-       resets to its original state.
-
-
-## Difficulty
-
-Difficulty can range from:
-
-- Number of items to find and sort
-- Category combination
-- Objects spawn around the room instead of just the play area
-- Timer length
-
-### User Experience
-
-#### In-Game UI
-
-- A timer that displays the time left until the game ends.
-- A green and red circle text that displays the player’s points and the points needed to win.
-- A text displaying the category
-- An exit and reset button
-
-#### Feedback
-
-- Objects that are of correct category are highlighted when picked up or dragged
-- Audio + colour + light cues for correct/incorrect objects
-- Audio + colour + light cues for low time remaining
-
-#### Controller Interactions
-
-- Trigger Buttons
-     Drag/Pick up objects
-     Click exit or reset button
-- Regular Locomotion
-     Player can walk around to find objects
-- Release Trigger
-     Release objects to throw objects
-
-### Content Scope
-
-### Game
-
-- 5 - 15 unique objects (used for all difficulties)
-- Playtime should take around 5 minutes (+3 for each difficulty level)
-
-
-#### Visual Design
-
-- Visually appealing and contrasting text for display
-- Particle effects for winning
-- Low-poly 3D models
-
-#### Audio
-
-- Background music
-- Interactive sounds
-
-
 
 
 ## Frontal Lobe
@@ -372,5 +278,102 @@ Scenario: Completing game
 <img width="25%" alt="Screenshot 2026-03-05 234918" src="https://github.com/user-attachments/assets/f7ef1f7c-cf82-4925-9f5d-579085fbebb3" />
 
 
+# ID4 Plans
+
+## Cerebrum Game
+
+## Sensory Sorting Game (subject to change)
+
+The Cerebrum is the largest part of the brain and within it is where the lobes are. The reasoning of this game is it uses skills from all four lobes.
+
+
+The minigame of choice is called Sensory Sorting. The objective is to sort objects in their
+respective containers. The challenge is the changing categories: the player only progresses if the
+object gathered fits the specified category. Objects spawned are randomized, but one or two will
+always fit the category. They can be anything from food to couches, but they can only spawn in
+the dedicated minigame area. Objects outside the minigame can still be used as part of the game
+to progress.
+
+<img width="621" height="377" alt="Image" src="https://github.com/user-attachments/assets/12c14c15-5b7f-4e26-b8d1-daafd0fd73e9" />
+
+
+## Gameplay Mechanics
+
+- Draggable objects
+    o Everything can be picked up or dragged.
+- Dedicated play area (but not limited to)
+    o The game will have its own space where the player can just stay and play. But
+       they are not limited to staying in that area to progress; objects around the room
+       can also be used to progress to promote exploration.
+- Changing categories
+    o Categories can change, and the frequency depends on the difficulty level.
+    o Categories include:
+       ▪ Color
+       ▪ Shape
+       ▪ Sound
+       ▪ Size
+       ▪ Weight
+- How to win
+    o Objects that fit the category will give points.
+    o Each difficulty will have its own preset number of points to complete the game.
+    o Once the goal point is reached, all the objects spawned will disappear. The game
+       resets to its original state.
+
+
+## Difficulty
+
+Difficulty can range from:
+
+- Number of items to find and sort
+- Category combination
+- Objects spawn around the room instead of just the play area
+- Timer length
+
+### User Experience
+
+#### In-Game UI
+
+- A timer that displays the time left until the game ends.
+- A green and red circle text that displays the player’s points and the points needed to win.
+- A text displaying the category
+- An exit and reset button
+
+#### Feedback
+
+- Objects that are of correct category are highlighted when picked up or dragged
+- Audio + colour + light cues for correct/incorrect objects
+- Audio + colour + light cues for low time remaining
+
+#### Controller Interactions
+
+- Trigger Buttons
+     Drag/Pick up objects
+     Click exit or reset button
+- Regular Locomotion
+     Player can walk around to find objects
+- Release Trigger
+     Release objects to throw objects
+
+### Content Scope
+
+### Game
+
+- 5 - 15 unique objects (used for all difficulties)
+- Playtime should take around 5 minutes (+3 for each difficulty level)
+
+
+#### Visual Design
+
+- Visually appealing and contrasting text for display
+- Particle effects for winning
+- Low-poly 3D models
+
+#### Audio
+
+- Background music
+- Interactive sounds
+
+
+ 
 
  
