@@ -2,7 +2,7 @@
 
 Our VR Game is largely in the same state as the end of ID3. We split our dev
 efforts wide this ID and have started 5 minigames in parallel. You will find all
-these PRs for the work being accomplished in the wiki.
+these PRs for the work being accomplished in the wiki. Our previous ID consisted of a fully completed main hub where the player would spawn and be able to interact with a brain. We have since implemented 5 of our remaining 6 rooms. The Cerebrum, Frontal Lobe, Occipital Lobe, Temporal Lobe, and Parietal Lobe are all complete empty rooms able to be connected to the Main hub and have their mini-games incorperated in. Other members have been implementing mini-games as mentioned above and are all >60% complete. 
 
 $${\color{red}TODO}$$
 INSERT SCREENSHOT HERE
