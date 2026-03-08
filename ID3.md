@@ -98,10 +98,15 @@ Legos.
 $${\color{red}TODO}$$
 INSERT PHOTOS + VIDEOS HERE
 
+
+
+https://github.com/user-attachments/assets/6a8b08e1-f257-4b91-b7df-4482905c615f
+
+
 The below file is the design document created at the start of the ID.
 
-$${\color{red}TODO}$$
-INSERT DOC HERE
+[Parietal Lobe Room and Game Outline.pdf](https://github.com/user-attachments/files/25828795/Parietal.Lobe.Room.and.Game.Outline.pdf)
+
 
 ### Temporal Lobe
 
