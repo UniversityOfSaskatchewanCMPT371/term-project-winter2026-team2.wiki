@@ -204,7 +204,7 @@ should give an overall picture of the whole codebase.
 First off, is the Hub scene. This is located within our `scenes` folder with all
 of our other scenes. Note the errors in the image.
 
-IMAGE 1
+<img width="66%" height="auto" alt="wiki1" src="https://github.com/user-attachments/assets/d91d17d1-0a54-4570-b729-b55e7668bda4" />
 
 The above mentioned errors are due to the fact that on a fresh clone of the
 repo, you will be unable to load scenes without first downloading the sample
@@ -214,7 +214,7 @@ this possible, we only need to configure the provided assets. Note too that you
 are forced to redownload the sample since we cannot sustainably version it
 alongside our repo code (RE: ID0/ID1 commits).
 
-IMAGE 2
+<img width="66%" height="auto" alt="wiki2" src="https://github.com/user-attachments/assets/236a8005-9770-456d-9360-46d70c0988d2" />
 
 Now that the samples are installed you can see that from the Hub Scene we can
 run it and get a door prefab setup on each of the portals. The door prefab
@@ -223,13 +223,13 @@ in the scene tree and then attach them together from the editor sidebar which is
 why in the code we have `[SerializeField]` on fields in each layer to support
 this drag and drop functionality.
 
-IMAGE 3
+<img width="100%" height="auto" alt="wiki3" src="https://github.com/user-attachments/assets/ee415a3e-970f-46d2-bff1-a1891752765d" />
 
 When you go to build the project, you add all the relevant scenes to include. In
 this case, I setup a demo build where only the hub scene will be built. Notice
 how it has the scene ID set to 0.
 
-IMAGE 4
+<img width="66%" height="auto" alt="wiki4" src="https://github.com/user-attachments/assets/89e2e6d0-9c31-4a07-9f6f-e3d4c99fa462" />
 
 Now another component that our project has (and the reason a component based
 architecture was suggested for our architecture initially is because truly in
@@ -237,7 +237,7 @@ VR you break everything into components that are added to the scene tree. Now
 we use MVC CBA.) is the SceneEnum, and for this we just need to keep the scene
 IDs up to date with Unity's build assigned ID.
 
-IMAGE 5
+<img width="66%" height="auto" alt="wiki5" src="https://github.com/user-attachments/assets/33cb4c66-8f73-4212-8b82-76c26aa0ee37" />
 
 Those are all the main links between the door code and the hub scene, and shows
 off how we use MVC and the Unity Editor to connect all our scripts together
@@ -252,7 +252,7 @@ Note too that we now have a standardized base `Model.cs`, `View.cs`, and
 from it across the project. This allows for standardized pre-condition checks
 on the model/view/controller references.
 
-#### Test Hooks
+### Test Hooks
 
 Our test hooks are internal methods (including getters and setters) in our `.cs`
 files that we expose via `internals.cs` files which cause the assembly to become
@@ -264,14 +264,14 @@ exposing these methods (and we can trigger logging for Gherkins and such when
 doing this UI type interaction) because we DO NOT NEED these test hooks in game
 yet. They will come into play when we are testing the minigames.
 
-#### Multi-level logging
+### Multi-level logging
 
 We use Unity.Debug to get our logging multi-level. We have `normal`, `warning`,
 and `error` levels. These go straight to the console, and GameCI aggregates them
 on the cloud. Search for `Debug.Log(` or `Debug.LogWarning(` or
 `Debug.LogError(`.
 
-#### Mocking
+### Mocking
 
 We use NSubstitute, and you can see it in every single one of our Unit Tests.
 It works by taking an interface and then functioning off of that, and due to our
@@ -286,7 +286,7 @@ methods from ID0 that are yet to be updated but that represent a negligible
 fraction of our method corpus. Search for `/// <pre-condition>` or
 `/// Precondition` (yes we intend to standardize on the latter).
 
-#### Assertions
+### Assertions
 
 We use assertions every single time we have pre-conditions on a method. Our
 coverage is near perfect, I found one case of a pre-condition not backed by an
