@@ -9,7 +9,7 @@ that the order of appearance is the same for each.
 
 Our VR Game is largely in the same state as the end of ID3. We split our dev
 efforts wide this ID and have started 5 minigames in parallel. You will find all
-these PRs for the work being accomplished in the wiki. Our previous ID consisted of a fully completed main hub where the player would spawn and be able to interact with a brain. We have since implemented 5 of our remaining 6 rooms. The Cerebrum, Frontal Lobe, Occipital Lobe, Temporal Lobe, and Parietal Lobe are all complete empty rooms able to be connected to the Main hub and have their mini-games incorperated in. Other members have been implementing mini-games as mentioned above and are all >60% complete. 
+these PRs for the work being accomplished in the wiki. Our previous ID consisted of a fully completed main hub where the player would spawn and be able to interact with a brain. We have since implemented 5 of our remaining 6 rooms. The Cerebrum, Frontal Lobe, Occipital Lobe, Temporal Lobe, and Parietal Lobe are all complete empty rooms able to be connected to the Main hub and have their mini-games incorperated in. Other members have been implementing mini-games as mentioned above and are all >60% complete.
 
 $${\color{red}TODO}$$
 INSERT SCREENSHOT HERE
@@ -164,6 +164,18 @@ Dev Test
 
 Reynan Jr. is creating the styled rooms which will house the minigames, and as such he will be a hybrid that pairs with all groups focused on minigame implementation.
 
+# ID2 Retrospective
+
+Here is our retrospective of ID2 that we held in person at the start of ID3.
+
+$${\color{red}TODO}$$
+INSERT TEXT VERSION OF RETROSPECTIVE
+
+The below file is the design document created at the start of the ID.
+
+$${\color{red}TODO}$$
+INSERT PDF HERE
+
 # ID Plans and Outlines
 
 A concern and drag on productivity and knowing of task deadlines and procrastination was resulted from the lack of creating internal deadlines throughout the deliverables. Our response, simply to make a schedule planner and deadlines for our deliverable. Below is our Wiki page outlining our deadlines.
@@ -184,7 +196,7 @@ Below are plans and outlines that were made for implementation this deliverable.
 Your cerebrum is the largest part of your brain and handles conscious thoughts and actions.
 Different areas within your cerebrum also have different responsibilities, like language,
 behaviour, sensory processing and more. Areas of your brain also commonly work together on
-the same tasks, helping you understand what’s happening in the world around you. Because of this, our Cerebrum will act as a room that hosts the four lobes, as it does in real life. 
+the same tasks, helping you understand what’s happening in the world around you. Because of this, our Cerebrum will act as a room that hosts the four lobes, as it does in real life.
 
 <img width="376" height="284" alt="Image" src="https://github.com/user-attachments/assets/cac212a7-ffdd-4a62-9051-411bf9783fd3" />
 
@@ -387,17 +399,17 @@ Scenario: Completing game
 
 ### Overview
 
-Your occipital lobe, the smallest and rear-most of the lobes, is the visual processing hub of your brain. This area processes visual signals and works cooperatively with many other brain areas. It plays a crucial role in language and reading, storing memories, recognizing familiar places and faces, and much more.   (Cleveland Clinic) 
- 
-Our game is designed to test the visual recognition skills of the player, using the main functions of the occipital lobe. 
+Your occipital lobe, the smallest and rear-most of the lobes, is the visual processing hub of your brain. This area processes visual signals and works cooperatively with many other brain areas. It plays a crucial role in language and reading, storing memories, recognizing familiar places and faces, and much more. (Cleveland Clinic)
+
+Our game is designed to test the visual recognition skills of the player, using the main functions of the occipital lobe.
 
 <img width="411" height="286" alt="Screenshot 2026-03-08 105926" src="https://github.com/user-attachments/assets/d3842193-ff55-4bf1-b18d-1bbd0d7f1959" />
 
 ### Room
 
 - The main requirement is a door/portal to the main hub, a brain model (like the one in the main hub) with the occipital lobe highlighted, and a minigame area.
-- Red color theme (depending on others) 
-- Eye/glasses/visual recognition theming (eye test chart, glasses, patterns, rainbow for colours) 
+- Red color theme (depending on others)
+- Eye/glasses/visual recognition theming (eye test chart, glasses, patterns, rainbow for colours)
 
 ### Game
 
@@ -409,7 +421,6 @@ the DS:
 
 <img width="131" height="196" alt="Screenshot 2026-03-08 110611" src="https://github.com/user-attachments/assets/e4fd0377-bf47-47b3-a4f3-b220ca91e03f" />
 
-
 The basic idea is that the user must select the Wiggler on the bottom
 that matches the one on the top. To incorporate VR, we will have a goal
 item in a clear box, and several similar objects on a table to pick from.
@@ -419,18 +430,18 @@ item in a clear box, and several similar objects on a table to pick from.
 #### General/How to play
 
 - The game starts with one “goal” object in a clear box, and several
-(3-5 likely) similar objects on the table, with only one that is identical to
-the original.
+  (3-5 likely) similar objects on the table, with only one that is identical to
+  the original.
 - The user can interact with the options on the table, including grabbing and rotating the
-items
+  items
 - Once the user has made their choice, they place the object they believe matches in a
-basket
- If they are correct, the game will notify them and proceed to the next level after
-user confirmation
- If they are incorrect, the game will notify them and they continue with the
-remaining objects on this level
+  basket
+   If they are correct, the game will notify them and proceed to the next level after
+  user confirmation
+   If they are incorrect, the game will notify them and they continue with the
+  remaining objects on this level
 - The user will start with a base score per level. It decreases with incorrect guesses and
-time elapsed
+  time elapsed
 
 #### Difficulty
 
@@ -452,20 +463,19 @@ There are several ways to modify the difficulty:
 
 - Objects light up when controller is in position to grab it
 
-
 - Audio + colour cues for correct/incorrect guesses
 - Audio/visual cues for low time remaining
 
 #### Controller Interactions
 
 - Trigger Buttons
-     Hold trigger when hand/controller is over a block to grab it
-     Release trigger to let go of block (Should return to original place on table)
+   Hold trigger when hand/controller is over a block to grab it
+   Release trigger to let go of block (Should return to original place on table)
 - Regular Locomotion
-     User can walk around to see objects from different angles
+   User can walk around to see objects from different angles
 - Collisions or Grab
-     The user must either push or grab a confirmation button after putting their guess
-       in the bucket
+   The user must either push or grab a confirmation button after putting their guess
+  in the bucket
 
 ### Content Scope
 
@@ -486,7 +496,6 @@ There are several ways to modify the difficulty:
 - Background ambiance
 - Interactive sounds (grab, correct guess, incorrect guess)
 
-
 ## Parietal Lobe
 
 ### Overview
@@ -506,6 +515,7 @@ and the previous room and in that basic (empty room) all would exist is doors wi
 the middle. Layout of the parietal Lobe Room inserted here.
 
 ### Game
+
 #### Match The Pose Game MVP Outline (working title)
 
 For our minigame, we went with the idea of assembling parts in the 3d space to match a 2d
@@ -514,7 +524,6 @@ and shapes. In game there will be a selection area, where users select the block
 placement area where users are supposed to make the pose. There would be a dashboard similar
 to Blockworks what would contain the buttons associated with the game such as reset button etc.
 
-
 ### Inspiration
 
 <img width="338" height="192" alt="Screenshot 2026-03-08 111213" src="https://github.com/user-attachments/assets/e7591b8a-1569-4d49-b73d-7fff074d2ec8" />
@@ -522,31 +531,31 @@ to Blockworks what would contain the buttons associated with the game such as re
 ```
 https://youtu.be/JlwdKSvTlD0?si=9zsK2v_XOwuIFXWq&t=
 ```
+
 ### Gameplay Mechanics
 
 #### Block Placement Mechanics
 
 - Selection area
-    - All 3D blocks that exist in the game are laid out for the user to pick
+  - All 3D blocks that exist in the game are laid out for the user to pick
 - Placement area
-    - Where the pose is made
+  - Where the pose is made
 - Goal Image
-    - If the user has a block selected in hand a 3d highlighted version should be always
-       shown
+  - If the user has a block selected in hand a 3d highlighted version should be always
+    shown
 - Blocks
-    - Each block should have a clear shape and colour distinction between other blocks
-       so no overlapping should occur.
+  - Each block should have a clear shape and colour distinction between other blocks
+    so no overlapping should occur.
 - How to win
-    - Match the pose created to the 2d image using all the blocks provided.
+  - Match the pose created to the 2d image using all the blocks provided.
 
 #### Game Rules
 
 - No overlaps
-    - Only one block can be placed in one spot.
+  - Only one block can be placed in one spot.
 - Puzzle Area
-    - All blocks must be placed from the selection area to the puzzle area to be counted
-       as used.
-
+  - All blocks must be placed from the selection area to the puzzle area to be counted
+    as used.
 
 #### Difficulty
 
@@ -560,39 +569,38 @@ https://youtu.be/JlwdKSvTlD0?si=9zsK2v_XOwuIFXWq&t=
 #### In-Game UI
 
 - Outline Display
-    - Clear visualization of the blocks and placements.
+  - Clear visualization of the blocks and placements.
 - Reset Button
-    - The user can press a reset button to restart the puzzle if they get stuck
+  - The user can press a reset button to restart the puzzle if they get stuck
 - Hint System
-    - The user can press a hint button to show which 2 or 3 blocks are touching
+  - The user can press a hint button to show which 2 or 3 blocks are touching
 - Progress Indicator
-    - The count of the blocks placed and still needed will be displayed so the user can
-       see how far they need to go to finish the game.
+  - The count of the blocks placed and still needed will be displayed so the user can
+    see how far they need to go to finish the game.
 
 #### Feedback
 
 - Real-Time Placement Visualization
-    - As the user is looking for where to place the block, the highlighted version of the
-       block will render smoothly with the associated colour
+  - As the user is looking for where to place the block, the highlighted version of the
+    block will render smoothly with the associated colour
 - Validation Feedback
-    - Background colour flashes green when a coloured pair is connected, flashes red if
-       wrong colour is connected
+  - Background colour flashes green when a coloured pair is connected, flashes red if
+    wrong colour is connected
 - Audio Cues
-    - Click/snapping sounds as a block is dropped in place or attached, a chime plays
-       when the puzzle is complete.
+  - Click/snapping sounds as a block is dropped in place or attached, a chime plays
+    when the puzzle is complete.
 - Level Completion Screen
-    - After completing a level, the pose image shows that the level is complete, with the
-       time it took.
-
+  - After completing a level, the pose image shows that the level is complete, with the
+    time it took.
 
 #### Controller Interactions
 
 - Trigger Buttons
-    - Holding the trigger button close to a block, picks said block up
+  - Holding the trigger button close to a block, picks said block up
 - Moving Controller
-    - Points to where the block would be placed by highlighting the shape of the block
+  - Points to where the block would be placed by highlighting the shape of the block
 - Releasing Trigger
-    - Releasing the trigger button places said block in the desired spot.
+  - Releasing the trigger button places said block in the desired spot.
 
 ### Content Scope
 
@@ -608,7 +616,7 @@ https://youtu.be/JlwdKSvTlD0?si=9zsK2v_XOwuIFXWq&t=
 
 - Muted Colours
 - Placement Visualization
-    - Clear indication on where each block would be placed
+  - Clear indication on where each block would be placed
 - Easy to recognize distinct shapes that could be recognized by a 2d image.
 - Simple 3D models
 
@@ -639,7 +647,6 @@ rather than complex puzzle mechanics.
 
 <img width="207" height="170" alt="Screenshot 2026-03-08 112328" src="https://github.com/user-attachments/assets/10db11f4-d157-4e43-96e4-85aee39238e7" />
 
-
 ### Gameplay Mechanics
 
 ### Sound Association System
@@ -647,11 +654,10 @@ rather than complex puzzle mechanics.
 - A sound plays automatically at the start of each round
 - The sound represents one object in the room
 - Example sounds:
-    - Dog bark
-    - Piano note
-    - Clock ticking
-    - Phone ringing
-
+  - Dog bark
+  - Piano note
+  - Clock ticking
+  - Phone ringing
 
 #### Object Selection
 
@@ -679,14 +685,14 @@ rather than complex puzzle mechanics.
 ### Difficulty
 
 - Level 1
-    - 3 objects
-    - 3 rounds
+  - 3 objects
+  - 3 rounds
 - Level 2
-    - 4 objects
-    - 5 rounds
+  - 4 objects
+  - 5 rounds
 - Level 3
-    - 5 objects
-    - Faster sound playback
+  - 5 objects
+  - Faster sound playback
 
 ### User Experience
 
@@ -698,17 +704,18 @@ rather than complex puzzle mechanics.
 - Simple “Memory Restored” completion screen
 
 ### Feedback
+
 - Correct Selection
-    - Green glow on object
-    - Pleasant confirmation chime
-    - Slight object pulse animation
+  - Green glow on object
+  - Pleasant confirmation chime
+  - Slight object pulse animation
 - Incorrect Selection
-    - Red flash on object
-    - Soft error tone
+  - Red flash on object
+  - Soft error tone
 - Game Completion
-    - All objects glow softly
-    - Harmonious completion sound
-    - On-screen message displayed
+  - All objects glow softly
+  - Harmonious completion sound
+  - On-screen message displayed
 
 #### Controller Interactions
 
@@ -735,7 +742,6 @@ rather than complex puzzle mechanics.
 - Subtle glowing outlines for interactable objects
 - Minimal distractions to keep focus on sound recognition
 
-
 #### Audio
 
 - Clear and distinct object sounds
@@ -743,7 +749,6 @@ rather than complex puzzle mechanics.
 - Confirmation chime for correct answers
 - Low tone for incorrect answers
 - Harmonious completion sound
-
 
 # Scenes of Brain Regions
 
