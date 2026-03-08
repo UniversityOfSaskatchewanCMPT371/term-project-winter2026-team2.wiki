@@ -191,6 +191,110 @@ INSERT TEXT VERSION OF TEST STRATEGY
 $${\color{red}TODO}$$
 INSERT PDF HERE
 
+# Tech Stack
+
+$${\color{red}TODO}$$
+IT SHOULD BE CONSIDERED TO MAKE A UML OF THE SYSTEM (AT LEAST AT THE COMPONENT
+LEVEL)
+
+This section outlines our tech stack. It does so through an illustrated example
+describing the way our door code and our hub scene interact together, which
+should give an overall picture of the whole codebase.
+
+First off, is the Hub scene. This is located within our `scenes` folder with all
+of our other scenes. Note the errors in the image.
+
+IMAGE 1
+
+The above mentioned errors are due to the fact that on a fresh clone of the
+repo, you will be unable to load scenes without first downloading the sample
+code from XR Interaction Toolkit. This toolkit (and XR more broadly) bears the
+brunt of the VR handling so that we do not need to write the code which makes
+this possible, we only need to configure the provided assets. Note too that you
+are forced to redownload the sample since we cannot sustainably version it
+alongside our repo code (RE: ID0/ID1 commits).
+
+IMAGE 2
+
+Now that the samples are installed you can see that from the Hub Scene we can
+run it and get a door prefab setup on each of the portals. The door prefab
+demonstrates that we attach the model / view / controller scripts to the object
+in the scene tree and then attach them together from the editor sidebar which is
+why in the code we have `[SerializeField]` on fields in each layer to support
+this drag and drop functionality.
+
+IMAGE 3
+
+When you go to build the project, you add all the relevant scenes to include. In
+this case, I setup a demo build where only the hub scene will be built. Notice
+how it has the scene ID set to 0.
+
+IMAGE 4
+
+Now another component that our project has (and the reason a component based
+architecture was suggested for our architecture initially is because truly in
+VR you break everything into components that are added to the scene tree. Now
+we use MVC CBA.) is the SceneEnum, and for this we just need to keep the scene
+IDs up to date with Unity's build assigned ID.
+
+IMAGE 5
+
+Those are all the main links between the door code and the hub scene, and shows
+off how we use MVC and the Unity Editor to connect all our scripts together
+and how we communicate between different parts of the application. The last bit
+which is the user interactability happens at runtime, where an `XR Rig` in the
+scene tree serves as the player interface to the game. We use normal game dev
+techniques such as detecting collisions between the `XR Rig` and the door to
+initiate portal (door) transfer.
+
+Note too that we now have a standardized base `Model.cs`, `View.cs`, and
+`Controller.cs` that lives in `VRGame/Assets/ScriptTemplates` and we inherit
+from it across the project. This allows for standardized pre-condition checks
+on the model/view/controller references.
+
+#### Test Hooks
+
+Our test hooks are internal methods (including getters and setters) in our `.cs`
+files that we expose via `internals.cs` files which cause the assembly to become
+a friend assembly with the test assembly so that ONLY our test code can access
+those hook methods.
+
+We DO NOT have test hooks at the in-game UI level yet. We very easily can, by
+exposing these methods (and we can trigger logging for Gherkins and such when
+doing this UI type interaction) because we DO NOT NEED these test hooks in game
+yet. They will come into play when we are testing the minigames.
+
+#### Multi-level logging
+
+We use Unity.Debug to get our logging multi-level. We have `normal`, `warning`,
+and `error` levels. These go straight to the console, and GameCI aggregates them
+on the cloud. Search for `Debug.Log(` or `Debug.LogWarning(` or
+`Debug.LogError(`.
+
+#### Mocking
+
+We use NSubstitute, and you can see it in every single one of our Unit Tests.
+It works by taking an interface and then functioning off of that, and due to our
+commitment to using interfaces ubiquitously NSubstitute integrates seamlessly.
+Search for `Substitute.`.
+
+### Pre-conditions / Post-conditions
+
+We have been unerringly rigorous in our usage of pre/post conditions. You'll
+find each method (including getters and setters) annotated properly bar 2-5
+methods from ID0 that are yet to be updated but that represent a negligible
+fraction of our method corpus. Search for `/// <pre-condition>` or
+`/// Precondition` (yes we intend to standardize on the latter).
+
+#### Assertions
+
+We use assertions every single time we have pre-conditions on a method. Our
+coverage is near perfect, I found one case of a pre-condition not backed by an
+assertion. Search for `Assert.`.
+
+$${\color{red}TODO}$$
+INSERT PDF HERE
+
 # ID Plans and Outlines
 
 A concern and drag on productivity and knowing of task deadlines and procrastination was resulted from the lack of creating internal deadlines throughout the deliverables. Our response, simply to make a schedule planner and deadlines for our deliverable. Below is our Wiki page outlining our deadlines.
