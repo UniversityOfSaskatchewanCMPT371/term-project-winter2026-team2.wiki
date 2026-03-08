@@ -1,9 +1,8 @@
 # State of the system
 
 Our VR Game is largely in the same state as the end of ID3. We split our dev
-efforts wide this ID and have started 5 minigames in parallel since they can
-be developed independently. You will find all these PRs for the work being
-accomplished in the wiki.
+efforts wide this ID and have started 5 minigames in parallel. You will find all
+these PRs for the work being accomplished in the wiki.
 
 $${\color{red}TODO}$$
 INSERT SCREENSHOT HERE
@@ -25,11 +24,19 @@ is `newController`.
 
 <img width="66%" height="auto" alt="controller-templated" src="https://github.com/user-attachments/assets/a8bd6ef5-d494-4e02-bfce-e6cc539dad7e" />
 
+### Brain Region Rooms
+
+The brain rooms were designed and created by Reynan Jr., and they are now ready
+to host each member's minigame going into ID4.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
+
 ### Brain Region Travel
 
-The brain rooms were designed and created by Reynan Jr., and they are now connected
-to the main hub scene such that travel back and forth is now possible using our
-ID1 door code.
+Charles connected Reynan Jr.'s rooms using John's ID1 door logic, and the user
+can now access each room. The XR Rig does not currently persist across rooms
+which is a bug and we will tackle that in ID4.
 
 $${\color{red}TODO}$$
 INSERT PHOTOS + VIDEOS HERE
