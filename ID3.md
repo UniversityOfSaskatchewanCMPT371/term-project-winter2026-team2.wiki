@@ -98,6 +98,7 @@ Legos.
 $${\color{red}TODO}$$
 INSERT PHOTOS + VIDEOS HERE
 
+https://github.com/user-attachments/assets/b1692ca7-50e0-4f21-8a8f-7c34bed3f098
 
 
 https://github.com/user-attachments/assets/6a8b08e1-f257-4b91-b7df-4482905c615f
