@@ -307,11 +307,53 @@ This PDF is from ID1 detailing the technologies we have used, and remains **unch
 
 [ID2_Tech_Stack.pdf](https://github.com/user-attachments/files/25827736/ID1_Tech_Stack.pdf)
 
-# ID Plans and Outlines
+# ID3 Team Plan
 
-A concern and drag on productivity and knowing of task deadlines and procrastination was resulted from the lack of creating internal deadlines throughout the deliverables. Our response, simply to make a schedule planner and deadlines for our deliverable. Below is our Wiki page outlining our deadlines.
+A lack of concrete deadlines throughout the deliverable was perceived in our
+last ID2. To tackle this drag on productivity that we felt fed into
+procrastination we have set out a schedule of dedalines.
 
-**[Project Schedule](Project-Schedule)** – Schedule Deadlines Wiki page
+---
+
+### Deadlines
+
+**February 28 @ 11:59 PM** – Mini‑game outlines due for all lobes
+
+**March 1 @ 11:59 PM** – All PRs closed and all merge conflicts resolved (all carry‑over work from previous ID)  
+**March 1 @ 11:59 PM** – First room (Occipital Lobe) completed for others to reference
+
+**March 3 @ 11:59 PM** – 50% of game implementations completed by all members
+
+**March 5 @ 11:59 PM** – Game incorporated into respective lobe room  
+**March 5 @ 11:59 PM** – Game completed or ≥80%; stakeholder updated and change request filed & approved  
+**March 5 @ 11:59 PM** – **FEATURE FREEZE**
+
+**March 7 @ 11:59 PM** – All testing integrated; remaining work documented and shared with team
+
+**March 8 @ 12:00 PM** – All remaining non‑feature work identified and actively being completed  
+**March 8 @ 4:00 PM** – **CODE ADDITION FREEZE**  
+**March 8 @ 7:00 PM** – All PR changes and merge conflicts resolved; all ID3 code complete in `main`  
+**March 8 @ 8:00 PM** – All ID3 artifacts completed  
+**March 8 @ 9:00 PM** – All logs frozen and submitted via wiki  
+**March 8 @ 10:00 PM** – **ID3 COMPLETE**
+
+**March 9 @ 11:59 PM** – ID3 presentation slides due
+
+**March 10 @ 2:00 PM** – ID3 Presentation
+
+---
+
+### **371 Personal Health Freeze (based on ID3 contribution & status)**
+
+We have a series of contribution freezes which are to reduce the risk of burn
+out.
+
+**March 9** – Freeze for all non‑presenters (presenters = lowest contributors of
+ID2 or those interested in presenting)  
+**March 10** – Freeze for all non‑presenters (presenters = lowest contributors of ID2 or those interested in presenting)  
+**March 11** – Freeze for all presenters; non‑presenters resume work
+
+---
 
 ID3 plans for team 2 ->
 [ID3 Plan Table.pdf](https://github.com/user-attachments/files/25779756/ID3.Plan.Table.pdf)
