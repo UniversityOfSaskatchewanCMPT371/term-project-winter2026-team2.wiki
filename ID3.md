@@ -115,7 +115,7 @@ Below are plans and outlines that were made for implementation this deliverable.
 Your cerebrum is the largest part of your brain and handles conscious thoughts and actions.
 Different areas within your cerebrum also have different responsibilities, like language,
 behaviour, sensory processing and more. Areas of your brain also commonly work together on
-the same tasks, helping you understand what’s happening in the world around you.
+the same tasks, helping you understand what’s happening in the world around you. Because of this, our Cerebrum will act as a room that hosts the four lobes, as it does in real life. 
 
 <img width="376" height="284" alt="Image" src="https://github.com/user-attachments/assets/cac212a7-ffdd-4a62-9051-411bf9783fd3" />
 
@@ -313,6 +313,368 @@ Scenario: Completing game
 - Given player completes line
 - And all lines are now complete
 - Then game is completed
+
+## Occipital Lobe
+
+### Overview
+
+Your occipital lobe, the smallest and rear-most of the lobes, is the visual processing hub of your brain. This area processes visual signals and works cooperatively with many other brain areas. It plays a crucial role in language and reading, storing memories, recognizing familiar places and faces, and much more.   (Cleveland Clinic) 
+ 
+Our game is designed to test the visual recognition skills of the player, using the main functions of the occipital lobe. 
+
+<img width="411" height="286" alt="Screenshot 2026-03-08 105926" src="https://github.com/user-attachments/assets/d3842193-ff55-4bf1-b18d-1bbd0d7f1959" />
+
+### Room
+
+- The main requirement is a door/portal to the main hub, a brain model (like the one in the main hub) with the occipital lobe highlighted, and a minigame area.
+- Red color theme (depending on others) 
+- Eye/glasses/visual recognition theming (eye test chart, glasses, patterns, rainbow for colours) 
+
+### Game
+
+### Match the Object (better name needed)
+
+For this minigame, we wanted to go with something related to the occipital lobe’s role of
+interpreting visuals (including colour, shape, distance, depth, patterns, etc.) and remembering/recognizing it. The idea is inspired by this game from New Super Mario Bros for
+the DS:
+
+<img width="131" height="196" alt="Screenshot 2026-03-08 110611" src="https://github.com/user-attachments/assets/e4fd0377-bf47-47b3-a4f3-b220ca91e03f" />
+
+
+The basic idea is that the user must select the Wiggler on the bottom
+that matches the one on the top. To incorporate VR, we will have a goal
+item in a clear box, and several similar objects on a table to pick from.
+
+### Gameplay Mechanics
+
+#### General/How to play
+
+- The game starts with one “goal” object in a clear box, and several
+(3-5 likely) similar objects on the table, with only one that is identical to
+the original.
+- The user can interact with the options on the table, including grabbing and rotating the
+items
+- Once the user has made their choice, they place the object they believe matches in a
+basket
+ If they are correct, the game will notify them and proceed to the next level after
+user confirmation
+ If they are incorrect, the game will notify them and they continue with the
+remaining objects on this level
+- The user will start with a base score per level. It decreases with incorrect guesses and
+time elapsed
+
+#### Difficulty
+
+There are several ways to modify the difficulty:
+
+- Number of items to choose from
+- Different shapes among the objects
+- Different patterns among the objects
+- Different sizes among the objects
+- Objects move when they aren’t grabbed
+
+### User Experience
+
+#### In-Game UI
+
+#### • X``
+
+#### Feedback
+
+- Objects light up when controller is in position to grab it
+
+
+- Audio + colour cues for correct/incorrect guesses
+- Audio/visual cues for low time remaining
+
+#### Controller Interactions
+
+- Trigger Buttons
+     Hold trigger when hand/controller is over a block to grab it
+     Release trigger to let go of block (Should return to original place on table)
+- Regular Locomotion
+     User can walk around to see objects from different angles
+- Collisions or Grab
+     The user must either push or grab a confirmation button after putting their guess
+       in the bucket
+
+### Content Scope
+
+#### Puzzle Count
+
+- At least 5 puzzles
+- Typically give 30-60 seconds, depending on the difficulty
+- Want total time to be around 7-10 minutes, including downtime between levels
+
+#### Visual Design
+
+- Lots of use of patterns and colours to highlight occipital lobe’s function
+- Use colours for communication: green = correct, red = wrong, yellow = low time, etc
+- Simple 3d models with colour/pattern differences etc for the objects
+
+#### Audio
+
+- Background ambiance
+- Interactive sounds (grab, correct guess, incorrect guess)
+
+
+## Parietal Lobe
+
+### Overview
+
+The parietal lobe, located in the upper-rear brain, is primary for processing sensory information
+(touch, temperature, pain), spatial awareness, and navigation. It integrates input to help us
+understand 3D space, manipulate objects, guide movement, and manage language/math skills.
+(Cleveland Clinic)
+
+Our game focuses on those areas highlighted testing users' spatial awareness and their
+understanding of the 3D space by manipulating objects to match a 2D image in 3D space.
+
+### Room
+
+We would initially have a basic room initially with portals (doors) that go to the main hub scene
+and the previous room and in that basic (empty room) all would exist is doors with our game in
+the middle. Layout of the parietal Lobe Room inserted here.
+
+### Game
+#### Match The Pose Game MVP Outline (working title)
+
+For our minigame, we went with the idea of assembling parts in the 3d space to match a 2d
+image. Inspired by the VR game Blockworks. But instead of Legos, it is other types of blocks
+and shapes. In game there will be a selection area, where users select the blocks they want, and a
+placement area where users are supposed to make the pose. There would be a dashboard similar
+to Blockworks what would contain the buttons associated with the game such as reset button etc.
+
+
+### Inspiration
+
+<img width="338" height="192" alt="Screenshot 2026-03-08 111213" src="https://github.com/user-attachments/assets/e7591b8a-1569-4d49-b73d-7fff074d2ec8" />
+
+```
+https://youtu.be/JlwdKSvTlD0?si=9zsK2v_XOwuIFXWq&t=
+```
+### Gameplay Mechanics
+
+#### Block Placement Mechanics
+
+- Selection area
+    - All 3D blocks that exist in the game are laid out for the user to pick
+- Placement area
+    - Where the pose is made
+- Goal Image
+    - If the user has a block selected in hand a 3d highlighted version should be always
+       shown
+- Blocks
+    - Each block should have a clear shape and colour distinction between other blocks
+       so no overlapping should occur.
+- How to win
+    - Match the pose created to the 2d image using all the blocks provided.
+
+#### Game Rules
+
+- No overlaps
+    - Only one block can be placed in one spot.
+- Puzzle Area
+    - All blocks must be placed from the selection area to the puzzle area to be counted
+       as used.
+
+
+#### Difficulty
+
+- 5 - piece Puzzles. The user is given more pieces than needed
+- 10 - piece Puzzles. The user is given more pieces than needed
+- 15 - piece Puzzles. The user is given more pieces than needed
+- 20 - piece Puzzles. The user is given more pieces than needed
+
+### User Experience
+
+#### In-Game UI
+
+- Outline Display
+    - Clear visualization of the blocks and placements.
+- Reset Button
+    - The user can press a reset button to restart the puzzle if they get stuck
+- Hint System
+    - The user can press a hint button to show which 2 or 3 blocks are touching
+- Progress Indicator
+    - The count of the blocks placed and still needed will be displayed so the user can
+       see how far they need to go to finish the game.
+
+#### Feedback
+
+- Real-Time Placement Visualization
+    - As the user is looking for where to place the block, the highlighted version of the
+       block will render smoothly with the associated colour
+- Validation Feedback
+    - Background colour flashes green when a coloured pair is connected, flashes red if
+       wrong colour is connected
+- Audio Cues
+    - Click/snapping sounds as a block is dropped in place or attached, a chime plays
+       when the puzzle is complete.
+- Level Completion Screen
+    - After completing a level, the pose image shows that the level is complete, with the
+       time it took.
+
+
+#### Controller Interactions
+
+- Trigger Buttons
+    - Holding the trigger button close to a block, picks said block up
+- Moving Controller
+    - Points to where the block would be placed by highlighting the shape of the block
+- Releasing Trigger
+    - Releasing the trigger button places said block in the desired spot.
+
+### Content Scope
+
+#### Puzzle Count
+
+- 3 - 5 total puzzles
+- May focus on only 5 – 10 different pieces for each puzzle
+- Per-puzzle time should be around 3 - 5 minutes
+- Total minigame duration should be 10 - 25 minutes
+- Focus on quality more than quantity
+
+#### Visual Design
+
+- Muted Colours
+- Placement Visualization
+    - Clear indication on where each block would be placed
+- Easy to recognize distinct shapes that could be recognized by a 2d image.
+- Simple 3D models
+
+#### Audio
+
+- Background ambiance
+- Interactive sounds
+
+## Temporal Lobe
+
+### Overview
+
+For the Temporal Lobe game, we designed a simple memory restoration
+challenge focused on sound association.
+
+The player enters a memory chamber where sounds are played, and they must
+select the correct object that matches the sound. This reflects the temporal lobe’s
+role in auditory processing and memory recognition.
+
+The core loop is simple:
+**Hear → Choose → Validate → Repeat**
+
+### Inspiration
+
+Inspired by simple memory games like Simon Says and basic sound recognition
+activities. The focus is on clarity, repetition, and learning through association
+rather than complex puzzle mechanics.
+
+<img width="207" height="170" alt="Screenshot 2026-03-08 112328" src="https://github.com/user-attachments/assets/10db11f4-d157-4e43-96e4-85aee39238e7" />
+
+
+### Gameplay Mechanics
+
+### Sound Association System
+
+- A sound plays automatically at the start of each round
+- The sound represents one object in the room
+- Example sounds:
+    - Dog bark
+    - Piano note
+    - Clock ticking
+    - Phone ringing
+
+
+#### Object Selection
+
+- 3 to 5 objects are visible in the room
+- Player selects one object using controller
+- System checks if selected object matches the sound
+
+#### Validation Logic
+
+- If correct → proceed to next round
+- If incorrect → play error sound and allow retry
+
+### Win Condition
+
+- Player completes all rounds successfully
+- “Memory Restored” message appears
+
+### Game Rules
+
+- Only one correct object per sound
+- Player must select the correct object to move forward
+- Incorrect answers do not reset progress
+- Sounds can be replayed using a button
+
+### Difficulty
+
+- Level 1
+    - 3 objects
+    - 3 rounds
+- Level 2
+    - 4 objects
+    - 5 rounds
+- Level 3
+    - 5 objects
+    - Faster sound playback
+
+### User Experience
+
+#### In-Game UI
+
+- Round Counter (Example: 2/5)
+- Replay Sound Button
+- Clear visual glow on interactable objects
+- Simple “Memory Restored” completion screen
+
+### Feedback
+- Correct Selection
+    - Green glow on object
+    - Pleasant confirmation chime
+    - Slight object pulse animation
+- Incorrect Selection
+    - Red flash on object
+    - Soft error tone
+- Game Completion
+    - All objects glow softly
+    - Harmonious completion sound
+    - On-screen message displayed
+
+#### Controller Interactions
+
+- Player points controller at object
+- Trigger button selects object
+- Raycast detects selected object
+- Optional light haptic feedback on interaction
+
+### Content Scope
+
+#### Memory Restoration
+
+- 1 memory room
+- 3 difficulty tiers
+- 5–10 minutes total gameplay
+- 1 main manager script
+- 1 object interaction script
+
+#### Visual Design
+
+- Soft purple and blue tones to represent the Temporal Lobe
+- Floating or pedestal-based objects
+- Clean, uncluttered environment
+- Subtle glowing outlines for interactable objects
+- Minimal distractions to keep focus on sound recognition
+
+
+#### Audio
+
+- Clear and distinct object sounds
+- Soft ambient background sound
+- Confirmation chime for correct answers
+- Low tone for incorrect answers
+- Harmonious completion sound
+
 
 # Scenes of Brain Regions
 
