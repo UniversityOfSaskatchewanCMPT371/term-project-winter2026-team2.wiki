@@ -1,3 +1,10 @@
+Here is a list of every file in our hand-in so you can download all from one
+place and not miss any. Note that each file will also appear later in the Wiki
+in a more sensible location (appearing next to related material) and note too
+that the order of appearance is the same for each.
+
+- [link 1](www.google.com)
+
 # State of the system
 
 Our VR Game is largely in the same state as the end of ID3. We split our dev
@@ -42,6 +49,68 @@ $${\color{red}TODO}$$
 INSERT PHOTOS + VIDEOS HERE
 
 ## Being Polished for ID4
+
+As mentioned earlier, the brain rooms are integrated BUT the minigames are in
+development. Below is an overview of each minigame's progress.
+
+### Frontal Lobe
+
+This minigame being developed by Connor is going to implement a VR version of
+the game Flow Free which correlates with the frontal lobe's responsibility of
+cognitive function. A repo containing a Unity implementation of the game which
+is not implemented in VR is being ported and expanded.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
+
+The below file is the design document created at the start of the ID.
+
+$${\color{red}TODO}$$
+INSERT DOC HERE
+
+### Occipital Lobe
+
+This minigame being developed by Derek is going to be a match the object game
+to correlate with the occipital lobe's role of interpreting visuals. It is
+inspired by the New Super Mario Bros game for DS minigame where you match a worm
+from a varied set to the original presented at top.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
+
+The below file is the design document created at the start of the ID.
+
+$${\color{red}TODO}$$
+INSERT DOC HERE
+
+### Parietal Lobe
+
+This minigame being developed by Antoinette and Purity is going to be a 3D
+assembly game where you build a reference shape using differently shaped blocks
+and this correlates to the parietal lobe's role in providing spatial awareness.
+The minigame is inspired by the VR game Blockworks where you build things out of
+Legos.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
+
+The below file is the design document created at the start of the ID.
+
+$${\color{red}TODO}$$
+INSERT DOC HERE
+
+### Temporal Lobe
+
+This minigame being developed by Joseph is going to play sounds and get the user
+to identify which shape made the sound. This reflects the temporal lobe’s role in auditory processing and memory recognition.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
+
+The below file is the design document created at the start of the ID.
+
+$${\color{red}TODO}$$
+INSERT DOC HERE
 
 # Accountable Roles and Responsibilities
 
