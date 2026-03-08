@@ -5,6 +5,8 @@ that the order of appearance is the same for each.
 
 - [link 1](www.google.com)
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
+- [ID1_Tech_Stack.pdf](https://github.com/user-attachments/files/25827733/ID1_Tech_Stack.pdf) (unchanged)
+
 
 # State of the system
 
@@ -301,8 +303,8 @@ We use assertions every single time we have pre-conditions on a method. Our
 coverage is near perfect, I found one case of a pre-condition not backed by an
 assertion. Search for `Assert.`.
 
-$${\color{red}TODO}$$
-INSERT PDF HERE
+This PDF is from ID1 detailing the technologies we have used, and remains **unchanged**.
+[ID1_Tech_Stack.pdf](https://github.com/user-attachments/files/25827736/ID1_Tech_Stack.pdf)
 
 # ID Plans and Outlines
 
