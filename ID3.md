@@ -171,7 +171,17 @@ Here is our retrospective of ID2 that we held in person at the start of ID3.
 $${\color{red}TODO}$$
 INSERT TEXT VERSION OF RETROSPECTIVE
 
-The below file is the design document created at the start of the ID.
+$${\color{red}TODO}$$
+INSERT PDF HERE
+
+# Test Strategy
+
+This is high-level document mapping the testing forest of our project with
+examples of our individual test trees. Much can be gleaned about the system
+architecture too from this overview.
+
+$${\color{red}TODO}$$
+INSERT TEXT VERSION OF TEST STRATEGY
 
 $${\color{red}TODO}$$
 INSERT PDF HERE
