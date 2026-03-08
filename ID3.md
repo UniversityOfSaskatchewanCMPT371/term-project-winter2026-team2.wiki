@@ -1,5 +1,13 @@
 # State of the system
 
+Our VR Game is largely in the same state as the end of ID3. We split our dev
+efforts wide this ID and have started 5 minigames in parallel since they can
+be developed independently. You will find all these PRs for the work being
+accomplished in the wiki.
+
+$${\color{red}TODO}$$
+INSERT SCREENSHOT HERE
+
 ## Implemented and Merged to Main
 
 ### MVC Script Templating
@@ -17,6 +25,14 @@ is `newController`.
 
 <img width="66%" height="auto" alt="controller-templated" src="https://github.com/user-attachments/assets/a8bd6ef5-d494-4e02-bfce-e6cc539dad7e" />
 
+### Brain Region Travel
+
+The brain rooms were designed and created by Reynan Jr., and they are now connected
+to the main hub scene such that travel back and forth is now possible using our
+ID1 door code.
+
+$${\color{red}TODO}$$
+INSERT PHOTOS + VIDEOS HERE
 
 ## Being Polished for ID4
 
@@ -70,7 +86,7 @@ Dev Test
 - joseph ⇄ Logan F
 - Connor ⇄ Leif
 
-Reynan Jr. will be implementing a room first that will be able to be cloned for others to use in their rooms. Reynan will be a hybrid with all groups focused on room implementation.
+Reynan Jr. is creating the styled rooms which will house the minigames, and as such he will be a hybrid that pairs with all groups focused on minigame implementation.
 
 # ID Plans and Outlines
 
