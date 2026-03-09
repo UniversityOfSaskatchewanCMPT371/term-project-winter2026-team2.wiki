@@ -86,7 +86,6 @@ from a varied set to the original presented at top.
 The below file is the design document created at the start of the ID.
 
 [ID3 Occipital Lobe Minigame Plan](https://github.com/user-attachments/files/25830683/Occipital.Lobe.Game.Outline.pdf)
-}$$
 
 ### Parietal Lobe
 
