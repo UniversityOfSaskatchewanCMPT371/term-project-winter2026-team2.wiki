@@ -15,8 +15,7 @@ these PRs for the work being accomplished in the wiki. Our previous ID consisted
 of a fully completed main hub where the player would spawn and be able to
 interact with a brain.
 
-$${\color{red}TODO}$$
-INSERT SCREENSHOT HERE
+<img width="66%" height="auto" alt="PRs" src="https://github.com/user-attachments/assets/ab5756fe-dd57-4914-adca-2a9a814e1075" />
 
 ## Implemented and Merged to Main
 
