@@ -3,6 +3,10 @@ place and not miss any. Note that each file will also appear later in the Wiki
 in a more sensible location (appearing next to related material) and note too
 that the order of appearance is the same for each.
 
+- [ID3 Frontal Lobe Minigame Plan](https://github.com/user-attachments/files/25830664/Logic.Path.Game.Outline.Frontal.Lobe.pdf)
+- [ID3 Occipital Lobe Minigame Plan](https://github.com/user-attachments/files/25830683/Occipital.Lobe.Game.Outline.pdf)
+- [ID3 Parietal Lobe Minigame Plan](https://github.com/user-attachments/files/25828795/Parietal.Lobe.Room.and.Game.Outline.pdf)
+- [ID3 Temporal Lobe Minigame Plan](https://github.com/user-attachments/files/25830696/Memory.Restore.Game.Outline.Temporal.Lobe.pdf)
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 - [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
 - [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
