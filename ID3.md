@@ -15,6 +15,7 @@ that the order of appearance is the same for each.
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 - [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
 - [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
+- [ID3_Risk_Document.pdf](https://github.com/user-attachments/files/25833976/ID3_Risk_Document.pdf)
 - [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 - [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 - [ID3 Meeting Log.pdf](https://github.com/user-attachments/files/25832315/ID3.Meeting.Log.pdf)
@@ -523,7 +524,7 @@ The state of current risks is very similar to the last deliverable. However,
 there have been some small moves in the rankings and slight changes to
 descriptions.
 
-TODO add doc
+[ID3_Risk_Document.pdf](https://github.com/user-attachments/files/25833984/ID3_Risk_Document.pdf)
 
 ### Risks That Were Realized
 
