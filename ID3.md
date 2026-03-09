@@ -385,7 +385,7 @@ Things like this.
 
 This is a UML created by Charles of our current integrated components.
 
-<img width="66%" height="auto" alt="ArchitectureUMLDiagram" src="https://github.com/user-attachments/assets/c04e695e-c73c-483f-9d8c-0c1b6dac5547" /><br>
+<img width="754" height="647" alt="ArchitectureUMLDiagram" src="https://github.com/user-attachments/assets/2c3781e9-4ead-4648-9652-e7868c95bc5c" />
 
 ---
 
