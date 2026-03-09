@@ -288,9 +288,7 @@ INSERT PDF HERE
 
 # Tech Stack
 
-$${\color{red}TODO}$$
-IT SHOULD BE CONSIDERED TO MAKE A UML OF THE SYSTEM (AT LEAST AT THE COMPONENT
-LEVEL)
+<img width="685" height="472" alt="ArchitectureUMLDiagram" src="https://github.com/user-attachments/assets/c04e695e-c73c-483f-9d8c-0c1b6dac5547" />
 
 This section outlines our tech stack. It does so through an illustrated example
 describing the way our door code and our hub scene interact together, which
