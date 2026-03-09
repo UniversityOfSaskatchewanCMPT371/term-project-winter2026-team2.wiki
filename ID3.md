@@ -285,9 +285,13 @@ INSERT PDF HERE
 
 # Tech Stack
 
-<img width="685" height="472" alt="ArchitectureUMLDiagram" src="https://github.com/user-attachments/assets/c04e695e-c73c-483f-9d8c-0c1b6dac5547" />
+This is a UML created by Charles of our current integrated components.
 
-This section outlines our tech stack. It does so through an illustrated example
+<img width="66%" height="auto" alt="ArchitectureUMLDiagram" src="https://github.com/user-attachments/assets/c04e695e-c73c-483f-9d8c-0c1b6dac5547" /><br>
+
+---
+
+The below section outlines our tech stack. It does so through an illustrated example
 describing the way our door code and our hub scene interact together, which
 should give an overall picture of the whole codebase.
 
