@@ -530,6 +530,9 @@ For planning poker our team, we decided that everybody is going to do 20 hours. 
 
 ### AI Use Log
 
+[ID3 AI Log.pdf](https://github.com/user-attachments/files/25832163/ID3.AI.Log.pdf)
+
+
 # Team Knowledge Sharing
 
 # ID3 Team Plan
