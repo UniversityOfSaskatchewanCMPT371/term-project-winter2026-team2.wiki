@@ -476,38 +476,21 @@ This PDF is from ID1 detailing the technologies we have used, and remains **unch
 
 # Requirements Change Control Process
 
-There has not been any changes to our requirements change process, but there will be the need to use it for ID4 between the team and the stakeholder. The team, project manager, and stakeholder have all come to an agreeance that one game per room is sufficient and preferred, and as well the Brain Stem will not be completed this project but will rather be set up to be continued by a future team. The below is the same approval workflow we had set in ID3.
+The team made one non functional requirement in ID3 for cohesion and better software practices. There will be more need to use the change request proecss for ID4 between the team and the stakeholder. The team, project manager, and stakeholder have all come to an agreeance that one game per room is sufficient and preferred, and as well the Brain Stem will not be completed this project but will rather be set up to be continued by a future team. The below is the same approval workflow we had set in ID3.
 
-### Approval Workflow: 
-
-1. Product Owner reviews and assigns impact level (Low/Med/High).
-
-   - if change internal then member proposing change assigns 
-
-2. Team assesses in daily standup or refinement. 
-
-3. Decision: Approved (add to backlog), Rejected (with reason), Deferred. 
-
-4. Log all in shared tracker; notify stakeholders. 
-
-Rules: 
-
-- Pre-sprint: Free reprioritization. 
-- Mid-sprint: Only if critical and equivalent swap available.​ 
-
-### Change Request Form
+### Change Request
 
 |                      |                     |
 | -------------------- | ------------------- |
-| Change ID            | ie. CR-001          |
-| Requestor            |                     |
-| Date                 |                     |
-| Description          |                     |
-| Impact               | ie. scope, timeline |
-| Justification        |                     |
-| Proposed Sprint      |                     |
-| Team Approval        |                     |
-| Stakeholder Sign-Off |                     |
+| Change ID            | CR-001              |
+| Requestor            | John Thoms                    |
+| Date                 | March 8th, 2026                   |
+| Description          | NFR-011                    |
+| Impact               | Necessary           |
+| Justification        | Its good to have that set in stone that we set the system up in such a way                    |
+| Proposed Sprint      | ID3                    |
+| Team Approval        | Logan Loopkey, Logan Fossenier, John Thoms                     |
+| Stakeholder Sign-Off | NFR- no need for stakeholder approval                      |
 
 [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 
