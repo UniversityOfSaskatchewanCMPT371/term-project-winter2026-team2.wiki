@@ -3,9 +3,9 @@ place and not miss any. Note that each file will also appear later in the Wiki
 in a more sensible location (appearing next to related material) and note too
 that the order of appearance is the same for each.
 
-- [link 1](www.google.com)
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 - [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
+- [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 
 # State of the system
 
@@ -40,15 +40,15 @@ The brain rooms were designed and created by Reynan Jr., and they are now ready
 to host each member's minigame going into ID4.
 
 - Cerebrum
-![Cerebrum](https://github.com/user-attachments/assets/57c9facb-26aa-440b-98ff-047be8ab5820)
+  ![Cerebrum](https://github.com/user-attachments/assets/57c9facb-26aa-440b-98ff-047be8ab5820)
 - Frontal Lobe
-![Frontal Lobe](https://github.com/user-attachments/assets/d3c13105-6db1-4ad1-b67c-07989b37f10d)
+  ![Frontal Lobe](https://github.com/user-attachments/assets/d3c13105-6db1-4ad1-b67c-07989b37f10d)
 - Occipital Lobe
-![Occipital Lobe](https://github.com/user-attachments/assets/01a512db-0fcf-443e-98f4-a00f55ba8c88)
+  ![Occipital Lobe](https://github.com/user-attachments/assets/01a512db-0fcf-443e-98f4-a00f55ba8c88)
 - Parietal Lobe
-![Parietal Lobe](https://github.com/user-attachments/assets/f5d19df2-48c3-4f18-947e-07b147edd434)
+  ![Parietal Lobe](https://github.com/user-attachments/assets/f5d19df2-48c3-4f18-947e-07b147edd434)
 - Temporal Lobe
-![Temporal Lobe](https://github.com/user-attachments/assets/7ccbbb87-5c82-46cc-a0dd-b1d90ed8e5f3)
+  ![Temporal Lobe](https://github.com/user-attachments/assets/7ccbbb87-5c82-46cc-a0dd-b1d90ed8e5f3)
 
 ## Being Polished for ID4
 
@@ -196,30 +196,29 @@ Member contribution imbalances and dealing with some members have been puzzling.
 **Location:** Remote Via Email\
 **Attendees:** Dr. Soo Kim, Logan Loopkey
 
-### Major Items Discussed: 
+### Major Items Discussed:
 
-- Status of overall project and changes made since last sprint 
+- Status of overall project and changes made since last sprint
 
-- Overall scope of project and decision on quantity of games per room 
+- Overall scope of project and decision on quantity of games per room
 
-- Potential of annexing the brain stem implementation and setting it up to be done by a future group 
+- Potential of annexing the brain stem implementation and setting it up to be done by a future group
 
-- Timelines for ID3 
+- Timelines for ID3
 
-- Shared outlines, timelines, plans, photos, videos, and current state of operational side of system 
+- Shared outlines, timelines, plans, photos, videos, and current state of operational side of system
 
-- Plans for ID4 
+- Plans for ID4
 
-- Plans for the rest of the project such as completing the rooms, decision/confirmation on games to choose, and setting up the project to be worked on by another future group 
+- Plans for the rest of the project such as completing the rooms, decision/confirmation on games to choose, and setting up the project to be worked on by another future group
 
-### Decisions Made 
+### Decisions Made
 
-- Requirements change process will be used ID4 for all rooms to go from having multiple mini games each to only having 1 game each 
+- Requirements change process will be used ID4 for all rooms to go from having multiple mini games each to only having 1 game each
 
-- Requirement change for Brain Stem will be done in ID4 to adjust for over scoping 
+- Requirement change for Brain Stem will be done in ID4 to adjust for over scoping
 
-- Team will ensure requirements that are no longer being implemented are able to easily be added in the future and accounted and planned for. 
-
+- Team will ensure requirements that are no longer being implemented are able to easily be added in the future and accounted and planned for.
 
 # Feedback from Osgood
 
@@ -510,7 +509,6 @@ Below are plans and outlines that were made for implementation this deliverable.
 
 <img width="942" height="676" alt="Screenshot 2026-03-08 200522" src="https://github.com/user-attachments/assets/55edb941-a921-4395-9e96-e54aaf476458" />
 
-
 ## ID4 Mini Milestones
 
 |        |                                                                                                                                                                                                            |
@@ -522,6 +520,3 @@ Below are plans and outlines that were made for implementation this deliverable.
 | MM-005 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
 | MM-006 | Clean up Issue board and start fresh for ID4. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
 | MM-007 | Walk through ID3 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID4 and what the team needs to do moving forward |
-| MM-008 |                                                                                                                                                                                                            |
-| MM-009 |                                                                                                                                                                                                            |
-| MM-010 |                                                                                                                                                                                                            |
