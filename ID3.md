@@ -290,8 +290,17 @@ We reorganized the test matrix in accordance with feedback received in ID2. File
 
 ## Test Results
 
-The results of our test suite which ran before final ID3 merge
+The results of our test suite which ran before final ID3 merge - Ran at 9:00pm, March 08
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
+
+## Manual Testing Findings
+- Player spawns in the proper place
+
+What doesn't work:
+- The player can't go through the portals to go to different rooms - the room portals do not work, and degrade performance severely when approached
+- There seems to be no player object
+- ScaleOnHover is extremely inconsistent - scaling doesn't work on the brain model unless the parts are pointed at in specific directions
+
 
 ## Test Strategy
 
