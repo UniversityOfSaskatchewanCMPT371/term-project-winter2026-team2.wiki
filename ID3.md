@@ -196,6 +196,7 @@ Member contribution imbalances and dealing with some members have been puzzling.
 
 [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 
+# Communication with Stakeholder
 
 **Date:** Continuous every Tuesday and other times if needed
 **Time:** asynchronous\
