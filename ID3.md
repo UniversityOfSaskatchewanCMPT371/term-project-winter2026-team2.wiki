@@ -196,6 +196,70 @@ Member contribution imbalances and dealing with some members have been puzzling.
 
 [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 
+
+**Date:** Continuous every Tuesday and other times if needed
+**Time:** asynchronous\
+**Location:** Remote Via Email\
+**Attendees:** Dr. Soo Kim, Logan Loopkey
+
+**Major Items Discussed:**
+
+$${\color{red}TODO}$$
+
+
+# Feedback from Osgood
+
+
+This document contains the concerns furnished by Professor Osgood with short explainers that state how/where/why/what (we) adress(es) the concerns, one by one.
+
+$${\color{red}TODO}$$
+INSERT OSGOODS CONCERNS
+
+
+# Requirements
+
+## Overall Project Requirements
+
+$${\color{red}TODO}$$
+NEED TO BE MODIFIED IF ANY REQUIREMENTS HAVE CHANGED
+
+### Functional Requirements
+
+|        |                                                                                                                                                                                                                          |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
+| FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
+| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
+| FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore |
+| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             |
+| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         |
+| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        |
+| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        |
+| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                                |
+| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         |
+
+### Non – Functional
+
+|         |                                                                    |
+| ------- | ------------------------------------------------------------------ |
+| NFR-001 | The game must run natively (no tethered setup to another computer) |
+| NFR-002 | The maximum storage space for this game (TBD)                      |
+| MFR-003 | The game must deliver Educational Content                          |
+| NFR-004 | Game load within 5 seconds – no noticeable loadings                |
+| NFR-005 | Less than 5 second animation in between scene transitions          |
+| NFR-006 | There must be accessibility for motion sickness                    |
+| NFR-007 | Minigame duration must not take longer than 5 mins                 |
+| NFR-008 | Minigame resets after player exits scene                           |
+| NFR-009 | Minigame should be continuous when steps away from it temporarily  |
+| NFR-010 | UI displays must be readable within 1m distance                    |
+
+# Inspection and Peer Reviews
+
+Attached is the template, and inspection reports and peer reviews.
+$${\color{red}TODO}$$
+INSERT INSPECTIONS AND PEER REVIEWS
+
+
 # Test Strategy
 
 This is high-level document mapping the testing forest of our project with
