@@ -50,23 +50,16 @@ to host each member's minigame going into ID4.
 - Temporal Lobe
 ![Temporal Lobe](https://github.com/user-attachments/assets/7ccbbb87-5c82-46cc-a0dd-b1d90ed8e5f3)
 
+## Being Polished for ID4
 
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
+As mentioned earlier, the brain rooms are integrated BUT the minigames are in
+development. Below is an overview of each minigame's progress.
 
 ### Brain Region Travel
 
 Charles connected Reynan Jr.'s rooms using John's ID1 door logic, and the user
 can now access each room. The XR Rig does not currently persist across rooms
 which is a bug and we will tackle that in ID4.
-
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
-
-## Being Polished for ID4
-
-As mentioned earlier, the brain rooms are integrated BUT the minigames are in
-development. Below is an overview of each minigame's progress.
 
 ### Frontal Lobe
 
@@ -75,8 +68,7 @@ the game Flow Free which correlates with the frontal lobe's responsibility of
 cognitive function. A repo containing a Unity implementation of the game which
 is not implemented in VR is being ported and expanded.
 
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
+![LogicPath Game](https://github.com/user-attachments/assets/27908113-f99e-454b-9875-15a30de484fd)
 
 The below file is the design document created at the start of the ID.
 
@@ -90,8 +82,7 @@ to correlate with the occipital lobe's role of interpreting visuals. It is
 inspired by the New Super Mario Bros game for DS minigame where you match a worm
 from a varied set to the original presented at top.
 
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
+![OccipitalLobeMVP](https://github.com/user-attachments/assets/95e764b9-a38b-4df1-a13e-e8223d304fd7)
 
 The below file is the design document created at the start of the ID.
 
@@ -105,9 +96,6 @@ assembly game where you build a reference shape using differently shaped blocks
 and this correlates to the parietal lobe's role in providing spatial awareness.
 The minigame is inspired by the VR game Blockworks where you build things out of
 Legos.
-
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
 
 https://github.com/user-attachments/assets/b1692ca7-50e0-4f21-8a8f-7c34bed3f098
 
