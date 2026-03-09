@@ -9,6 +9,7 @@ that the order of appearance is the same for each.
 - [ID3 Temporal Lobe Minigame Plan](https://github.com/user-attachments/files/25830696/Memory.Restore.Game.Outline.Temporal.Lobe.pdf)
 - [StoryBoard.pdf](https://github.com/user-attachments/files/25831472/StoryBoard.pdf)
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
+- [ID2 Osgood Concerns.pdf](https://github.com/user-attachments/files/25832994/ID2.Osgood.Concerns.pdf)
 - [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
 - [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 - [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
