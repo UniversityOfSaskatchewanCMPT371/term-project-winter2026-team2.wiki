@@ -241,8 +241,8 @@ Member contribution imbalances and dealing with some members have been puzzling.
 
 This document contains the concerns furnished by Professor Osgood with short explainers that state how/where/why/what (we) adress(es) the concerns, one by one.
 
-$${\color{red}TODO}$$
-INSERT OSGOODS CONCERNS
+[ID2 Osgood Concerns.pdf](https://github.com/user-attachments/files/25832994/ID2.Osgood.Concerns.pdf)
+
 
 # Requirements
 
