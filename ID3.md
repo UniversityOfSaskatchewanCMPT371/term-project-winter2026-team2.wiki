@@ -280,7 +280,14 @@ Attached is the template, and inspection reports and peer reviews.
 $${\color{red}TODO}$$
 INSERT INSPECTIONS AND PEER REVIEWS
 
-# Test Strategy
+# Tests
+
+
+## Test Matrix
+We reorganized the test matrix in accordance with feedback received in ID2. Files containing tests which relate to the functional or non-functional requirement are linked in its row.
+- [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831918/VR_Brain_Game_Test_Matrix.xlsx)
+
+## Test Strategy
 
 This is high-level document mapping the testing forest of our project with
 examples of our individual test trees. Much can be gleaned about the system
