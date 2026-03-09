@@ -39,6 +39,18 @@ is `newController`.
 The brain rooms were designed and created by Reynan Jr., and they are now ready
 to host each member's minigame going into ID4.
 
+- Cerebrum
+![Cerebrum](https://github.com/user-attachments/assets/57c9facb-26aa-440b-98ff-047be8ab5820)
+- Frontal Lobe
+![Frontal Lobe](https://github.com/user-attachments/assets/d3c13105-6db1-4ad1-b67c-07989b37f10d)
+- Occipital Lobe
+![Occipital Lobe](https://github.com/user-attachments/assets/01a512db-0fcf-443e-98f4-a00f55ba8c88)
+- Parietal Lobe
+![Parietal Lobe](https://github.com/user-attachments/assets/f5d19df2-48c3-4f18-947e-07b147edd434)
+- Temporal Lobe
+![Temporal Lobe](https://github.com/user-attachments/assets/7ccbbb87-5c82-46cc-a0dd-b1d90ed8e5f3)
+
+
 $${\color{red}TODO}$$
 INSERT PHOTOS + VIDEOS HERE
 
