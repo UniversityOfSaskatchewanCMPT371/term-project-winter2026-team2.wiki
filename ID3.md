@@ -199,9 +199,30 @@ Member contribution imbalances and dealing with some members have been puzzling.
 **Location:** Remote Via Email\
 **Attendees:** Dr. Soo Kim, Logan Loopkey
 
-**Major Items Discussed:**
+### Major Items Discussed: 
 
-$${\color{red}TODO}$$
+- Status of overall project and changes made since last sprint 
+
+- Overall scope of project and decision on quantity of games per room 
+
+- Potential of annexing the brain stem implementation and setting it up to be done by a future group 
+
+- Timelines for ID3 
+
+- Shared outlines, timelines, plans, photos, videos, and current state of operational side of system 
+
+- Plans for ID4 
+
+- Plans for the rest of the project such as completing the rooms, decision/confirmation on games to choose, and setting up the project to be worked on by another future group 
+
+### Decisions Made 
+
+- Requirements change process will be used ID4 for all rooms to go from having multiple mini games each to only having 1 game each 
+
+- Requirement change for Brain Stem will be done in ID4 to adjust for over scoping 
+
+- Team will ensure requirements that are no longer being implemented are able to easily be added in the future and accounted and planned for. 
+
 
 # Feedback from Osgood
 
