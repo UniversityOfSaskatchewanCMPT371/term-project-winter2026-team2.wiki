@@ -8,6 +8,7 @@ that the order of appearance is the same for each.
 - [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
 - [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
 - [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
+- [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831885/VR_Brain_Game_Test_Matrix.xlsx)
 
 
 
