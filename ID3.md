@@ -7,6 +7,7 @@ that the order of appearance is the same for each.
 - [ID3 Occipital Lobe Minigame Plan](https://github.com/user-attachments/files/25830683/Occipital.Lobe.Game.Outline.pdf)
 - [ID3 Parietal Lobe Minigame Plan](https://github.com/user-attachments/files/25828795/Parietal.Lobe.Room.and.Game.Outline.pdf)
 - [ID3 Temporal Lobe Minigame Plan](https://github.com/user-attachments/files/25830696/Memory.Restore.Game.Outline.Temporal.Lobe.pdf)
+- [StoryBoard.pdf](https://github.com/user-attachments/files/25831472/StoryBoard.pdf)
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 - [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
 - [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
