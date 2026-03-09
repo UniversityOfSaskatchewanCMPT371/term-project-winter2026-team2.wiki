@@ -17,7 +17,12 @@ that the order of appearance is the same for each.
 - [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 - [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831885/VR_Brain_Game_Test_Matrix.xlsx)
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
-
+- [ID3 Meeting Log.pdf](https://github.com/user-attachments/files/25832315/ID3.Meeting.Log.pdf)
+- [Activity_Log_ID3.pdf](https://github.com/user-attachments/files/25833081/Activity_Log_ID3.pdf)
+- [Activity_Log_Overall_Project.pdf](https://github.com/user-attachments/files/25833088/Activity_Log_Overall_Project.pdf)
+- [ID3 AI Log.pdf](https://github.com/user-attachments/files/25832163/ID3.AI.Log.pdf)
+- [ID3_Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25832215/ID3_Dev_Team_Handoff.pdf)
+- [ID3 - Current State of Contribution.pdf](https://github.com/user-attachments/files/25832261/ID3.-.Current.State.of.Contribution.pdf)
 
 
 # State of the system
