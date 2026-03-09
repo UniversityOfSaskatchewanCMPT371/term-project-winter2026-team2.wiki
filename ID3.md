@@ -125,7 +125,7 @@ The below file is the design document created at the start of the ID.
 
 ## Storyboard
 
-<img width="800" height="1580" alt="StoryBoard" src="https://github.com/user-attachments/assets/d2bc71eb-0ebc-434a-b8a4-837d22b378c4" />
+<img width="%100" height="auto" alt="StoryBoard" src="https://github.com/user-attachments/assets/d2bc71eb-0ebc-434a-b8a4-837d22b378c4" />
 
 
 [StoryBoard.pdf](https://github.com/user-attachments/files/25831472/StoryBoard.pdf)
