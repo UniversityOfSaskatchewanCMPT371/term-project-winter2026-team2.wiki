@@ -520,3 +520,4 @@ Below are plans and outlines that were made for implementation this deliverable.
 | MM-005 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
 | MM-006 | Clean up Issue board and start fresh for ID4. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
 | MM-007 | Walk through ID3 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID4 and what the team needs to do moving forward |
+ MM-008 | Have a team knowledge sharing meeting showing off progress with each members games and rooms
