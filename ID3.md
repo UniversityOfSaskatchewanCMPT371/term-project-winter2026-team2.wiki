@@ -9,6 +9,7 @@ that the order of appearance is the same for each.
 - [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
 - [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 - [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831885/VR_Brain_Game_Test_Matrix.xlsx)
+- [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 
 
 
@@ -286,6 +287,11 @@ INSERT INSPECTIONS AND PEER REVIEWS
 ## Test Matrix
 We reorganized the test matrix in accordance with feedback received in ID2. Files containing tests which relate to the functional or non-functional requirement are linked in its row.
 - [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831918/VR_Brain_Game_Test_Matrix.xlsx)
+
+## Test Results
+
+The results of our test suite which ran before final ID3 merge
+- [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 
 ## Test Strategy
 
