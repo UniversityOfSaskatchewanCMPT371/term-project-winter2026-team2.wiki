@@ -72,8 +72,7 @@ is not implemented in VR is being ported and expanded.
 
 The below file is the design document created at the start of the ID.
 
-$${\color{red}TODO}$$
-INSERT DOC HERE
+[ID3 Frontal Lobe Minigame Plan](https://github.com/user-attachments/files/25830664/Logic.Path.Game.Outline.Frontal.Lobe.pdf)
 
 ### Occipital Lobe
 
@@ -86,8 +85,8 @@ from a varied set to the original presented at top.
 
 The below file is the design document created at the start of the ID.
 
-$${\color{red}TODO}$$
-INSERT DOC HERE
+[ID3 Occipital Lobe Minigame Plan](https://github.com/user-attachments/files/25830683/Occipital.Lobe.Game.Outline.pdf)
+}$$
 
 ### Parietal Lobe
 
@@ -101,7 +100,7 @@ Legos.
 
 The below file is the design document created at the start of the ID.
 
-[Parietal Lobe Room and Game Outline.pdf](https://github.com/user-attachments/files/25828795/Parietal.Lobe.Room.and.Game.Outline.pdf)
+[ID3 Parietal Lobe Minigame Plan](https://github.com/user-attachments/files/25828795/Parietal.Lobe.Room.and.Game.Outline.pdf)
 
 ### Temporal Lobe
 
@@ -112,8 +111,8 @@ to identify which shape made the sound. This reflects the temporal lobe’s role
 
 The below file is the design document created at the start of the ID.
 
-$${\color{red}TODO}$$
-INSERT DOC HERE
+[ID3 Temporal Lobe Minigame Plan](https://github.com/user-attachments/files/25830696/Memory.Restore.Game.Outline.Temporal.Lobe.pdf)
+
 
 # Accountable Roles and Responsibilities
 
