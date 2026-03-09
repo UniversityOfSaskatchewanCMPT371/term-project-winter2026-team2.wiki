@@ -11,12 +11,12 @@ that the order of appearance is the same for each.
 - [ID2_Retrospective.pdf](https://github.com/user-attachments/files/25827696/ID2_Retrospective.pdf)
 - [ID2 Osgood Concerns.pdf](https://github.com/user-attachments/files/25832994/ID2.Osgood.Concerns.pdf)
 - [Peer_Review_Inspection_Form ID3.pdf](https://github.com/user-attachments/files/25832907/Peer_Review_Inspection_Form.ID3.pdf)
-- [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
-- [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
-- [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
-- [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 - [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/25831885/VR_Brain_Game_Test_Matrix.xlsx)
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
+- [Test Strategy.pdf](https://github.com/user-attachments/files/25830836/Test.Strategy.pdf)
+- [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827805/ID3_Tech_Stack.pdf)
+- [Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
+- [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 - [ID3 Meeting Log.pdf](https://github.com/user-attachments/files/25832315/ID3.Meeting.Log.pdf)
 - [Activity_Log_ID3.pdf](https://github.com/user-attachments/files/25833081/Activity_Log_ID3.pdf)
 - [Activity_Log_Overall_Project.pdf](https://github.com/user-attachments/files/25833088/Activity_Log_Overall_Project.pdf)
@@ -24,7 +24,6 @@ that the order of appearance is the same for each.
 - [ID3_Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25832215/ID3_Dev_Team_Handoff.pdf)
 - [ID3 - Current State of Contribution.pdf](https://github.com/user-attachments/files/25832261/ID3.-.Current.State.of.Contribution.pdf)
 - [ID3 Plan Table.pdf](https://github.com/user-attachments/files/25779756/ID3.Plan.Table.pdf)
-
 
 # State of the system
 
@@ -538,7 +537,9 @@ The team made one non functional requirement in ID3 for cohesion and better soft
 
 # Planning Poker
 
-For planning poker our team, we decided that everybody is going to do 20 hours. Everybody was responsible for picking the work they wanted to do. We assumed everybody gauged their game to be ~20 hours. We estimated the games would be worth 13-20 points. We are about 50% completion of our games and so our velocity is not what we thought it was meaning our games took longer than we had anticipated. We are doing a full-in-person planning poker meeting on Thursday, March 12th with physical cards and go through the remaining tasks for the entire term. We are going to prioritize this as we have not in the previous deliverables and find that it affected us with project scope this deliverable. 
+For planning poker our team, we decided that everybody is going to do 20 hours. Everybody was responsible for picking the work they wanted to do. We assumed everybody gauged their game to be ~20 hours. We estimated the games would be worth 13-20 points. We are about 50% completion of our games and so our velocity is not what we thought it was meaning our games took longer than we had anticipated. We are doing a full-in-person planning poker meeting on Thursday, March 12th with physical cards and go through the remaining tasks for the entire term. We are going to prioritize this as we have not in the previous deliverables and find that it affected us with project scope this deliverable.
+
+- [Planning Poker.pdf](https://github.com/user-attachments/files/25831193/Planning.Poker.pdf)
 
 # Group Logs
 
