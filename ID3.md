@@ -504,6 +504,8 @@ Rules: 
 
 # Planning Poker
 
+For planning poker our team, we decided that everybody is going to do 20 hours. Everybody was responsible for picking the work they wanted to do. We assumed everybody gauged their game to be ~20 hours. We estimated the games would be worth 13-20 points. We are about 50% completion of our games and so our velocity is not what we thought it was meaning our games took longer than we had anticipated. We are doing a full-in-person planning poker meeting on Thursday, March 12th with physical cards and go through the remaining tasks for the entire term. We are going to prioritize this as we have not in the previous deliverables and find that it affected us with project scope this deliverable. 
+
 # Group Logs
 
 ### Meeting Log
