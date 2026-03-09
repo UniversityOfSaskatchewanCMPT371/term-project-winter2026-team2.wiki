@@ -293,7 +293,7 @@ We reorganized the test matrix in accordance with feedback received in ID2. File
 The results of our test suite which ran before final ID3 merge - Ran at 9:00pm, March 08
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 
-## Manual Testing Findings
+## Manual Testing Findings Ings
 Results found by Leif for game in its current state in main:
 What works:
 - Player spawns in the proper place
