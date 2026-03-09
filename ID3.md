@@ -569,6 +569,14 @@ descriptions.
 - our #10 risk is being mitigated by our limit on assets being used. We are
   monitoring it.
 
+# CI/CD
+
+We have our repo configured to block PR merge requests into our GitFlow branches
+and into `main` when they don't have 2 approvals by someone other than the last
+commiter, OR when they fail tests.
+
+Smoke testing!!
+
 # Requirements Change Control Process
 
 The team made one non functional requirement in ID3 for cohesion and better software practices. There will be more need to use the change request proecss for ID4 between the team and the stakeholder. The team, project manager, and stakeholder have all come to an agreeance that one game per room is sufficient and preferred, and as well the Brain Stem will not be completed this project but will rather be set up to be continued by a future team. The below is the same approval workflow we had set in ID3.
