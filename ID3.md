@@ -23,6 +23,7 @@ that the order of appearance is the same for each.
 - [ID3 AI Log.pdf](https://github.com/user-attachments/files/25832163/ID3.AI.Log.pdf)
 - [ID3_Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25832215/ID3_Dev_Team_Handoff.pdf)
 - [ID3 - Current State of Contribution.pdf](https://github.com/user-attachments/files/25832261/ID3.-.Current.State.of.Contribution.pdf)
+- [ID3 Plan Table.pdf](https://github.com/user-attachments/files/25779756/ID3.Plan.Table.pdf)
 
 
 # State of the system
