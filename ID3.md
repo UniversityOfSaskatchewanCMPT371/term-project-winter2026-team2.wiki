@@ -377,6 +377,63 @@ This PDF is from ID1 detailing the technologies we have used, and remains **unch
 
 [ID3_Tech_Stack.pdf](https://github.com/user-attachments/files/25827845/ID3_Tech_Stack.pdf)
 
+# Requirements Change Control Process
+
+### Approval Workflow: 
+
+There has not been any changes to our requirements change process, but there will be the need to use it for ID4 between the team and the stakeholder. The team, project manager, and stakeholder have all come to an agreeance that one game per room is sufficient and preferred, and as well the Brain Stem will not be completed this project but will rather be set up to be continued by a future team. The below is the same approval workflow we had set in ID3. 
+
+1. Product Owner reviews and assigns impact level (Low/Med/High).
+
+   - if change internal then member proposing change assigns 
+
+2. Team assesses in daily standup or refinement. 
+
+3. Decision: Approved (add to backlog), Rejected (with reason), Deferred. 
+
+4. Log all in shared tracker; notify stakeholders. 
+
+Rules: 
+
+- Pre-sprint: Free reprioritization. 
+- Mid-sprint: Only if critical and equivalent swap available.​ 
+
+### Change Request Form
+
+|                      |                     |
+| -------------------- | ------------------- |
+| Change ID            | ie. CR-001          |
+| Requestor            |                     |
+| Date                 |                     |
+| Description          |                     |
+| Impact               | ie. scope, timeline |
+| Justification        |                     |
+| Proposed Sprint      |                     |
+| Team Approval        |                     |
+| Stakeholder Sign-Off |                     |
+
+[Requirements_Change_Log.pdf](https://github.com/user-attachments/files/25535319/Requirements_Change_Log.pdf)
+
+# Planning Poker
+
+
+# Group Logs
+
+### Meeting Log
+
+
+
+### Activity Log
+
+
+
+### AI Use Log
+
+
+
+# Team Knowledge Sharing
+
+
 # ID3 Team Plan
 
 A lack of concrete deadlines throughout the deliverable was perceived in our
