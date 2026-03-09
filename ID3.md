@@ -379,9 +379,9 @@ This PDF is from ID1 detailing the technologies we have used, and remains **unch
 
 # Requirements Change Control Process
 
-### Approval Workflow: 
-
 There has not been any changes to our requirements change process, but there will be the need to use it for ID4 between the team and the stakeholder. The team, project manager, and stakeholder have all come to an agreeance that one game per room is sufficient and preferred, and as well the Brain Stem will not be completed this project but will rather be set up to be continued by a future team. The below is the same approval workflow we had set in ID3. 
+
+### Approval Workflow: 
 
 1. Product Owner reviews and assigns impact level (Low/Med/High).
 
