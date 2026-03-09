@@ -108,8 +108,7 @@ The below file is the design document created at the start of the ID.
 This minigame being developed by Joseph is going to play sounds and get the user
 to identify which shape made the sound. This reflects the temporal lobe’s role in auditory processing and memory recognition.
 
-$${\color{red}TODO}$$
-INSERT PHOTOS + VIDEOS HERE
+![Temporal Lobe minigame](https://github.com/user-attachments/assets/f4c59a57-7d9e-4bce-ac80-17d9c7a3a570)
 
 The below file is the design document created at the start of the ID.
 
