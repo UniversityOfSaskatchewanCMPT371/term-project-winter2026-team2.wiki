@@ -1168,3 +1168,18 @@ Difficulty can range from:
 
 - Background music
 - Interactive sounds
+
+## ID3 Mini Milestones
+
+|        |                                                                                                                                                                                                            |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| MM-001 | Planning poker with group at first meeting of ID4 to go through requirements and issues to negotiate complexity and restructure any issues needed |
+| MM-002 | Complete 3 peer reviews in the first week of ID4 to ensure members are on the right track and having their work reviewed       |
+| MM-003 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass   |
+| MM-004 | Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes |
+| MM-005 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point |
+| MM-006 | Clean up Issue board and start fresh for ID4. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates |
+| MM-007 | Walk through ID3 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID4 and what the team needs to do moving forward|
+| MM-008 |                                                                          |
+| MM-009 |                                                                          |
+| MM-010 |                                                                          |
