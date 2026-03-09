@@ -10,6 +10,9 @@ Unit testing at the class and method level will strengthen confidence that indiv
 
 *Mock out any dependency classes (instance variables that are references to other classes) that are not the class that is being tested using NSubstitute. This will ensure that the results of the unit tests are not affected by any classes other than the one you are currently testing.*
 
+Examples - Assets/Tests, then any of the subfolders named `EditMode`
+
+
 ## Integration Testing
 A significant portion of our integration testing will focus on interaction of MVC elements within some specific feature. For example a door, a room, or a specific mini-game.
 
@@ -26,8 +29,14 @@ You should have tests that correspond to both View-Controller interaction and Co
 
 This will build confidence that our system works properly at the level of individual features, since we are verifying that our informal requirements hold.
 
+Examples: Assets/Tests, Folders labelled `PlayMode`
+
 *Inter-Component Interaction*
 If two components heavily interact with each other, for example the hammer and the colour blocks in our test spike game, You should write integration tests for those two objects. Call the methods that involve interaction between them, and again verify that our informal specifications are followed properly in the implementation.
+
+Example - `Assets/Tests/Door/PlayMode/DoorController-SceneChanger.cs`
+This tests the Controller portion of the door module with the SceneChanger
+
 
 All of these automated tests at the unit and integration level will be included in our full test suite. This suite will be automatically run anytime an attempt is made to commit to our current development branch.
 - Rerunning all tests ensures that nothing has been broken either by the addition of new features or the refactoring of old features.
