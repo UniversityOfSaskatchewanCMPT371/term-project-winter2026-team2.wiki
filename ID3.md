@@ -293,7 +293,7 @@ We reorganized the test matrix in accordance with feedback received in ID2. File
 The results of our test suite which ran before final ID3 merge - Ran at 9:00pm, March 08
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 
-## Manual Testing Findings Ings
+## Manual Testing Findings
 Results found by Leif for game in its current state in main:
 What works:
 - Player spawns in the proper place
@@ -527,11 +527,7 @@ For planning poker our team, we decided that everybody is going to do 20 hours. 
 
 ### Meeting Log
 
-[ID3 Meeting Log.pdf](https://github.com/user-attachments/files/25832216/ID3.Meeting.Log.pdf)
-
 ### Activity Log
-
-
 
 ### AI Use Log
 
@@ -539,6 +535,10 @@ For planning poker our team, we decided that everybody is going to do 20 hours. 
 
 
 # Team Knowledge Sharing
+[ID3_Dev_Team_Handoff.pdf](https://github.com/user-attachments/files/25832215/ID3_Dev_Team_Handoff.pdf)
+
+# Team Contribution
+[ID3 - Current State of Contribution.pdf](https://github.com/user-attachments/files/25832261/ID3.-.Current.State.of.Contribution.pdf)
 
 # ID3 Team Plan
 
