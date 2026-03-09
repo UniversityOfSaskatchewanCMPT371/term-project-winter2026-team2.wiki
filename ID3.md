@@ -117,6 +117,11 @@ The below file is the design document created at the start of the ID.
 [ID3 Temporal Lobe Minigame Plan](https://github.com/user-attachments/files/25830696/Memory.Restore.Game.Outline.Temporal.Lobe.pdf)
 
 
+### Storyboard
+
+[Storyboard](https://github.com/user-attachments/assets/cffdf348-8918-4206-85cd-033c1123b12a)
+
+
 # Accountable Roles and Responsibilities
 
 For the accountable positions (Project Manager, Build Master, Risk Manager,
