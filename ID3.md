@@ -492,7 +492,26 @@ ID3 plans for team 2 ->
 
 Below are plans and outlines that were made for implementation this deliverable. Each pair of members are responsible for a room and a game, and final completion of rooms and 2-3 games will extend to ID4. Members will have a "base" room that is in heavy need of decoration and designing but will be functionable enough to incorperate their game in to the room.
 
-## ID3 Mini Milestones
+# ID4 Plans
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200400" src="https://github.com/user-attachments/assets/b0d3785d-4a65-44ba-9731-2c50223d9d16" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200413" src="https://github.com/user-attachments/assets/f14ea1f1-5090-420e-9100-0cd037c97fc6" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200426" src="https://github.com/user-attachments/assets/3716e3ea-dcc7-4c6f-9050-7855a78fc5c3" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200437" src="https://github.com/user-attachments/assets/c48a007a-6dae-46aa-9056-892450c32fb0" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200450" src="https://github.com/user-attachments/assets/5ad7c5ec-817e-4c9a-9f44-a171a9989d03" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200503" src="https://github.com/user-attachments/assets/d2be8b24-9ae3-4642-b49d-7fc09c29a758" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200513" src="https://github.com/user-attachments/assets/ad02ab99-84f2-4f4c-899a-3cfeddd55f04" />
+
+<img width="942" height="676" alt="Screenshot 2026-03-08 200522" src="https://github.com/user-attachments/assets/55edb941-a921-4395-9e96-e54aaf476458" />
+
+
+## ID4 Mini Milestones
 
 |        |                                                                                                                                                                                                            |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
