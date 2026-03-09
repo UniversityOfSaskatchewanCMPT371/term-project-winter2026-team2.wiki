@@ -97,9 +97,7 @@ and this correlates to the parietal lobe's role in providing spatial awareness.
 The minigame is inspired by the VR game Blockworks where you build things out of
 Legos.
 
-https://github.com/user-attachments/assets/b1692ca7-50e0-4f21-8a8f-7c34bed3f098
-
-https://github.com/user-attachments/assets/6a8b08e1-f257-4b91-b7df-4482905c615f
+![block_spawn](https://github.com/user-attachments/assets/aaadf72c-6d01-434f-a517-03049285b421)
 
 The below file is the design document created at the start of the ID.
 
