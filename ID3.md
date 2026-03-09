@@ -270,6 +270,8 @@ No project requirements were changed this deliverable but requirements changes a
 | NFR-008 | Minigame resets after player exits scene                           |
 | NFR-009 | Minigame should be continuous when steps away from it temporarily  |
 | NFR-010 | UI displays must be readable within 1m distance                    |
+| NFR-011 | System is constructed in a way that makes it cohesive and extendible|
+
 
 # Inspection and Peer Reviews
 
