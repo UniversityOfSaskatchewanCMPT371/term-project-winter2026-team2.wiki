@@ -527,7 +527,11 @@ For planning poker our team, we decided that everybody is going to do 20 hours. 
 
 ### Meeting Log
 
+[ID3 Meeting Log.pdf](https://github.com/user-attachments/files/25832216/ID3.Meeting.Log.pdf)
+
 ### Activity Log
+
+
 
 ### AI Use Log
 
