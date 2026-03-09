@@ -233,8 +233,7 @@ INSERT OSGOODS CONCERNS
 
 ## Overall Project Requirements
 
-$${\color{red}TODO}$$
-NEED TO BE MODIFIED IF ANY REQUIREMENTS HAVE CHANGED
+No project requirements were changed this deliverable but requirements changes are needing to be made in ID4 when going through the requirements cahnge process with the stakeholder. 
 
 ### Functional Requirements
 
