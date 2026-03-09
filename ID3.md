@@ -294,6 +294,7 @@ The results of our test suite which ran before final ID3 merge - Ran at 9:00pm, 
 - [Test Results.pdf](https://github.com/user-attachments/files/25831997/Test.Results.pdf)
 
 ## Manual Testing Findings
+What works:
 - Player spawns in the proper place
 
 What doesn't work:
