@@ -11,6 +11,46 @@ yield return null;
 This will cause unity's logic to advance a frame, meaning it will call update() or start() on all applicable game objects.
 - So, rather than calling `init()` explicitly like you would for an editmode test, you can just call `yield return null`, which will then cause `Start()` to automatically be called.
 
+
+Within the sub-folder for the module your testing within the Tests folder, make a new test assembly folder. Call it 'PlayMode'
+
+<img width="1184" height="1079" alt="image" src="https://github.com/user-attachments/assets/e247c593-6765-4371-b055-a6a8171811f2" />
+
+Make sure you set up the asmdef inside correctly, adding all of the necessary references
+
+<img width="517" height="931" alt="image" src="https://github.com/user-attachments/assets/36745c0b-e569-4897-8da5-2f68ebb6da32" />
+
+PlayMode methods use the identifier `[UnityTest]` rather than `[Test]`.
+
+Here's a small example
+```cs
+    [UnityTest]
+    public IEnumerator Instantiation()
+    {
+        // Use the Assert class to test conditions
+        GameObject go = new GameObject();
+        DoorController doorC = go.AddComponent<DoorController>();
+
+        // real door model   
+        DoorModel doorM = go.AddComponent<DoorModel>();
+        ISceneChangerController sceneC = Substitute.For<ISceneChangerController>();
+        Assert.NotNull(doorC);
+
+        doorC.DoorModel = doorM;
+        doorC.SceneChangerController = sceneC;
+
+        // instead of calling Init(), yield return null. This skips a frame, will call awake.
+        yield return null;
+        // no assertion triggered, meaning it worked
+
+        doorM.ResetDoorLookup();
+        UnityEngine.Object.DestroyImmediate(go);
+        yield return null;
+    }
+```
+Above is an integration test of the door's controller and model portions. As such, the SceneChangerController
+reference is still mocked out, since its not the focus. The controller and model are both real objects.
+
 There are some important issues that stem from this that you need to keep in mind.
 ### Issue 1: Classes that use `Awake()`
 `Awake()`, which works sort of like a constructor for a class in unity's runtime logic, differs slightly from `Start()` in that it's called the moment the object is instantiated, rather the frame immediately following. This means that you won't be able to set instance variables of the class before its initialization function is called.
