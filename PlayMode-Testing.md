@@ -20,6 +20,8 @@ Make sure you set up the asmdef inside correctly, adding all of the necessary re
 
 <img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/36745c0b-e569-4897-8da5-2f68ebb6da32" />
 
+**In testrunner, make sure your tests are actually in the playmode section. If your asmdef isn't set up correctly, they may be in editmode**
+
 PlayMode methods use the identifier `[UnityTest]` rather than `[Test]`.
 
 Here's a small example
