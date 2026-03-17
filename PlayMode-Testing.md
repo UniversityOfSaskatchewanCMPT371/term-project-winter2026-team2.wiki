@@ -13,7 +13,7 @@ This will cause unity's logic to advance a frame, meaning it will call update() 
 
 There are some important issues that stem from this that you need to keep in mind.
 ### Issue 1: Classes that use `Awake()`
-`Awake()`, which works sort of like a constructor for a class in unity's runtime logic, differs slightly from `Start()` in that it's called the moment the object is instantiated, rather the frame immediately following. This means that you won't be able to set instance variables of the class before it's 
+`Awake()`, which works sort of like a constructor for a class in unity's runtime logic, differs slightly from `Start()` in that it's called the moment the object is instantiated, rather the frame immediately following. This means that you won't be able to set instance variables of the class before its initialization function is called.
 Consider this example.
 
 `DoorModel.cs` uses `Awake()` rather than start
