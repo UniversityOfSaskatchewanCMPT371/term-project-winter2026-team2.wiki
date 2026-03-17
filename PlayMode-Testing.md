@@ -14,11 +14,11 @@ This will cause unity's logic to advance a frame, meaning it will call update() 
 
 Within the sub-folder for the module your testing within the Tests folder, make a new test assembly folder. Call it 'PlayMode'
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/e247c593-6765-4371-b055-a6a8171811f2" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/e247c593-6765-4371-b055-a6a8171811f2" />
 
 Make sure you set up the asmdef inside correctly, adding all of the necessary references
 
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/36745c0b-e569-4897-8da5-2f68ebb6da32" />
+<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/36745c0b-e569-4897-8da5-2f68ebb6da32" />
 
 PlayMode methods use the identifier `[UnityTest]` rather than `[Test]`.
 
