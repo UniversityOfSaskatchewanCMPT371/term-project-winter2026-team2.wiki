@@ -179,7 +179,7 @@ ADD CONTENT TO THIS SECTION
 
 ### Inheritable Base Classes
 
-[Base Classes Tutorial](https://usaskca1-my.sharepoint.com/:w:/r/personal/lol699_usask_ca/_layouts/15/Doc.aspx?sourcedoc=%7B45BADB08-8D05-427C-BDAB-FCC9CF6AC046%7D&file=Base%20Classes%20Tutorial.docx&action=default&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER)
+These abstract classes are used as the foundation of our implementation following the MVC architecture. They accomplish handling layer to layer communication and mocking, specifically for View and Controller layers. Inheriting from these classes allows you to go straight to implementation without dealing with resolving and validating layer references. Which boosts our development efficiency and code testability.
 
 ### Tech Stack
 
