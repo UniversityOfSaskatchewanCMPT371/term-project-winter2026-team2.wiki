@@ -179,8 +179,23 @@ FOSS ADD BRIEF PDF (unchanged)
 
 Here is our retrospective of ID3 that we held in person at the start of ID4.
 
-$${\color{red}TODO}$$
-ADD RETRO
+### What went well?
+
+Our team made amazing progress with not only presentable completed work, but with important team concepts and practices in software management such as prioritizing team knowledge sharing and standardizing structures and practices to ensure all team members are capable of performing such tasks themselves or reviewing such as PRs. Our PR's have improved though have since found solutions to improve them even more and make them less daunting by separating assets. Our team continued to do a fantastic job with communication, respect towards one another, and most importantly accountability. These are simple overlooked team concepts that through stress and efforts have continued to ensure is above all. Our team also did an awesome job with being attentive and present for lectures, meetings, tutorials, and feedback from Osgood meetings. This has made relaying messages and information to all members extremely easy and has shown how keen and involved our members have been throughout the entire term.
+
+
+### What went less well?
+
+Our team could have done better with handling PR's (as discussed with Osgood) to further separate the PRs to make them less daunting and more realistic to review. Though making improvements, this is still something that needs to be addressed for ID4. Our team also slipped this ID with filling out the AI log and ensuring that is being properly reviewed and individuals held responsible. We had some concerns with AI usage which has since been discussed, dealt with, and is fully behind us and does not deserve more light. As well, we had a concern with two individuals in the group which also was discussed and dealt with Osgood in person, and is since behind us and the individuals have made substantial improvement so this also does not deserve more light as it is a done dealt with issue. 
+
+### What do we want to try next?
+
+We want to try problem solving and putting members in positions where they can strive and comfortably contribute and not effect other members. We want to try shaking team role and responsibilities up to adapt to members. We want to try designated manual testing specific roles to encourage members who may be contributing less to have a role that is more engaging and will encourage such members to want to get involved more, get a better understanding of where we are at, and to hopefully gain strong interest in the project to kindle more self drive and motivation to be involved. We also want to try modifying our meeting times and structure by winding back on the daily notes and chores, and spend more of that time as work periods and buddy programming. In person time is valuable and is far more efficient than chasing one another down remotely. 
+
+### What puzzles us?
+
+We are having a tough time with navigating the ToolTips and ensuring there is no collisions with the tooltips and its environment. We have underestimated the challeneges of small tasks such as this when planning the scope of this project which is also a part of the learning in this project. We have also been puzzled on the physics and teleportation logic to gracefuly go from scene to scene without any hiccups. These are pretzel brain challenges that though difficult, our team is keen to make happen. 
+
 
 # Planning Poker
 
