@@ -152,8 +152,7 @@ ADD CONTENT TO THIS SECTION
 
 ### Inheritable Base Classes
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+[text](https://usaskca1-my.sharepoint.com/:w:/r/personal/lol699_usask_ca/_layouts/15/Doc.aspx?sourcedoc=%7B45BADB08-8D05-427C-BDAB-FCC9CF6AC046%7D&file=Base%20Classes%20Tutorial.docx&action=default&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER)
 
 ### Tech Stack
 
