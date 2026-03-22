@@ -17,10 +17,10 @@ ADD PDF
 
 It also has 2 suggested PRs [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll) and [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes).
 
-The following is copy-able and you should attach it at the end of the PR to add
-these filters (GitHub does not support us writing custom default filters for
-the repo) The reason why you should add these filters is to sort through all
-the nonsense Unity tacks on.
+The following is copy-able and you should attach it at the end of the PR URL
+in your browser to add these filters (GitHub does not support us writing
+custom default filters for the repo) The reason why you should add these
+filters is to sort through all the nonsense Unity tacks on.
 
 ```
 ?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll
