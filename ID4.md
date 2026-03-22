@@ -271,6 +271,16 @@ FOSS
 $${\color{red}TODO}$$
 FOSS
 
+# Backlog Grooming
+
+$${\color{red}TODO}$$
+WRITE BLURB
+
+# Meeting Summaries
+
+$${\color{red}TODO}$$
+Logan? Do you have this?
+
 # Requirements
 
 ## Functional Requirements
