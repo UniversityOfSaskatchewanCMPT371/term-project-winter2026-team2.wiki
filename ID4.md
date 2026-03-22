@@ -243,5 +243,35 @@ ADD NONFUNCTIONAL REQUIREMENTS
 
 # Communication with Stakeholder
 
-$${\color{red}TODO}$$
-ADD COMM DETAILS
+**Date:** Monday, March 16th\
+**Time:** 4:30pm - 6:00pm\
+**Location:** IN PERSON\
+**Attendees:** Dr. Soo Kim, Dr. Stacey Lovo, Logan Loopkey
+
+### Major Items Discussed:
+- Dr. Stacey Lovo's first time being able to attend our meetings so got her up to date.
+- Discussed and presented changes made since last meeting
+	- Frontal Lobe room completion
+	- Occipital Lobe room completion
+	- Temporal Lobe room completion	
+	- Parietal Lobe room completion
+	- Cerebrum room completion
+	- Progress on lobe games
+	- ToolTips inclusion
+- Member being chosen to work on project with Whitecap as summer gig
+- Indigenous content inclusion
+- Game specifics and releveance to brain regions
+- Accuracy of brain content
+- Target audience with age ensuring is meeting expectations
+- Rest of project plans
+- In person meeting for stakeholders to be presented the project by the group
+
+### Decisions Made
+
+- Dr. Lovo and Dr. Kim will come in person March 26th at 4pm to the Spinks Lab and the team will present our project and progress for them. They will give any last minute recommendations and discuss the future of this project
+- A potential opening for a chosen team member to continue and complete this project for Whitecap reserve
+- Outlines are solid, Temporal lobe game (match the sound) needs to be modified to be more engaging.
+- Cerebellum will not be complete this project but will be documented for someone to continue on it after completion of semester.
+- Brain Stem will also not be completed this project but will be documented for someone to continue on it after completion of semester. 
+- Indigenous content to be set up where it can be included in tooltips.
+- Inclusion of Indigenous phrases and words will be a post semester thing as including Whitecap reserve in that would be beneficial but unlikely to be done before end of term. 
