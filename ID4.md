@@ -276,11 +276,6 @@ FOSS
 $${\color{red}TODO}$$
 WRITE BLURB
 
-# Meeting Summaries
-
-$${\color{red}TODO}$$
-Logan? Do you have this?
-
 # Requirements
 
 ## Functional Requirements
