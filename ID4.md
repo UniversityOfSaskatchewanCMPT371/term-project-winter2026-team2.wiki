@@ -22,17 +22,16 @@ REMOVE ALL MENTION OF STACEY'S MOM
 ### Project Manager
 
 - Logan Loopkey (lol699) <br>
-  _STACEY'S MOM_
+  _Charles Gamboa (kgv201)_
 
 ### Build Master
 
 - Purity Ochang (axb736) <br>
-  _STACEY'S MOM_
-
+  _Derek Wassill (ygi418)_
 ### Risk Manager
 
 - Logan Fossenier (hzv143) <br>
-  _STACEY'S MOM_
+  _Leif Benson (xpr548)_
 
 ## Development Team
 
@@ -48,7 +47,7 @@ REMOVE ALL MENTION OF STACEY'S MOM
 ## Test Team
 
 - **Lead** Connor Hamelin (crh082) <br>
-  _STACEY'S MOM_
+  _Derek Wassill (ygi418)_
   - Anish Bhagat (cyn482) (manual tester)
   - Derek Wassill (ygi418)
   - Joseph Obeng (yui253) (manual tester)
@@ -57,11 +56,12 @@ REMOVE ALL MENTION OF STACEY'S MOM
 
 Dev Test
 
-- STACEY'S MOM ⇄ STACEY'S MOM
-- STACEY'S MOM ⇄ STACEY'S MOM
-- STACEY'S MOM ⇄ STACEY'S MOM
-- STACEY'S MOM ⇄ STACEY'S MOM
-- STACEY'S MOM ⇄ STACEY'S MOM
+- Logan F (Lead) ⇄ Connor (Lead)
+- Joseph ⇄ Anish
+- Purity ⇄ Antoinette
+- Connor ⇄ Leif, Reynan Jr, Logan F
+- John ⇄ Logan F
+- Charles ⇄ Antoinette, Leif, John Logan F, Reynan Jr
 
 # Group Logs
 
