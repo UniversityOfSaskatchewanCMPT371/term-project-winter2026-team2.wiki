@@ -16,9 +16,6 @@ For the accountable positions (Project Manager, Build Master, Risk Manager,
 Dev Team Lead, Test Team Lead) you may find the respective shadow position
 listed **_italicized_** beneath the accountable individual.
 
-$${\color{red}TODO}$$
-REMOVE ALL MENTION OF STACEY'S MOM
-
 ### Project Manager
 
 - Logan Loopkey (lol699) <br>
