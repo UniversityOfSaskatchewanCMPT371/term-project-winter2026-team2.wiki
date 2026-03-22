@@ -5,6 +5,11 @@ that the order of appearance is the same for each.
 
 - [document 1](google.com)
 
+# Guide for Professor Osgood + Lauressa to Our PRs
+
+$${\color{red}TODO}$$
+FOSS
+
 # Accountable Roles and Responsibilities
 
 For the accountable positions (Project Manager, Build Master, Risk Manager,
@@ -57,6 +62,23 @@ Dev Test
 - STACEY'S MOM ⇄ STACEY'S MOM
 - STACEY'S MOM ⇄ STACEY'S MOM
 - STACEY'S MOM ⇄ STACEY'S MOM
+
+# Group Logs
+
+### AI Use Log
+
+$${\color{red}TODO}$$
+ADD PDF
+
+### Activity Log
+
+$${\color{red}TODO}$$
+ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
+
+### Other Logs
+
+$${\color{red}TODO}$$
+ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 
 # Testing
 
@@ -160,10 +182,47 @@ Here is our retrospective of ID3 that we held in person at the start of ID4.
 $${\color{red}TODO}$$
 ADD RETRO
 
+# Planning Poker
+
+$${\color{red}TODO}$$
+FOSS WRITE SECTION
+
 # Inspections and Peer Reviews
 
 $${\color{red}TODO}$$
 ADD INSPECTIONS AND PEER REVIEWS
+
+# ID4 Plans
+
+### Test Team
+
+$${\color{red}TODO}$$
+CONNOR
+
+### Dev Team
+
+$${\color{red}TODO}$$
+FOSS
+
+# Risk Document
+
+$${\color{red}TODO}$$
+FOSS PDF
+
+### Risks Realized
+
+$${\color{red}TODO}$$
+FOSS
+
+### Risks Mitigated
+
+$${\color{red}TODO}$$
+FOSS
+
+# CI/CD
+
+$${\color{red}TODO}$$
+FOSS
 
 # Requirements
 
@@ -173,6 +232,11 @@ $${\color{red}TODO}$$
 ADD FUNCTIONAL REQUIREMENTS
 
 ## Non-Functional Requirements
+
+# ID5 Mini Milestones
+
+$${\color{red}TODO}$$
+ADD SECTION
 
 $${\color{red}TODO}$$
 ADD NONFUNCTIONAL REQUIREMENTS
