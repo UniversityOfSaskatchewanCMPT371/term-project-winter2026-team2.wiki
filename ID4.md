@@ -4,6 +4,8 @@ in a more sensible location (appearing next to related material) and note too
 that the order of appearance is the same for each.
 
 - [document 1](google.com)
+- [ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169297/ID4.Meeting.Log.pdf)
+
 
 # Guide for Professor Osgood + Lauressa to Our PRs
 
@@ -77,6 +79,9 @@ ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 
 $${\color{red}TODO}$$
 ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
+#### Meeting Log
+[ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169295/ID4.Meeting.Log.pdf)
+
 
 # Testing
 
