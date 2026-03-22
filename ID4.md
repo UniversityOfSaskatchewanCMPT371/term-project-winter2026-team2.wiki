@@ -5,46 +5,6 @@ that the order of appearance is the same for each.
 
 - [document 1](google.com)
 
-# State of the system
-
-$${\color{red}TODO}$$
-WRITE ABOUT OUR CURRENT STATE
-
-#### Carryover Work to ID5
-
-$${\color{red}TODO}$$
-WRITE ABOUT OUR OPEN PRs
-
-### Frontal Lobe Logic Minigame
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
-### Informational Tooltips on Hover
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
-### Brain Region Animation Change and Hovering Fixes
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
-### Player Teleportation (doors + rig persistence + lobe rooms)
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
-### Buildable Project
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
-### Inheritable Base Classes
-
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
-
 # Accountable Roles and Responsibilities
 
 For the accountable positions (Project Manager, Build Master, Risk Manager,
@@ -98,12 +58,112 @@ Dev Test
 - STACEY'S MOM ⇄ STACEY'S MOM
 - STACEY'S MOM ⇄ STACEY'S MOM
 
+# Testing
+
+## Manual Testing
+
+$${\color{red}TODO}$$
+ADD MANUAL TESTING DOC
+
+## Property Based Testing
+
+$${\color{red}TODO}$$
+CONNOR ADD SECTION
+
+## System Tests
+
+$${\color{red}TODO}$$
+CONNOR ADD SECTION
+
+## Test Matrix
+
+$${\color{red}TODO}$$
+ADD TEST MATRIX
+
+## Test Results
+
+$${\color{red}TODO}$$
+ADD DOCUMENT DESCRIBING TEST RUNS
+
+### Test Strategy
+
+$${\color{red}TODO}$$
+ADD TEST STRATEGY (unchanged)
+
+# State of the system
+
+$${\color{red}TODO}$$
+WRITE ABOUT OUR CURRENT STATE
+
+#### Carryover Work to ID5
+
+$${\color{red}TODO}$$
+WRITE ABOUT OUR OPEN PRs
+
+### Frontal Lobe Logic Minigame
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Informational Tooltips on Hover
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Brain Region Animation Change and Hovering Fixes
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Player Teleportation (doors + rig persistence + lobe rooms)
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Buildable Project
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Inheritable Base Classes
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Tech Stack
+
+This (unchanged) document from Charles' illustrating our tech stack with an
+example from the project
+
+$${\color{red}TODO}$$
+ADD PDF
+
+$${\color{red}TODO}$$
+FOSS CREATE A DOCUMENT ABOUT YOUR TECH STACK SECTION
+
+# Software Quality Measures
+
+## Formal Specification Example
+
+$${\color{red}TODO}$$
+CONNOR OUTLINE
+
+## Test Hooks / Multi-level logging / Mocking / Pre+Post Conditions / Assertions
+
+$${\color{red}TODO}$$
+FOSS ADD BRIEF PDF (unchanged)
+
 # ID3 Retrospective
 
 Here is our retrospective of ID3 that we held in person at the start of ID4.
 
 $${\color{red}TODO}$$
 ADD RETRO
+
+# Inspections and Peer Reviews
+
+$${\color{red}TODO}$$
+ADD INSPECTIONS AND PEER REVIEWS
 
 # Requirements
 
