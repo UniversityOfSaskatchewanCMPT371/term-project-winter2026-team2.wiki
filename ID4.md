@@ -15,7 +15,7 @@ that will give the most value when reading.
 $${\color{red}TODO}$$
 ADD PDF
 
-It also has 2 suggested PRs #173 and #185.
+It also has 2 suggested PRs [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll) and [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes).
 
 The following is copy-able and you should attach it at the end of the PR to add
 these filters (GitHub does not support us writing custom default filters for
@@ -31,7 +31,7 @@ PRs with the message
 `Single file mode
 Due to the size of this pull request, only one file can be shown at a time. To view all files in a single page, try a new experimental mode.`
 
-Have the following
+Have (in addition to the usual `../changes`) the following
 
 `.../changes#diff-5053a6bbca1160a4cc2f333a06e147254642273b43ed2c117d11c551ddb98c1f`
 
