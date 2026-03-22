@@ -10,8 +10,7 @@ that the order of appearance is the same for each.
 
 This section suggests how to review our PRs for the most user comfort. This PDF
 briefly describes all the PRs from this ID, so that you can choose the ones
-that will give the most value when reading. The reason why you should add these
-filters is to sort through all the nonsense Unity tacks on.
+that will give the most value when reading.
 
 $${\color{red}TODO}$$
 ADD PDF
@@ -20,7 +19,8 @@ It also has 2 suggested PRs [#173](https://github.com/UniversityOfSaskatchewanCM
 
 The following is copy-able and you should attach it at the end of the PR to add
 these filters (GitHub does not support us writing custom default filters for
-the repo)
+the repo) The reason why you should add these filters is to sort through all
+the nonsense Unity tacks on.
 
 ```
 ?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll
