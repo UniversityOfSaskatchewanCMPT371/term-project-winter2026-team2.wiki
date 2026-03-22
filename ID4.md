@@ -97,3 +97,27 @@ Dev Test
 - STACEY'S MOM ⇄ STACEY'S MOM
 - STACEY'S MOM ⇄ STACEY'S MOM
 - STACEY'S MOM ⇄ STACEY'S MOM
+
+# ID3 Retrospective
+
+Here is our retrospective of ID3 that we held in person at the start of ID4.
+
+$${\color{red}TODO}$$
+ADD RETRO
+
+# Requirements
+
+## Functional Requirements
+
+$${\color{red}TODO}$$
+ADD FUNCTIONAL REQUIREMENTS
+
+## Non-Functional Requirements
+
+$${\color{red}TODO}$$
+ADD NONFUNCTIONAL REQUIREMENTS
+
+# Communication with Stakeholder
+
+$${\color{red}TODO}$$
+ADD COMM DETAILS
