@@ -10,7 +10,8 @@ that the order of appearance is the same for each.
 
 This section suggests how to review our PRs for the most user comfort. This PDF
 briefly describes all the PRs from this ID, so that you can choose the ones
-that will give the most value when reading.
+that will give the most value when reading. The reason why you should add these
+filters is to sort through all the nonsense Unity tacks on.
 
 $${\color{red}TODO}$$
 ADD PDF
