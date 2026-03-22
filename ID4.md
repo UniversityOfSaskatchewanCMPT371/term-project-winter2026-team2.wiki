@@ -6,11 +6,37 @@ that the order of appearance is the same for each.
 - [document 1](google.com)
 - [ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169297/ID4.Meeting.Log.pdf)
 
-
 # Guide for Professor Osgood + Lauressa to Our PRs
 
+This section suggests how to review our PRs for the most user comfort. This PDF
+briefly describes all the PRs from this ID, so that you can choose the ones
+that will give the most value when reading.
+
 $${\color{red}TODO}$$
-FOSS
+ADD PDF
+
+It also has 2 suggested PRs #173 and #185.
+
+The following is copy-able and you should attach it at the end of the PR to add
+these filters (GitHub does not support us writing custom default filters for
+the repo)
+
+```
+?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll
+```
+
+HOWEVER to inconvenience this process, perhaps ironically though, the largest
+PRs with the message
+
+`Single file mode
+Due to the size of this pull request, only one file can be shown at a time. To view all files in a single page, try a new experimental mode.`
+
+Have the following
+
+`.../changes#diff-5053a6bbca1160a4cc2f333a06e147254642273b43ed2c117d11c551ddb98c1f`
+
+at the end of the URL (so that you only see one file at a time). Copy and
+paste the filter line IMMEDIATELY before the `#diff` and after `changes`.
 
 # Accountable Roles and Responsibilities
 
@@ -79,9 +105,10 @@ ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 
 $${\color{red}TODO}$$
 ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
-#### Meeting Log
-[ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169295/ID4.Meeting.Log.pdf)
 
+#### Meeting Log
+
+[ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169295/ID4.Meeting.Log.pdf)
 
 # Testing
 
