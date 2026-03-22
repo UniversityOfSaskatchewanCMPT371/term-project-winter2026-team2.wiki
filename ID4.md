@@ -7,3 +7,93 @@ that the order of appearance is the same for each.
 
 # State of the system
 
+$${\color{red}TODO}$$
+WRITE ABOUT OUR CURRENT STATE
+
+#### Carryover Work to ID5
+
+$${\color{red}TODO}$$
+WRITE ABOUT OUR OPEN PRs
+
+### Frontal Lobe Logic Minigame
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Informational Tooltips on Hover
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Brain Region Animation Change and Hovering Fixes
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Player Teleportation (doors + rig persistence + lobe rooms)
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Buildable Project
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+### Inheritable Base Classes
+
+$${\color{red}TODO}$$
+ADD CONTENT TO THIS SECTION
+
+# Accountable Roles and Responsibilities
+
+For the accountable positions (Project Manager, Build Master, Risk Manager,
+Dev Team Lead, Test Team Lead) you may find the respective shadow position
+listed **_italicized_** beneath the accountable individual.
+
+$${\color{red}TODO}$$
+REMOVE ALL MENTION OF STACEY'S MOM
+
+### Project Manager
+
+- Logan Loopkey (lol699) <br>
+  _STACEY'S MOM_
+
+### Build Master
+
+- Purity Ochang (axb736) <br>
+  _STACEY'S MOM_
+
+### Risk Manager
+
+- Logan Fossenier (hzv143) <br>
+  _STACEY'S MOM_
+
+## Development Team
+
+- **Lead** Logan Fossenier (hzv143) <br>
+  _John Thoms (gvr812)_
+  - Antoinette Rubia (mar092)
+  - Charles Gamboa (kgv201)
+  - John Thoms (gvr812)
+  - Leif Benson (xpr548)
+  - Purity Ochang (axb736)
+  - Reynan Jr. Castro (rnc947)
+
+## Test Team
+
+- **Lead** Connor Hamelin (crh082) <br>
+  _STACEY'S MOM_
+  - Anish Bhagat (cyn482) (manual tester)
+  - Derek Wassill (ygi418)
+  - Joseph Obeng (yui253) (manual tester)
+
+## Buddy Programming Pairs
+
+Dev Test
+
+- STACEY'S MOM ⇄ STACEY'S MOM
+- STACEY'S MOM ⇄ STACEY'S MOM
+- STACEY'S MOM ⇄ STACEY'S MOM
+- STACEY'S MOM ⇄ STACEY'S MOM
+- STACEY'S MOM ⇄ STACEY'S MOM
