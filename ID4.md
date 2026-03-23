@@ -182,8 +182,12 @@ The things that are not complete:
 
 ### Brain Region Animation Change and Hovering Fixes
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+- Fixed ScaleOnHover MVC system that only allows one brain region to scale at a time.
+
+- A Brain MVC component has been implemented to access the spin animation attached to the 3D brain model in the hub (main) scene.
+
+- Upon hovering of a brain region, the 3D brain model as a whole pauses spinning and the hovered brain region scales 1.25x its size.
+
 
 ### Player Teleportation (doors + rig persistence + lobe rooms)
 
