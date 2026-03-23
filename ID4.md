@@ -113,6 +113,7 @@ ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 
 - [ToolTips_Tutorial](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
 - [Base_Class_Tutorial](https://github.com/user-attachments/files/26172291/Base.Classes.Tutorial.pdf)
+- [FsCheck_Tutorial](https://github.com/user-attachments/files/26173121/FsCheck_Guide.pdf)
 
 # Testing
 
