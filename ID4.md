@@ -118,7 +118,10 @@ ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 # Testing
 
 ## Manual Testing
-[XR manual testing.pdf](https://github.com/user-attachments/files/26171559/XR.manual.testing.pdf)
+
+This document was created by our manual testing team, and outlines the work they accomplished this ID.
+
+[Manual_Testing_Report](https://github.com/user-attachments/files/26171559/XR.manual.testing.pdf)
 
 ## Property Based Testing
 
