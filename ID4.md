@@ -118,6 +118,8 @@ Dev Test
 - [ToolTips_Tutorial](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
 - [Base_Class_Tutorial](https://github.com/user-attachments/files/26172291/Base.Classes.Tutorial.pdf)
 - [FsCheck_Tutorial](https://github.com/user-attachments/files/26173121/FsCheck_Guide.pdf)
+- [PlayMode-Testing.html](https://github.com/user-attachments/files/26174220/PlayMode-Testing.html)
+
 
 # Testing
 
