@@ -96,13 +96,11 @@ Dev Test
 
 [ID4_AI_Log.pdf](https://github.com/user-attachments/files/26172758/ID4_AI_Log.pdf)
 
-
 ### Activity Log
 
 [ID4_Activity_Log.pdf](https://github.com/user-attachments/files/26173317/ID4_Activity_Log.pdf)
 
 [Activity_Log_Entire_Project.pdf](https://github.com/user-attachments/files/26173373/Activity_Log_Entire_Project.pdf)
-
 
 ### Meeting Log
 
@@ -111,6 +109,7 @@ Dev Test
 ### Other Logs
 
 **Addressed Osgood Concerns**
+
 - [ID4_Addressed_Osgood_Concerns.pdf](https://github.com/user-attachments/files/26174175/ID4_Addressed_Osgood_Concerns.pdf)
 
 **Knowledge Sharing Docs**
@@ -131,31 +130,31 @@ This document was created by our manual testing team, and outlines the work they
 
 ## Property Based Testing
 
-Our property testing will be conducted using FsCheck (https://fscheck.github.io/FsCheck), a .NET testing tool. So far, we have some property-based tests in place for some algebraic properties in the Brain module model and controller. The tests generate 100 values and check that the property given is fulfilled with each of the 100 inputs. They are integrated with our previous test framework so they can be run at the same time as other EditMode and PlayMode tests and get the same feedback.  
+Our property testing will be conducted using FsCheck (https://fscheck.github.io/FsCheck), a .NET testing tool. So far, we have some property-based tests in place for some algebraic properties in the Brain module model and controller. The tests generate 100 values and check that the property given is fulfilled with each of the 100 inputs. They are integrated with our previous test framework so they can be run at the same time as other EditMode and PlayMode tests and get the same feedback.
 
 We plan to use them more heavily in ID5, especially in the models of our minigames to ensure that the state of the games is always correct. Ideally, we will have them implemented for all our interfaces, but the model component will be a priority as they usually contain the business logic and state for their components, so they will have the most invariants and algebraic properties to test. These tests should be placed in the same file as the unit tests in EditMode for the interface it is testing. Each of the properties we want to test should be placed in their own [Test] tagged method, like any unit test.
 
 ## System Tests
 
-For our system testing in ID4, there was a lot of troubleshooting on how they should be conducted. The first idea was to use the built-in XR Recorder that we have already imported into the project. You can add this as an asset and configure it to both the left- and right-hand controllers. Once record was hit, it tracks the movements of those controllers. The problem was that there was no way to record the movement of the actual headset, which is where all of our player physics/colliders exist. Another problem was that it did not track the thumbstick locomotion, so there was no accurate way to get the recording to do exactly what we wanted it to do. 
+For our system testing in ID4, there was a lot of troubleshooting on how they should be conducted. The first idea was to use the built-in XR Recorder that we have already imported into the project. You can add this as an asset and configure it to both the left- and right-hand controllers. Once record was hit, it tracks the movements of those controllers. The problem was that there was no way to record the movement of the actual headset, which is where all of our player physics/colliders exist. Another problem was that it did not track the thumbstick locomotion, so there was no accurate way to get the recording to do exactly what we wanted it to do.
 
-The next direction was to create a “Playmode” test. Right now, our playmode tests only test the MVC properties of one feature/script. This system test that we implemented for ID4 allowed for three different MVC properties to work together, those being the Player, Door, and SceneChanger. For our first system test (and only so far), a player object is created that is identical to the hierarchy we have in each scene. Then, there is two doors created: a source door, and a target door. They are setup so that they have the colliders and scene transitions enabled just like in our actual game. The test then makes the player collide with the door, resulting in the scene changer being triggered. Once successful, it is verified that the player is now in the new scene. This test creates the actual objects like how the user would see them, there is no mocking. 
+The next direction was to create a “Playmode” test. Right now, our playmode tests only test the MVC properties of one feature/script. This system test that we implemented for ID4 allowed for three different MVC properties to work together, those being the Player, Door, and SceneChanger. For our first system test (and only so far), a player object is created that is identical to the hierarchy we have in each scene. Then, there is two doors created: a source door, and a target door. They are setup so that they have the colliders and scene transitions enabled just like in our actual game. The test then makes the player collide with the door, resulting in the scene changer being triggered. Once successful, it is verified that the player is now in the new scene. This test creates the actual objects like how the user would see them, there is no mocking.
 
-Being able to make the system tests utilize a UI of some sort was the plan but was harder than expected to implement. With what we have right now, we can run this test automatically with the other Playmode tests with our CI pipeline. 
+Being able to make the system tests utilize a UI of some sort was the plan but was harder than expected to implement. With what we have right now, we can run this test automatically with the other Playmode tests with our CI pipeline.
 
-Example - VRGame\Assets\Tests\SystemTests\DoorTransitionSystemTest.cs 
+Example - VRGame\Assets\Tests\SystemTests\DoorTransitionSystemTest.cs
 
 ## Test Matrix
 
 [VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/26173227/VR_Brain_Game_Test_Matrix.xlsx)
 
-
 ## Test Results
+
 Tests results, cleaned up from the xml testrunner result files generated by unity
+
 - Note that the timestamps are in Zulu military time for some reason, these were ran Sunday evening, March 22nd.
 
 [Automated_Test_Results.xlsx](https://github.com/user-attachments/files/26172931/test_results.xlsx)
-
 
 ### Test Strategy
 
@@ -163,13 +162,13 @@ Tests results, cleaned up from the xml testrunner result files generated by unit
 
 # State of the system
 
-$${\color{red}TODO}$$
-WRITE ABOUT OUR CURRENT STATE
+The current VRGame is mostly the last ID's state, with the addition of toolitps,
+bug fixes, and the Frontal Lobe minigame.
 
 #### Carryover Work to ID5
 
-$${\color{red}TODO}$$
-WRITE ABOUT OUR OPEN PRs
+The only carryover work is the last two minigames that we will be implementing.
+Purity worked on one of them this ID.
 
 ### Frontal Lobe Logic Minigame
 
@@ -178,6 +177,7 @@ Functionally, the minigame is 95% complete. The basic functionality of the game 
 https://github.com/user-attachments/assets/3e53975f-1686-4043-a9b2-24a3d1660f54
 
 The things that are not complete:
+
 - Needs prettying up in the UI department. Completing the game doesn't bring up a "Congratulations!" screen or anything like that, and the panels are only textured one way.
 - Example puzzles need to be created.
 - Only the right-hand controller works with the game, I did not handle dragging multiple lines at the same time. Attempting to hover with the left-hand controller WILL break the game in some way until the game is reset.
@@ -201,7 +201,6 @@ The things that are not complete:
 
 <img width="60%" height="60%" alt="Screenshot 2026-03-22 224337" src="https://github.com/user-attachments/assets/6e13dade-26c8-4548-9647-3752cd79f029" />
 
-
 ### Brain Region Animation Change and Hovering Fixes
 
 - Fixed ScaleOnHover MVC system that only allows one brain region to scale at a time.
@@ -210,35 +209,35 @@ The things that are not complete:
 
 - Upon hovering of a brain region, the 3D brain model as a whole pauses spinning and the hovered brain region scales 1.25x its size. It then resumes spin animation on hover exit
 
-
 ### Player Teleportation (doors + rig persistence + lobe rooms)
 
 All portals in all scenes now load the player into the their designated target scene. This is done without having to delete the XR rig when the scene unloads keeping it persistent across scene changes.
 
 Below are the listed portals and their target scenes:
-  - Hub <---> Frontal Lobe
-  - Hub <---> Parietal Lobe
-  - Hub <---> Occipital Lobe
-  - Hub <---> Temporal Lobe
-  - Hub <---> Cerebrum
-  - Cerebrum ---> Frontal Lobe
-  - Cerebrum ---> Parietal Lobe
-  - Cerebrum ---> Occipital Lobe
-  - Cerebrum ---> Temporal Lobe
+
+- Hub <---> Frontal Lobe
+- Hub <---> Parietal Lobe
+- Hub <---> Occipital Lobe
+- Hub <---> Temporal Lobe
+- Hub <---> Cerebrum
+- Cerebrum ---> Frontal Lobe
+- Cerebrum ---> Parietal Lobe
+- Cerebrum ---> Occipital Lobe
+- Cerebrum ---> Temporal Lobe
 
 ### Buildable Project
 
 In order to actually build this game to run natively in the headset, there are a couple steps to do achieve this.
 
-First, ensure that in the build settings, that the Android platform is selected before trying to build. Here's a picture below for clarity.  
+First, ensure that in the build settings, that the Android platform is selected before trying to build. Here's a picture below for clarity.
 
 ![Build Settings](<Screenshot 2026-03-22 224259.png>)
 
-Next, once you hit build, there will be a numerous amount of errors. This is because of a lot of the playmode tests. To make these errors go away, ensure that the Assembly Definitions for the PlayMode tests (specifically Door and SceneChanger) are only set to editor. As of now, when you switch the platform to editor, this makes some of those tests fail. We are still working on making them pass at the same time the game can be built. Another picture is an example of taking this step.  
+Next, once you hit build, there will be a numerous amount of errors. This is because of a lot of the playmode tests. To make these errors go away, ensure that the Assembly Definitions for the PlayMode tests (specifically Door and SceneChanger) are only set to editor. As of now, when you switch the platform to editor, this makes some of those tests fail. We are still working on making them pass at the same time the game can be built. Another picture is an example of taking this step.
 
-![Assembly Definitions](<Screenshot 2026-03-22 224518.png>)  
+![Assembly Definitions](<Screenshot 2026-03-22 224518.png>)
 
-Once all these compiling errors are complete, the game should be exported into an APK. This APK is what will be installed into the headset, which will unzip it into a running game. Using the Meta Quest Developer App, once the headset is plugged in, all you need to do is drag the APK file into the Developer App, then the headset does the rest of the magic.  
+Once all these compiling errors are complete, the game should be exported into an APK. This APK is what will be installed into the headset, which will unzip it into a running game. Using the Meta Quest Developer App, once the headset is plugged in, all you need to do is drag the APK file into the Developer App, then the headset does the rest of the magic.
 
 The game will then show up in the Unknown Sources area of the app library, as seen in this picture (Our game is literally called VRGame)  
 ![Unknown Apps](com.oculus.vrshell-20260322-225331.jpg)
@@ -251,31 +250,38 @@ We have adapted custom script templates for each MVC layer to enforce its use go
 
 ### Tech Stack
 
-This (unchanged) document from Charles' illustrating our tech stack with an
-example from the project
+This (unchanged) document from ID3 was created by Logan F and the UML by Charles. It illustrates our tech stack with an example from the project
 
-[Tech Stack.pdf](https://github.com/user-attachments/files/26173952/Tech.Stack.pdf)
+Also included are our
 
+- Test Hooks
+- Multi-level logging
+- Mocking
+- Pre + Post Conditions
+- Assertions
 
+[Tech_Stack.pdf](https://github.com/user-attachments/files/26173952/Tech.Stack.pdf)
 
-# Software Quality Measures
-
-## Formal Specification Example
+# Formal Specification
 
 A basic attempt at defining formal specifications in the codebase was made
 in the mvc components of the DoorModule.
 These use .NET code contracts.
 
 Pre-conditions are defined with
+
 ```cs
 Contract.Requires();
 ```
+
 and post-conditions defined with
+
 ```cs
 Contract.Ensures();
 ```
 
 These are for the most part direct translations of the already present informal specifications
+
 - Note that these aren't actually executed during the runtime of the game - this has something to do with Unity's compilation pipeline differing from that of regular C# programs. These are included simply as an attempt at defining them in some small way as requested.
 
 [Door Controller](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorController.cs)
@@ -283,12 +289,6 @@ These are for the most part direct translations of the already present informal 
 [Door Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorModel.cs)
 
 [Door View](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorView.cs)
-
-
-## Test Hooks / Multi-level logging / Mocking / Pre+Post Conditions / Assertions
-
-$${\color{red}TODO}$$
-FOSS ADD BRIEF PDF (unchanged)
 
 # Communication with Stakeholder
 
@@ -352,7 +352,6 @@ The team made an excel sheet that covered the members answers. We randomly distr
 
 [ID4_Planning_Poker.pdf](https://github.com/user-attachments/files/26173032/ID4_Planning_Poker.pdf)
 
-
 # Inspections and Peer Reviews
 
 [ID4_Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/26173450/ID4_Peer_Review_Inspection_Form.pdf)
@@ -361,31 +360,77 @@ The team made an excel sheet that covered the members answers. We randomly distr
 
 ### Test Team
 
-Test Team Plan  
+Test Team Plan
 
 Members:  
 Connor  
 Charles  
 Joseph  
 Anish  
-Derek  
+Derek
 
 Needed to get done:  
 System Testing  
 Property Testing  
-Manual Testing  
+Manual Testing
 
-Overall Plans:  
+Overall Plans:
 
 Connor -> Work on System Testing  
 Charles -> Work on general Editmode and Playmode Testing  
 Derek -> Work on Property Testing  
-Joseph & Anish -> Work on Manual Testing  
+Joseph & Anish -> Work on Manual Testing
 
 ### Dev Team
 
-$${\color{red}TODO}$$
-FOSS
+We have 12 days until hand-in. 9 days until code freeze.
+
+- Connor
+- Joseph
+- Antoinette
+- Purity
+- Derek
+- Reynan
+- Charles
+
+Were doing room development last ID as I understand it. There are 4 minigames in progress.
+
+Anish is on the test team this ID.
+
+- @Purity
+- @Derek Wassill
+- @Reynan
+
+I want 2 of you to talk to the test lead and come back to dev team this time. Then we'll have a dev team roster of
+
+- @antoinette
+- Foss
+- @John
+- @Leif Benson
+- +2
+
+(giving us 6 devs) (but really 5 and Foss will orchestrate, answer questions, PR)
+
+I think we need to
+
+- Get somebody to get scale on hover functional
+- Get EXACTLY ONE minigame complete
+- Get doors working TO and FROM exactly ONE of Reynan's room scenes (which will have a minigame)
+- Get the brain hovering to pull up UI elements
+  - one that says "click BUTTONFOOBAR to teleport" (no need to implement teleport)
+  - one that gives the education "this is the blah blah blah brain region)
+- Get the same UI from 5 to show educational content for a minigame
+
+Less important:
+
+- get doors working to all of Reynan's rooms
+- figure out how to build the game and get it on a headset directly
+- define the "start game" notion of you load in, and there's a "beginning" to the - level and create ONE TESTHOOK that lets you restart and fully reload the game
+
+Less less important
+
+- finish more minigames
+- create a menu to pause and restart
 
 # Risk Document
 
@@ -404,12 +449,11 @@ FOSS
 
 # CI/CD
 
-This remains unchanged from ID3. Merging a pull request is blocked if any tests from our automated suite fail on our github test-runner (smoke testing), or there are less than two approvals. 
+This remains unchanged from ID3. Merging a pull request is blocked if any tests from our automated suite fail on our github test-runner (smoke testing), or there are less than two approvals.
 
 # Backlog Grooming
 
 Backlog grooming was done with the stakeholder and the Project Manager by deciding which mini-games are of priority, and the quantity of mini-games, and all of the components of the brain to be completed. The stakeholders had recommended sticking to one mini-game per brain region instead of multiple, and to set up the cerebellum and brain stem to be able to be completed in the future by another person or group. We have prioritized tooltips and ensuring there is an ability to include indigenous language with them. As well, including background sound and audio feedback is of higher priority as the stakeholders have found this important. Our transportation logic and being able to go from room to room is now of higher priority (FR-005).
-
 
 # Requirements
 
@@ -417,44 +461,41 @@ These requirements are changed according to priority for our deliverable and rem
 
 ## Functional Requirements
 
-
 |        |                                                                                                                                                                                                                          |
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| FR-005 | <mark>As a portal, when the player interacts with me, I want transport the player to another scene</mark>                                                                                                                             |
-| FR-011 | <mark>As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language</mark>                                                                     |
+| FR-005 | <mark>As a portal, when the player interacts with me, I want transport the player to another scene</mark>                                                                                                                |
+| FR-011 | <mark>As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language</mark>                                                                              |
 | FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
 | FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
 | FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
-| FR-009 | <mark>As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive</mark>                                                                                                                |
+| FR-009 | <mark>As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive</mark>                                                                                                   |
 | FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore |
 | FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        |
 | FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        |
-| FR-006 | <mark>As a user, I want colours and theming to enhance memory to recollect information about the brain</mark>                                                                                                                         |
+| FR-006 | <mark>As a user, I want colours and theming to enhance memory to recollect information about the brain</mark>                                                                                                            |
 | FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         |
 
 ## Non – Functional
 
-|         |                                                                      |
-| ------- | -------------------------------------------------------------------- |
-| NFR-001 | The game must run natively (no tethered setup to another computer)   |
-| NFR-010 | <mark>UI displays must be readable within 1m distance</mark>                        |
-| NFR-004 | Game load within 5 seconds – no noticeable loadings                  |
-| NFR-008 | <mark>Minigame resets after player exits scene</mark>                             |
-| NFR-009 | <mark>Minigame should be continuous when steps away from it temporarily</mark>    |
-| NFR-002 | <mark>The maximum storage space for this game (TBD)</mark>                        |
-| NFR-011 | System is constructed in a way that makes it cohesive and extendible |
-| NFR-003 | <mark>The game must deliver Educational Content</mark>                            |
-| NFR-005 | Less than 5 second animation in between scene transitions           |
-| NFR-006 | There must be accessibility for motion sickness                     |
-| NFR-007 | Minigame duration must not take longer than 5 mins                  |
-
-
+|         |                                                                                |
+| ------- | ------------------------------------------------------------------------------ |
+| NFR-001 | The game must run natively (no tethered setup to another computer)             |
+| NFR-010 | <mark>UI displays must be readable within 1m distance</mark>                   |
+| NFR-004 | Game load within 5 seconds – no noticeable loadings                            |
+| NFR-008 | <mark>Minigame resets after player exits scene</mark>                          |
+| NFR-009 | <mark>Minigame should be continuous when steps away from it temporarily</mark> |
+| NFR-002 | <mark>The maximum storage space for this game (TBD)</mark>                     |
+| NFR-011 | System is constructed in a way that makes it cohesive and extendible           |
+| NFR-003 | <mark>The game must deliver Educational Content</mark>                         |
+| NFR-005 | Less than 5 second animation in between scene transitions                      |
+| NFR-006 | There must be accessibility for motion sickness                                |
+| NFR-007 | Minigame duration must not take longer than 5 mins                             |
 
 # ID5 Mini Milestones
 
 |        |                                                                                                                                                                                                            |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| MM-001 | Group Retrospective to discuss moments to be proud of, things to be worked on, things we want to do, and things that puzzled us                                                         |
+| MM-001 | Group Retrospective to discuss moments to be proud of, things to be worked on, things we want to do, and things that puzzled us                                                                            |
 | MM-002 | Planning poker with group at first meeting of ID5 to go through requirements and issues to negotiate complexity and restructure any issues needed                                                          |
 | MM-003 | Complete 3 peer reviews in the first week of ID4 to ensure members are on the right track and having their work reviewed                                                                                   |
 | MM-004 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass                                                                               |
