@@ -160,8 +160,13 @@ ADD CONTENT TO THIS SECTION
 
 ### Informational Tooltips on Hover
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+- Fully implemented ToolTip system (MVC pattern) that displays text when the left controller hovers over an interactable object.
+
+- ToolTips are positioned slightly below the center of the screen and always face the camera (the player)
+
+- Only one ToolTIp is visible at a time; switching between objects hides the previous one automatically and only shows the ToolTip of the current object being hovered.
+
+- A How To Guide has been created here:
 
 ### Brain Region Animation Change and Hovering Fixes
 
