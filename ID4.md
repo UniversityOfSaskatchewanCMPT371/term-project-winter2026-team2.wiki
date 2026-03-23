@@ -120,7 +120,6 @@ Dev Test
 - [Blender_Tutorial.pdf](https://github.com/user-attachments/files/26174468/Blender_Tutorial.pdf)
 - [PlayMode-Testing.html](https://github.com/user-attachments/files/26174220/PlayMode-Testing.html)
 
-
 # Testing
 
 ## Manual Testing
@@ -436,17 +435,44 @@ Less less important
 # Risk Document
 
 Our top 10 risk doc
+
 - [ID4_Risk_Document.pdf](https://github.com/user-attachments/files/26175011/ID4_Risk_Document.pdf)
 
 ### Risks Realized
 
-$${\color{red}TODO}$$
-FOSS
+This discusses our Mar 8 risks, not our current ones
+
+Our #1 risk occurred again. We mitigated it by involving Osgood. The results
+have been increased productivity among the rest of the team, with manual tests
+being conducted more often
 
 ### Risks Mitigated
 
-$${\color{red}TODO}$$
-FOSS
+This discusses our Mar 8 risks, not our current ones
+
+Our #2 risk was brought up at the start of ID4, and everybody confirmed they
+were good to go for the id (which was the case)
+
+Our #3 risk was mitigated by clarifying when there was the possibility of
+undocumented use
+
+Our #4 risk was largely mitigated by addressing the #1 risk. It is much less
+of an issue now, and contributors are improving week over week
+
+Our #5 risk seems not to have been an issue at the unit level, but at the system
+level this has taken place and is now a looming risk in the new risk section
+
+Our #6 risk, as said for #4, has diminished to almost negligible levels
+
+Our #7 risk is being mitigated by always improving on how we write tests. For
+example, we sort of axed PlayMode tests in the general case, since they are too
+transient
+
+Our #8 risk is, for the time being, nullified by the post ID3 repo reorg
+
+Our #9 risk was mitigated by Logan F learning asmdefs and writing them during
+our repo reorg, now they are copied and used easily. Charles knew most of it
+already too
 
 # CI/CD
 
