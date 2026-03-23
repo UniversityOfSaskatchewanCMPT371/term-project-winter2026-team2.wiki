@@ -195,6 +195,8 @@ The things that are not complete:
 
 - Tooltips are also applied to brain region scene portals to notify user the name of the portal on hover enter.
 
+<img width="60%" height="60%" alt="Screenshot 2026-03-22 224337" src="https://github.com/user-attachments/assets/6e13dade-26c8-4548-9647-3752cd79f029" />
+
 
 ### Brain Region Animation Change and Hovering Fixes
 
