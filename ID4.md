@@ -157,8 +157,15 @@ WRITE ABOUT OUR OPEN PRs
 
 ### Frontal Lobe Logic Minigame
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+Functionally, the minigame is 95% complete. The basic functionality of the game is implemented and well-documented, and testing interfaces are present.
+>video here<
+The things that are not complete:
+- Needs prettying up in the UI. Completing the game doesn't bring up a "Congratulations!" screen or anything like that, and the panels are only textured one way.
+- Example puzzles need to be created.
+- Only the right-hand controller works with the game, I did not handle dragging multiple lines at the same time. Attempting to hover with the left-hand controller WILL break the game in some way until the game is reset.
+- The "reset" button is the XR controller's grip button, which isn't ideal. It also resets **all** puzzles in the scene instead of the one you're working on.
+- As far as I'm aware, the room isn't connected to the main hub.
+- Aiming in what I can only describe as "odd ways" causes the game's controller component to lose track of what panel is "selected." (Try hovering over the edges between two panels.) This is most likely caused by the XRSimpleInteractable's snapping, and most likely requires a read into the default behaviour of the XR rig's raycast system.
 
 ### Informational Tooltips on Hover
 
