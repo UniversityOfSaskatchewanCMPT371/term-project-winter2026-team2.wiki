@@ -195,7 +195,7 @@ The things that are not complete:
 
 ### Player Teleportation (doors + rig persistence + lobe rooms)
 
-All portals in all scenes now load the player into the their designated target scene.
+All portals in all scenes now load the player into the their designated target scene. This is done without having to delete the XR rig when the scene unloads keeping it persistent across scene changes.
 
 Below are the listed portals and their target scenes:
   - Hub <---> Frontal Lobe
