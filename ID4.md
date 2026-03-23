@@ -207,8 +207,28 @@ FOSS CREATE A DOCUMENT ABOUT YOUR TECH STACK SECTION
 
 ## Formal Specification Example
 
-$${\color{red}TODO}$$
-CONNOR OUTLINE
+A basic attempt at defining formal specifications in the codebase was made
+in the mvc components of the DoorModule.
+These use .NET code contracts.
+
+Pre-conditions are defined with
+```cs
+Contract.Requires();
+```
+and post-conditions defined with
+```cs
+Contract.Ensures();
+```
+
+These are for the most part direct translations of the already present informal specifications
+- Note that these aren't actually executed during the runtime of the game - this has something to do with Unity's compilation pipeline differing from that of regular C# programs. These are included simply as an attempt at defining them in some small way as requested.
+
+[Door Controller](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorController.cs)
+
+[Door Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorModel.cs)
+
+[Door View](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/IDoorView.cs)
+
 
 ## Test Hooks / Multi-level logging / Mocking / Pre+Post Conditions / Assertions
 
