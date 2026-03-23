@@ -94,8 +94,8 @@ Dev Test
 
 ### AI Use Log
 
-$${\color{red}TODO}$$
-ADD PDF
+[ID4_AI_Log.pdf](https://github.com/user-attachments/files/26172758/ID4_AI_Log.pdf)
+
 
 ### Activity Log
 
