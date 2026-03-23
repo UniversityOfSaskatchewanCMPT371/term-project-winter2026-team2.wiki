@@ -102,6 +102,10 @@ ADD PDF
 $${\color{red}TODO}$$
 ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 
+### Meeting Log
+
+[ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169295/ID4.Meeting.Log.pdf)
+
 ### Other Logs
 
 $${\color{red}TODO}$$
@@ -111,9 +115,6 @@ ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 
 [Base Classes Tutorial.pdf](https://github.com/user-attachments/files/26172291/Base.Classes.Tutorial.pdf)
 
-#### Meeting Log
-
-[ID4 Meeting Log.pdf](https://github.com/user-attachments/files/26169295/ID4.Meeting.Log.pdf)
 
 # Testing
 
