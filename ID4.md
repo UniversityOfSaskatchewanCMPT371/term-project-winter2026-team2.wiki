@@ -14,7 +14,7 @@ that will give the most value when reading.
 
 [ID4_PRs_Explained.pdf](https://github.com/user-attachments/files/26173080/ID4_PRs_Explained.pdf)
 
-It also has 3 suggested PRs [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll), [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes), and [#183](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/183/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll).
+It also has 3 suggested PRs that we think are worth your time to review our process [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll), [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes), and [#183](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/183/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll).
 
 The following is copy-able and you should attach it at the end of the PR URL
 in your browser to add these filters (GitHub does not support us writing
