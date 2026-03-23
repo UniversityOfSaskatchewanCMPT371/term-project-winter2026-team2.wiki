@@ -251,12 +251,9 @@ We have adapted custom script templates for each MVC layer to enforce its use go
 
 This (unchanged) document from Charles' illustrating our tech stack with an
 example from the project
+[Tech Stack.pdf](https://github.com/user-attachments/files/26173952/Tech.Stack.pdf)
 
-$${\color{red}TODO}$$
-ADD PDF
 
-$${\color{red}TODO}$$
-FOSS CREATE A DOCUMENT ABOUT YOUR TECH STACK SECTION
 
 # Software Quality Measures
 
@@ -404,8 +401,7 @@ FOSS
 
 # CI/CD
 
-$${\color{red}TODO}$$
-FOSS
+This remains unchanged from ID3. Merging a pull request is blocked if any tests from our automated suite fail on our github test-runner (smoke testing), or there are less than two approvals. 
 
 # Backlog Grooming
 
