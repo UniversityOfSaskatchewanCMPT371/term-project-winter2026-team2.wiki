@@ -195,8 +195,18 @@ The things that are not complete:
 
 ### Player Teleportation (doors + rig persistence + lobe rooms)
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+All portals in all scenes now load the player into the their designated target scene.
+
+Below are the listed portals and their target scenes:
+  - Hub <---> Frontal Lobe
+  - Hub <---> Parietal Lobe
+  - Hub <---> Occipital Lobe
+  - Hub <---> Temporal Lobe
+  - Hub <---> Cerebrum
+  - Cerebrum ---> Frontal Lobe
+  - Cerebrum ---> Parietal Lobe
+  - Cerebrum ---> Occipital Lobe
+  - Cerebrum ---> Temporal Lobe
 
 ### Buildable Project
 
