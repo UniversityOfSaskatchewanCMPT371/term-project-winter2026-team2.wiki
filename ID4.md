@@ -186,7 +186,7 @@ The things that are not complete:
 
 - A Brain MVC component has been implemented to access the spin animation attached to the 3D brain model in the hub (main) scene.
 
-- Upon hovering of a brain region, the 3D brain model as a whole pauses spinning and the hovered brain region scales 1.25x its size.
+- Upon hovering of a brain region, the 3D brain model as a whole pauses spinning and the hovered brain region scales 1.25x its size. It then resumes spin animation on hover exit
 
 
 ### Player Teleportation (doors + rig persistence + lobe rooms)
