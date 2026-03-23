@@ -357,14 +357,14 @@ No project requirements were changed this deliverable but requirements changes a
 
 # ID5 Mini Milestones
 
-THESE NEED TO BE CHANGED AND HAVE NOT BEEN CHANGED SINCE ID3
 |        |                                                                                                                                                                                                            |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| MM-001 | Planning poker with group at first meeting of ID4 to go through requirements and issues to negotiate complexity and restructure any issues needed                                                          |
-| MM-002 | Complete 3 peer reviews in the first week of ID4 to ensure members are on the right track and having their work reviewed                                                                                   |
-| MM-003 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass                                                                               |
-| MM-004 | Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes                                                                         |
-| MM-005 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
-| MM-006 | Clean up Issue board and start fresh for ID4. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
-| MM-007 | Walk through ID3 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID4 and what the team needs to do moving forward |
-| MM-008 | Have a team knowledge sharing meeting showing off progress with each members games and rooms                                                                                                               |
+| MM-001 | Group Retrospective to discuss moments to be proud of, things to be worked on, things we want to do, and things that puzzled us                                                         |
+| MM-002 | Planning poker with group at first meeting of ID5 to go through requirements and issues to negotiate complexity and restructure any issues needed                                                          |
+| MM-003 | Complete 3 peer reviews in the first week of ID4 to ensure members are on the right track and having their work reviewed                                                                                   |
+| MM-004 | Resolve other PR’s that did not make the feature freeze and are ready waiting to go for Wednesday's deadline for ID2 to pass                                                                               |
+| MM-005 | Walk through role responsibilities with shadows to ensure all shadows are prepared in the case of an emergency or any role changes                                                                         |
+| MM-006 | Delete all branches from previous ID to ensure a clean slate and that all members are starting from the right point                                                                                        |
+| MM-007 | Clean up Issue board and start fresh for ID4. Move any necessary issues that did not make it on ID2 to ID3 milestone and close any duplicates                                                              |
+| MM-008 | Walk through ID3 hand-in as a group to see missed artifacts and hold members accountable for those who have not been participating. Then use this to plan ID4 and what the team needs to do moving forward |
+| MM-009 | Have a team knowledge sharing meeting showing off progress with each members games and rooms                                                                                                               |
