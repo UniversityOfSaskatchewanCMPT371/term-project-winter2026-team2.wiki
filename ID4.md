@@ -352,8 +352,8 @@ FOSS
 
 # Backlog Grooming
 
-$${\color{red}TODO}$$
-WRITE BLURB
+Backlog grooming was done with the stakeholder and the Project Manager by deciding which mini-games are of priority, and the quantity of mini-games, and all of the components of the brain to be completed. The stakeholders had recommended sticking to one mini-game per brain region instead of multiple, and to set up the cerebellum and brain stem to be able to be completed in the future by another person or group. We have prioritized tooltips and ensuring there is an ability to include indigenous language with them. As well, including background sound and audio feedback is of higher priority as the stakeholders have found this important. Our transportation logic and being able to go from room to room is now of higher priority (FR-005).
+
 
 # Requirements
 
@@ -365,6 +365,7 @@ These requirements are changed according to priority for our deliverable and rem
 |        |                                                                                                                                                                                                                          |
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             |
+| FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                     |
 | FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
 | FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
 | FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
