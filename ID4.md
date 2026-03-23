@@ -99,8 +99,8 @@ Dev Test
 
 ### Activity Log
 
-$${\color{red}TODO}$$
-ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
+[ID4_Activity_Log.pdf](https://github.com/user-attachments/files/26173317/ID4_Activity_Log.pdf)
+
 
 ### Meeting Log
 
