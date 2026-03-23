@@ -166,9 +166,9 @@ ADD CONTENT TO THIS SECTION
 
 - Only one ToolTIp is visible at a time; switching between objects hides the previous one automatically and only shows the ToolTip of the current object being hovered.
 
-- A How To Guide has been created here:
+- A How To Guide has been created so that anyone can populate the game with educational content delivery.
 [How to Use ToolTips.pdf](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
-  So that anyone can populate the game with educational content delivery.
+
 
 
 ### Brain Region Animation Change and Hovering Fixes
