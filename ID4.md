@@ -360,26 +360,26 @@ ADD INSPECTIONS AND PEER REVIEWS
 
 ### Test Team
 
-Test Team Plan
+Test Team Plan  
 
-Members:
-Connor
-Charles
-Joseph
-Anish
-Derek
+Members:  
+Connor  
+Charles  
+Joseph  
+Anish  
+Derek  
 
-Needed to get done:
-System Testing
-Property Testing
-Manual Testing
+Needed to get done:  
+System Testing  
+Property Testing  
+Manual Testing  
 
-Overall Plans:
+Overall Plans:  
 
-Connor -> Work on System Testing
-Charles -> Work on general Editmode and Playmode Testing
-Derek -> Work on Property Testing
-Joseph & Anish -> Work on Manual Testing
+Connor -> Work on System Testing  
+Charles -> Work on general Editmode and Playmode Testing  
+Derek -> Work on Property Testing  
+Joseph & Anish -> Work on Manual Testing  
 
 ### Dev Team
 
