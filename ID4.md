@@ -251,6 +251,7 @@ We have adapted custom script templates for each MVC layer to enforce its use go
 
 This (unchanged) document from Charles' illustrating our tech stack with an
 example from the project
+
 [Tech Stack.pdf](https://github.com/user-attachments/files/26173952/Tech.Stack.pdf)
 
 
