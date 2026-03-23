@@ -120,17 +120,21 @@ ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 ## Manual Testing
 [XR manual testing.pdf](https://github.com/user-attachments/files/26171559/XR.manual.testing.pdf)
 
-ADD MANUAL TESTING DOC
-
 ## Property Based Testing
 
-$${\color{red}TODO}$$
-CONNOR ADD SECTION
+Our property testing will be conducted using FsCheck (https://fscheck.github.io/FsCheck), a .NET testing tool. So far, we have some property-based tests in place for some algebraic properties in the Brain module model and controller. The tests generate 100 values and check that the property given is fulfilled with each of the 100 inputs. They are integrated with our previous test framework so they can be run at the same time as other EditMode and PlayMode tests and get the same feedback.  
+
+We plan to use them more heavily in ID5, especially in the models of our minigames to ensure that the state of the games is always correct. Ideally, we will have them implemented for all our interfaces, but the model component will be a priority as they usually contain the business logic and state for their components, so they will have the most invariants and algebraic properties to test. These tests should be placed in the same file as the unit tests in EditMode for the interface it is testing. Each of the properties we want to test should be placed in their own [Test] tagged method, like any unit test.
 
 ## System Tests
 
-$${\color{red}TODO}$$
-CONNOR ADD SECTION
+For our system testing in ID4, there was a lot of troubleshooting on how they should be conducted. The first idea was to use the built-in XR Recorder that we have already imported into the project. You can add this as an asset and configure it to both the left- and right-hand controllers. Once record was hit, it tracks the movements of those controllers. The problem was that there was no way to record the movement of the actual headset, which is where all of our player physics/colliders exist. Another problem was that it did not track the thumbstick locomotion, so there was no accurate way to get the recording to do exactly what we wanted it to do. 
+
+The next direction was to create a “Playmode” test. Right now, our playmode tests only test the MVC properties of one feature/script. This system test that we implemented for ID4 allowed for three different MVC properties to work together, those being the Player, Door, and SceneChanger. For our first system test (and only so far), a player object is created that is identical to the hierarchy we have in each scene. Then, there is two doors created: a source door, and a target door. They are setup so that they have the colliders and scene transitions enabled just like in our actual game. The test then makes the player collide with the door, resulting in the scene changer being triggered. Once successful, it is verified that the player is now in the new scene. This test creates the actual objects like how the user would see them, there is no mocking. 
+
+Being able to make the system tests utilize a UI of some sort was the plan but was harder than expected to implement. With what we have right now, we can run this test automatically with the other Playmode tests with our CI pipeline. 
+
+Example - VRGame\Assets\Tests\SystemTests\DoorTransitionSystemTest.cs 
 
 ## Test Matrix
 
@@ -144,8 +148,7 @@ ADD DOCUMENT DESCRIBING TEST RUNS
 
 ### Test Strategy
 
-$${\color{red}TODO}$$
-ADD TEST STRATEGY (unchanged)
+[ID4 Test Strategy](<../../ID4 Test Strategy.pdf>)
 
 # State of the system
 
