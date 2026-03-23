@@ -220,8 +220,20 @@ Below are the listed portals and their target scenes:
 
 ### Buildable Project
 
-$${\color{red}TODO}$$
-ADD CONTENT TO THIS SECTION
+In order to actually build this game to run natively in the headset, there are a couple steps to do achieve this.
+
+First, ensure that in the build settings, that the Android platform is selected before trying to build. Here's a picture below for clarity.  
+
+![Build Settings](<Screenshot 2026-03-22 224259.png>)
+
+Next, once you hit build, there will be a numerous amount of errors. This is because of a lot of the playmode tests. To make these errors go away, ensure that the Assembly Definitions for the PlayMode tests (specifically Door and SceneChanger) are only set to editor. As of now, when you switch the platform to editor, this makes some of those tests fail. We are still working on making them pass at the same time the game can be built. Another picture is an example of taking this step.  
+
+![Assembly Definitions](<Screenshot 2026-03-22 224518.png>)  
+
+Once all these compiling errors are complete, the game should be exported into an APK. This APK is what will be installed into the headset, which will unzip it into a running game. Using the Meta Quest Developer App, once the headset is plugged in, all you need to do is drag the APK file into the Developer App, then the headset does the rest of the magic.  
+
+The game will then show up in the Unknown Sources area of the app library, as seen in this picture (Our game is literally called VRGame)  
+![Unknown Apps](com.oculus.vrshell-20260322-225331.jpg)
 
 ### Inheritable Base Classes
 
