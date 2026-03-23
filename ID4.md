@@ -106,6 +106,7 @@ ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 
 $${\color{red}TODO}$$
 ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
+
 [How to Use ToolTips.pdf](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
 
 #### Meeting Log
