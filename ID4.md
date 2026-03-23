@@ -106,6 +106,7 @@ ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 
 $${\color{red}TODO}$$
 ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
+[How to Use ToolTips.pdf](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
 
 #### Meeting Log
 
@@ -167,8 +168,6 @@ ADD CONTENT TO THIS SECTION
 - Only one ToolTIp is visible at a time; switching between objects hides the previous one automatically and only shows the ToolTip of the current object being hovered.
 
 - A How To Guide has been created so that anyone can populate the game with educational content delivery.
-[How to Use ToolTips.pdf](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
-
 
 
 ### Brain Region Animation Change and Hovering Fixes
