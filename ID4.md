@@ -352,13 +352,11 @@ $${\color{red}TODO}$$
 WRITE BLURB
 
 # Requirements
-THESE NEED TO BE EDITED AND ARE UNCHANGED FROM ID3
 
-No project requirements were changed this deliverable but requirements changes are needing to be made in ID4 when going through the requirements cahnge process with the stakeholder.
+These requirements are changed according to priority for our deliverable and remainder of project. This includes our backlog grooming.
 
 ## Functional Requirements
 
-These requirements are changed according to priority for our deliverable and remainder of project. This includes our backlog grooming.
 
 |        |                                                                                                                                                                                                                          |
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
