@@ -118,8 +118,6 @@ ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 ## Manual Testing
 [XR manual testing.pdf](https://github.com/user-attachments/files/26171559/XR.manual.testing.pdf)
 
-$${\color{red}TODO}$$
-[XR Manual Testing.pdf]()
 ADD MANUAL TESTING DOC
 
 ## Property Based Testing
