@@ -189,6 +189,8 @@ ADD CONTENT TO THIS SECTION
 
 These abstract classes are used as the foundation of our implementation following the MVC architecture. They accomplish handling layer to layer communication and mocking, specifically for View and Controller layers. Inheriting from these classes allows you to go straight to implementation without dealing with resolving and validating layer references. Which boosts our development efficiency and code testability.
 
+We have adapted custom script templates for each MVC layer to enforce its use going forward.
+
 ### Tech Stack
 
 This (unchanged) document from Charles' illustrating our tech stack with an
