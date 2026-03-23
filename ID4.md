@@ -435,8 +435,8 @@ Less less important
 
 # Risk Document
 
-$${\color{red}TODO}$$
-FOSS PDF
+Our top 10 risk doc
+- [ID4_Risk_Document.pdf](https://github.com/user-attachments/files/26175011/ID4_Risk_Document.pdf)
 
 ### Risks Realized
 
