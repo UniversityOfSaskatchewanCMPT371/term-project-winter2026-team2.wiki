@@ -381,16 +381,16 @@ These requirements are changed according to priority for our deliverable and rem
 |         |                                                                      |
 | ------- | -------------------------------------------------------------------- |
 | NFR-001 | The game must run natively (no tethered setup to another computer)   |
-| NFR-010 | UI displays must be readable within 1m distance                      |
+| NFR-010 | <mark>UI displays must be readable within 1m distance</mark>                        |
 | NFR-004 | Game load within 5 seconds – no noticeable loadings                  |
-| NFR-008 | Minigame resets after player exits scene                             |
-| NFR-009 | Minigame should be continuous when steps away from it temporarily    |
-| NFR-002 | The maximum storage space for this game (TBD)                        |
+| NFR-008 | <mark>Minigame resets after player exits scene</mark>                             |
+| NFR-009 | <mark>Minigame should be continuous when steps away from it temporarily</mark>    |
+| NFR-002 | <mark>The maximum storage space for this game (TBD)</mark>                        |
 | NFR-011 | System is constructed in a way that makes it cohesive and extendible |
-| NFR-003 | The game must deliver Educational Content                            |
-| NFR-005 | Less than 5 second animation in between scene transitions            |
-| NFR-006 | There must be accessibility for motion sickness                      |
-| NFR-007 | Minigame duration must not take longer than 5 mins                   |
+| NFR-003 | <mark>The game must deliver Educational Content</mark>                            |
+| NFR-005 | Less than 5 second animation in between scene transitions           |
+| NFR-006 | There must be accessibility for motion sickness                     |
+| NFR-007 | Minigame duration must not take longer than 5 mins                  |
 
 
 
