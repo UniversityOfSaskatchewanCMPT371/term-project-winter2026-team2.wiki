@@ -282,7 +282,7 @@ These are for the most part direct translations of the already present informal 
 
 [Door Model](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorModel.cs)
 
-[Door View](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/IDoorView.cs)
+[Door View](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/blob/main/VRGame/Assets/Scripts/Door/DoorView.cs)
 
 
 ## Test Hooks / Multi-level logging / Mocking / Pre+Post Conditions / Assertions
