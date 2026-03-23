@@ -111,10 +111,8 @@ ADD ACTIVITY LOG and TOTAL PROJECT CONTRIBUTION
 $${\color{red}TODO}$$
 ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
 
-[How to Use ToolTips.pdf](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
-
-[Base Classes Tutorial.pdf](https://github.com/user-attachments/files/26172291/Base.Classes.Tutorial.pdf)
-
+- [ToolTips_Tutorial](https://github.com/user-attachments/files/26170456/How.to.Use.ToolTips.pdf)
+- [Base_Class_Tutorial](https://github.com/user-attachments/files/26172291/Base.Classes.Tutorial.pdf)
 
 # Testing
 
