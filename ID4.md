@@ -179,7 +179,9 @@ The things that are not complete:
 
 - A How To Guide has been created so that anyone can populate the game with educational content delivery.
 
-- These tooltips are applied to all brain regions. On hover enter, the user is shown a tooltip view of the brain region name along with its definition
+- These tooltips are applied to all brain regions. On hover enter, the user is shown a tooltip view of the brain region name along with its definition.
+
+- Tooltips are also applied to brain region scene portals to notify user the name of the portal on hover enter.
 
 
 ### Brain Region Animation Change and Hovering Fixes
