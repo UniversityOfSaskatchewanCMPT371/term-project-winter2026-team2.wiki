@@ -110,8 +110,8 @@ Dev Test
 
 ### Other Logs
 
-$${\color{red}TODO}$$
-ADD TEAM KNOWLEDGE SHARING / MEETING LOG / OSGOOD CONCERNS / ETC
+**Addressed Osgood Concerns**
+- [ID4_Addressed_Osgood_Concerns.pdf](https://github.com/user-attachments/files/26174175/ID4_Addressed_Osgood_Concerns.pdf)
 
 **Knowledge Sharing Docs**
 
