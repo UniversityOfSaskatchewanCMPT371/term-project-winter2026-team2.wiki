@@ -158,9 +158,11 @@ WRITE ABOUT OUR OPEN PRs
 ### Frontal Lobe Logic Minigame
 
 Functionally, the minigame is 95% complete. The basic functionality of the game is implemented and well-documented, and testing interfaces are present.
->video here<
+
+https://github.com/user-attachments/assets/3e53975f-1686-4043-a9b2-24a3d1660f54
+
 The things that are not complete:
-- Needs prettying up in the UI. Completing the game doesn't bring up a "Congratulations!" screen or anything like that, and the panels are only textured one way.
+- Needs prettying up in the UI department. Completing the game doesn't bring up a "Congratulations!" screen or anything like that, and the panels are only textured one way.
 - Example puzzles need to be created.
 - Only the right-hand controller works with the game, I did not handle dragging multiple lines at the same time. Attempting to hover with the left-hand controller WILL break the game in some way until the game is reset.
 - The "reset" button is the XR controller's grip button, which isn't ideal. It also resets **all** puzzles in the scene instead of the one you're working on.
