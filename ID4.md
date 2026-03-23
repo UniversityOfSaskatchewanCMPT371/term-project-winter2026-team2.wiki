@@ -329,8 +329,8 @@ We are having a tough time with navigating the ToolTips and ensuring there is no
 
 # Planning Poker
 
-$${\color{red}TODO}$$
-FOSS WRITE SECTION
+[ID4_Planning_Poker.pdf](https://github.com/user-attachments/files/26173032/ID4_Planning_Poker.pdf)
+
 
 # Inspections and Peer Reviews
 
