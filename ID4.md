@@ -101,8 +101,6 @@ Dev Test
 
 [ID4_Activity_Log.pdf](https://github.com/user-attachments/files/26173317/ID4_Activity_Log.pdf)
 
-#### Entire Project
-
 [Activity_Log_Entire_Project.pdf](https://github.com/user-attachments/files/26173373/Activity_Log_Entire_Project.pdf)
 
 
