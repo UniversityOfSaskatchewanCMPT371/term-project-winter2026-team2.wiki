@@ -346,7 +346,7 @@ We are having a tough time with navigating the ToolTips and ensuring there is no
 
 # Planning Poker
 
-The team made an excel sheet that covered the members answers. We randomly distributed numbers to the members to use as their row. This helped with time, cost, and overall ease of use. This was an extremely effective way of doing such and will be done again for ID5. We used fibonacci numbers.
+The team made an excel sheet that covered the members answers. We randomly distributed numbers to the members to use as their column. This helped with time, cost, and overall ease of use. This was an extremely effective way of doing such and will be done again for ID5. We used fibonacci numbers.
 
 [ID4_Planning_Poker.pdf](https://github.com/user-attachments/files/26173032/ID4_Planning_Poker.pdf)
 
