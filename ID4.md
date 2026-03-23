@@ -12,8 +12,7 @@ This section suggests how to review our PRs for the most user comfort. This PDF
 briefly describes all the PRs from this ID, so that you can choose the ones
 that will give the most value when reading.
 
-$${\color{red}TODO}$$
-ADD PDF
+[ID4_PRs_Explained.pdf](https://github.com/user-attachments/files/26173080/ID4_PRs_Explained.pdf)
 
 It also has 2 suggested PRs [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll) and [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes).
 
