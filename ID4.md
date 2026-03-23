@@ -351,8 +351,7 @@ The team made an excel sheet that covered the members answers. We randomly distr
 
 # Inspections and Peer Reviews
 
-$${\color{red}TODO}$$
-ADD INSPECTIONS AND PEER REVIEWS
+[ID4_Peer_Review_Inspection_Form.pdf](https://github.com/user-attachments/files/26173450/ID4_Peer_Review_Inspection_Form.pdf)
 
 # ID4 Plans
 
