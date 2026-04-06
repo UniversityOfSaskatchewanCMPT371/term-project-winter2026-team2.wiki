@@ -203,20 +203,6 @@ The team made an excel sheet that covered the members answers. We randomly distr
 
 <h3><font color="red">TODO</font></h3>
 
-# ID4 Plans
-
-### Test Team
-
-Test Team Plan
-
-<h3><font color="red">TODO</font></h3>
-
-### Development Team
-
-Development Team Plan
-
-<h3><font color="red">TODO</font></h3>
-
 # Risk Document
 
 Our top 10 risk doc
