@@ -1,1 +1,266 @@
-ID5 wiki 
+Here is a list of every file in our hand-in so you can download all from one
+place and not miss any. Note that each file will also appear later in the Wiki
+in a more sensible location (appearing next to related material) and note too
+that the order of appearance is the same for each.
+
+<h3><font color="red">TODO</font></h3>
+
+# Guide for Professor Osgood + Lauresa to Our PRs
+<h3><font color="red">TODO</font></h3>
+
+# Accountable Roles and Responsibilities
+
+For the accountable positions (Project Manager, Build Master, Risk Manager,
+Dev Team Lead, Test Team Lead) you may find the respective shadow position
+listed **_italicized_** beneath the accountable individual.
+
+### Project Manager
+
+- Logan Loopkey (lol699) <br>
+  _Charles Gamboa (kgv201)_
+
+### Build Master
+
+- Purity Ochang (axb736) <br>
+  _Derek Wassill (ygi418)_
+
+### Risk Manager
+
+- Logan Fossenier (hzv143) <br>
+  _Leif Benson (xpr548)_
+
+## Development Team
+
+- **Lead** Logan Fossenier (hzv143) <br>
+  _John Thoms (gvr812)_
+  - Antoinette Rubia (mar092)
+  - Charles Gamboa (kgv201)
+  - John Thoms (gvr812)
+  - Leif Benson (xpr548)
+  - Purity Ochang (axb736)
+  - Reynan Jr. Castro (rnc947)
+
+## Test Team
+
+- **Lead** Connor Hamelin (crh082) <br>
+  _Derek Wassill (ygi418)_
+  - Anish Bhagat (cyn482) (manual tester)
+  - Derek Wassill (ygi418)
+  - Joseph Obeng (yui253) (manual tester)
+
+## Buddy Programming Pairs
+
+Dev - Test
+
+-  ⇄ 
+-  ⇄ 
+-  ⇄
+-  ⇄
+-  ⇄ 
+-  ⇄
+-  ⇄ 
+
+# Group Logs
+
+### AI Use Log
+<h3><font color="red">TODO</font></h3>
+
+### Activity Log
+<h3><font color="red">TODO</font></h3>
+
+### Meeting Log
+<h3><font color="red">TODO</font></h3>
+
+### Other Logs
+
+**Addressed Osgood Concerns**
+<h3><font color="red">TODO</font></h3>
+
+**Knowledge Sharing Docs**
+<h3><font color="red">TODO</font></h3>
+
+# Testing
+
+## Manual Testing
+<h3><font color="red">TODO</font></h3>
+
+## Property Based Testing
+<h3><font color="red">TODO</font></h3>
+
+## System Tests
+<h3><font color="red">TODO</font></h3>
+
+## Test Matrix
+<h3><font color="red">TODO</font></h3>
+
+## Test Results
+<h3><font color="red">TODO</font></h3>
+
+### Test Strategy
+<h3><font color="red">TODO</font></h3>
+
+# State of the system
+<h3><font color="red">TODO</font></h3>
+
+# Carryover Work to be handed off to the stakeholders
+<h3><font color="red">TODO</font></h3>
+
+
+### Frontal Lobe Logic Minigame
+<h3><font color="red">TODO</font></h3>
+
+
+### Informational Tooltips on Hover
+<h3><font color="red">TODO</font></h3>
+
+### Brain Region Animation Change and Hovering Fixes
+
+<h3><font color="red">TODO</font></h3>
+
+### Player Teleportation (doors + rig persistence + lobe rooms)
+
+<h3><font color="red">TODO</font></h3>
+
+### Buildable Project
+
+<h3><font color="red">TODO</font></h3>
+
+### Inheritable Base Classes
+
+<h3><font color="red">TODO</font></h3>
+
+### Tech Stack
+
+<h3><font color="red">TODO</font></h3>
+
+
+# Formal Specification
+
+<h3><font color="red">TODO</font></h3>
+
+# Communication with Stakeholder
+
+<h3><font color="red">TODO</font></h3>
+
+**Date:** PLANNED Date TBD\
+**Time:** TBD\
+**Location:** IN PERSON\
+**Attendees:** Dr. Soo Kim, Dr. Stacey Lovo, Logan Loopkey
+
+### Major Items Discussed:
+
+### Decisions Made
+
+
+# ID4 Retrospective
+
+<h3><font color="red">TODO</font></h3>
+
+### What went well?
+<h3><font color="red">TODO</font></h3>
+
+### What went less well?
+<h3><font color="red">TODO</font></h3>
+
+### What do we want to try next?
+<h3><font color="red">TODO</font></h3>
+
+### What puzzles us?
+<h3><font color="red">TODO</font></h3>
+
+
+# Planning Poker
+
+The team made an excel sheet that covered the members answers. We randomly distributed numbers to the members to use as their column. This helped with time, cost, and overall ease of use. This was an extremely effective way of doing such and will be done again for ID5. We used fibonacci numbers.
+
+<h3><font color="red">TODO</font></h3>
+
+# Inspections and Peer Reviews
+
+<h3><font color="red">TODO</font></h3>
+
+# ID4 Plans
+
+### Test Team
+
+Test Team Plan
+
+<h3><font color="red">TODO</font></h3>
+
+### Development Team
+
+Development Team Plan
+
+<h3><font color="red">TODO</font></h3>
+
+# Risk Document
+
+Our top 10 risk doc
+
+<h3><font color="red">TODO</font></h3>
+
+### Risks Realized
+
+<h3><font color="red">TODO</font></h3>
+
+### Risks Mitigated
+
+<h3><font color="red">TODO</font></h3>
+
+# CI/CD
+
+<h3><font color="red">TODO</font></h3>
+
+# Backlog Grooming
+
+<h3><font color="red">TODO</font></h3>
+
+# Requirements
+
+<h3><font color="red">TODO</font></h3>
+
+## Functional Requirements
+
+|        |                                                                                                                                                                                                                          |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| FR-005 | <mark>As a portal, when the player interacts with me, I want transport the player to another scene</mark>                                                                                                                |
+| FR-011 | <mark>As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language</mark>                                                                              |
+| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
+| FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
+| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
+| FR-009 | <mark>As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive</mark>                                                                                                   |
+| FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore |
+| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        |
+| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        |
+| FR-006 | <mark>As a user, I want colours and theming to enhance memory to recollect information about the brain</mark>                                                                                                            |
+| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         |
+
+## Non – Functional
+
+|         |                                                                                |
+| ------- | ------------------------------------------------------------------------------ |
+| NFR-001 | The game must run natively (no tethered setup to another computer)             |
+| NFR-010 | <mark>UI displays must be readable within 1m distance</mark>                   |
+| NFR-004 | Game load within 5 seconds – no noticeable loadings                            |
+| NFR-008 | <mark>Minigame resets after player exits scene</mark>                          |
+| NFR-009 | <mark>Minigame should be continuous when steps away from it temporarily</mark> |
+| NFR-002 | <mark>The maximum storage space for this game (TBD)</mark>                     |
+| NFR-011 | System is constructed in a way that makes it cohesive and extendible           |
+| NFR-003 | <mark>The game must deliver Educational Content</mark>                         |
+| NFR-005 | Less than 5 second animation in between scene transitions                      |
+| NFR-006 | There must be accessibility for motion sickness                                |
+| NFR-007 | Minigame duration must not take longer than 5 mins                             |
+
+# ID5 Mini Milestones
+
+|        |                                                                                                                                                                                                            |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| MM-001 |                                |
+| MM-002 |                                |
+| MM-003 |                                |
+| MM-004 |                                |
+| MM-005 |                                |
+| MM-006 |                                |
+| MM-007 |                                |
+| MM-008 |                                |
+| MM-009 |                                |
