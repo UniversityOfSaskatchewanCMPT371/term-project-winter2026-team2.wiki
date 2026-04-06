@@ -49,13 +49,14 @@ listed **_italicized_** beneath the accountable individual.
 - Joseph Obeng (yui253)
 - Purity Ochang (axb736)
 - Reynan Jr. Castro (rnc947)
+- Logan Fossenier (hzv143) <br>
 
 
 ## Buddy Programming Pairs
 
 Dev - Test
 
--  ⇄ 
+- Antoinette ⇄ Charles
 -  ⇄ 
 -  ⇄
 -  ⇄
