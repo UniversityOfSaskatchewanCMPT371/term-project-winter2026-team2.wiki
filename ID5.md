@@ -34,9 +34,9 @@ listed **_italicized_** beneath the accountable individual.
 - **Lead** Derek Wassill (ygi418) <br>
   _Antoinette Rubia (mar092)_
 
-- Antoinette Rubia (mar092)
-- Connor Hamelin (crh082)
-- Leif Benson (xpr548)
+  - Antoinette Rubia (mar092)
+  - Connor Hamelin (crh082)
+  - Leif Benson (xpr548)
 
 
 ## Test Team
@@ -44,12 +44,12 @@ listed **_italicized_** beneath the accountable individual.
 - **Lead** John Thoms (gvr812) <br>
   _Charles Gamboa (kgv201)_
 
-- Charles Gamboa (kgv201)
-- Anish Bhagat (cyn482)
-- Joseph Obeng (yui253)
-- Purity Ochang (axb736)
-- Reynan Jr. Castro (rnc947)
-- Logan Fossenier (hzv143) <br>
+  - Charles Gamboa (kgv201)
+  - Anish Bhagat (cyn482)
+  - Joseph Obeng (yui253)
+  - Purity Ochang (axb736)
+  - Reynan Jr. Castro (rnc947)
+  - Logan Fossenier (hzv143) <br>
 
 
 ## Buddy Programming Pairs
