@@ -120,7 +120,7 @@ Dev - Test
 <h3><font color="red">TODO</font></h3>
 
 
-# Informational Tooltips on Hover
+# Informational Tooltips
 glerp about addition of indigenous language being able to be added here with consultation of Whitecap
 <h3><font color="red">TODO</font></h3>
 
