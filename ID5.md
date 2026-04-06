@@ -35,7 +35,7 @@ listed **_italicized_** beneath the accountable individual.
   _Antoinette Rubia (mar092)_
 
 - Antoinette Rubia (mar092)
-- Connor Hamelin ()
+- Connor Hamelin (crh082)
 - Leif Benson (xpr548)
 
 
