@@ -17,36 +17,39 @@ listed **_italicized_** beneath the accountable individual.
 ### Project Manager
 
 - Logan Loopkey (lol699) <br>
-  _Charles Gamboa (kgv201)_
+  _Logan Fossenier (hzv143)_
 
 ### Build Master
 
 - Purity Ochang (axb736) <br>
-  _Derek Wassill (ygi418)_
+  _Leif Benson (xpr548)_
 
 ### Risk Manager
 
 - Logan Fossenier (hzv143) <br>
-  _Leif Benson (xpr548)_
+  _Logan Loopkey (lol699)_
 
 ## Development Team
 
-- **Lead** Logan Fossenier (hzv143) <br>
-  _John Thoms (gvr812)_
-  - Antoinette Rubia (mar092)
-  - Charles Gamboa (kgv201)
-  - John Thoms (gvr812)
-  - Leif Benson (xpr548)
-  - Purity Ochang (axb736)
-  - Reynan Jr. Castro (rnc947)
+- **Lead** Derek Wassill (ygi418) <br>
+  _Antoinette Rubia (mar092)_
+
+- Antoinette Rubia (mar092)
+- Connor Hamelin ()
+- Leif Benson (xpr548)
+
 
 ## Test Team
 
-- **Lead** Connor Hamelin (crh082) <br>
-  _Derek Wassill (ygi418)_
-  - Anish Bhagat (cyn482) (manual tester)
-  - Derek Wassill (ygi418)
-  - Joseph Obeng (yui253) (manual tester)
+- **Lead** John Thoms (gvr812) <br>
+  _Charles Gamboa (kgv201)_
+
+- Charles Gamboa (kgv201)
+- Anish Bhagat (cyn482)
+- Joseph Obeng (yui253)
+- Purity Ochang (axb736)
+- Reynan Jr. Castro (rnc947)
+
 
 ## Buddy Programming Pairs
 
