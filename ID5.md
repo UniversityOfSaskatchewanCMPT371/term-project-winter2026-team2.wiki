@@ -110,30 +110,26 @@ Dev - Test
 <h3><font color="red">TODO</font></h3>
 
 
-### Frontal Lobe Logic Minigame
+# Frontal Lobe Logic Minigame
+<h3><font color="red">TODO</font></h3>
+
+# Parietal Lobe Minigame
+<h3><font color="red">TODO</font></h3>
+
+# Occipital Lobe Minigame
 <h3><font color="red">TODO</font></h3>
 
 
-### Informational Tooltips on Hover
+# Informational Tooltips on Hover
+glerp about addition of indigenous language being able to be added here with consultation of Whitecap
 <h3><font color="red">TODO</font></h3>
 
-### Brain Region Animation Change and Hovering Fixes
 
-<h3><font color="red">TODO</font></h3>
-
-### Player Teleportation (doors + rig persistence + lobe rooms)
-
-<h3><font color="red">TODO</font></h3>
-
-### Buildable Project
+# Player Teleportation (doors + rig persistence + lobe rooms)
 
 <h3><font color="red">TODO</font></h3>
 
-### Inheritable Base Classes
-
-<h3><font color="red">TODO</font></h3>
-
-### Tech Stack
+# Buildable Project
 
 <h3><font color="red">TODO</font></h3>
 
