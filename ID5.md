@@ -114,7 +114,31 @@ Dev - Test
 <h3><font color="red">TODO</font></h3>
 
 # Parietal Lobe Minigame
-<h3><font color="red">TODO</font></h3>
+
+A floating bubble containing a 3D model of the parietal lobe added. Tooltips are applied for some small educational (UI) content delivery. On object hover, the name of the lobe is displayed in front of the player.
+
+https://github.com/user-attachments/assets/8ee7ba10-a331-4245-bf0f-b038aa28f91d
+
+Two components:
+- A BlockSpawner MVC component that spawns block prefabs on a designated area in the Parietal Lobe scene. It cycles through a list of fours block prefabs (in sequence), destroying the previously spawned block before instantiating the next one.
+- A SpawnButton VC (no model) component that calls on BlockSpawner events to spawn/instantiate block prefabs on button press.
+
+https://github.com/user-attachments/assets/93028f28-86a4-4119-8753-04a527deca25
+
+
+
+Due to time constraints, here is what was completed yet not included in id5:
+
+For a full view of the minigame implemented please click the link below.
+
+https://usaskca1-my.sharepoint.com/personal/lol699_usask_ca/_layouts/15/stream.aspx?id=%2Fpersonal%2Flol699%5Fusask%5Fca%2FDocuments%2FCMPT371GroupProjectTeam2%2FParietal%20minigame%20state%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed9583d7c%2D860f%2D48de%2Dbe62%2D4b53bfb1cd54 
+
+Additional feature: Tooltips applied onto neuron wall design
+
+https://github.com/user-attachments/assets/c2284649-d534-4f84-bfeb-fe3a4bee37b7
+
+Reason for not being included: 8 components were implemented and a handful of asset changes were made in the process of completion. The team was not able to review all due to other academic responsibilities as the end of the semester approaches.
+
 
 # Occipital Lobe Minigame
 <h3><font color="red">TODO</font></h3>
