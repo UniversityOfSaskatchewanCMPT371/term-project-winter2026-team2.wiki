@@ -1,4 +1,4 @@
-_**"ncremental deliverable 5 is similar to that for incremental deliverables 2-4 in contents, except that no**_
+_**"incremental deliverable 5 is similar to that for incremental deliverables 2-4 in contents, except that no**_
 _**summary of work to be accomplished prior to the next milestone is included. Incremental deliverable 5**_
 _**should, however, include detailed discussion of the lessons learned from the project.**_
 _**"**_
