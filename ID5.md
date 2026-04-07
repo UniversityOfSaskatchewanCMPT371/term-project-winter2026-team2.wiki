@@ -78,7 +78,8 @@ Dev - Test
 <h3><font color="red">TODO</font></h3>
 
 ### Meeting Log
-<h3><font color="red">TODO</font></h3>
+
+[ID5 Meeting Log.pdf](https://github.com/user-attachments/files/26552304/ID5.Meeting.Log.pdf)
 
 ### Other Logs
 
