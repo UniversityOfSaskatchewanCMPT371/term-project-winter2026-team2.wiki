@@ -169,16 +169,39 @@ glerp about addition of indigenous language being able to be added here with con
 
 # Communication with Stakeholder
 
-<h3><font color="red">TODO</font></h3>
-
-**Date:** PLANNED Date TBD\
-**Time:** TBD\
+**Date:** March 26th, 2026\
+**Time:** 4:00pm-5:00pm\
 **Location:** IN PERSON\
-**Attendees:** Dr. Soo Kim, Dr. Stacey Lovo, Logan Loopkey
+**Attendees:** Dr. Soo Kim, Dr. Stacey Lovo, entire team
 
 ### Major Items Discussed:
+- Full walk through of game completion up to date
+- Expectations of completion for remainder of project
+- Indigenous content inclusion plans 
+- Adding multiple choice quizzes to parts of the brain with content that is related to that part of brain
+- Educational content on part of brain to be displayed also on top wall of rooms
+- Addition of neuron information
+- Addition and logistics of background ambiance music
+- Slight reshaping of brain model in main hub
+- What is to be documented for the stakeholders and left to be completed at another time
 
 ### Decisions Made
+- Presenting project to Whitecap reserve on April 14th, and would be nice to work with them to have help with what to include for indigenous content such as proper spelling and usage of language, and appropriate inclusion of indigenous symbols and content. ToolTips and shapes used in Occipital Lobe minigame will be easily changeable but changed on a later time by another member or group.
+- Quiz prefab will be complete and in place but proper functionality and inclusion will be documented and left for stakeholder. Will be a placeholder MVP for presenting to Whitecap
+- Educational content will be displayed on top wall in rooms. If not able to, the wall will be coloured the same colour as the brain to make the room look more full
+- Lower priority, but a nice addition if able to. Will only be added in one room as an example for presenting to Whitecap
+- Background music will be added, has to be free and open source to ensure no copyright issues. Music will be quiet background music for comfort
+- Pending ability to change prefab, not a major issue but would be nice to add pending time. Move frontal lobe more down and temporal lobes more forward along with it
+- Documentation to be left for them to be able to present to Whitecap and other reserves, and to download the game on to multiple other headsets prior to April 14th. 
+- Team photos with stakeholders and some laughs
+
+Entire group was in attendance, and everybody got to show off their work and walk them through the entire experience. 
+
+# Bug Party
+
+We ran our stakeholder meeting as a Bug Party as well where we first walked the stakeholders through playing the game, and then after having them ask us to perform tasks in the game. During this process, we found plenty of bugs such as some teleportation issues with heights between the rooms. Playing the game with an outside party and hvaing them ask us to perform tasks we had not thought about, or have been holding off and did not prioritize enough was extremely helpful.
+
+<img width="435" height="301" alt="image" src="https://github.com/user-attachments/assets/c55affd3-0cb7-4331-bfa0-c647a6598b2f" />
 
 
 # ID4 Retrospective
