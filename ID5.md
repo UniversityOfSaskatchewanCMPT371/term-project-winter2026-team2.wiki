@@ -131,7 +131,7 @@ Due to time constraints, here is what was completed yet not included in id5:
 
 For a full view of the minigame implemented please click the link below.
 
-https://usaskca1-my.sharepoint.com/personal/lol699_usask_ca/_layouts/15/stream.aspx?id=%2Fpersonal%2Flol699%5Fusask%5Fca%2FDocuments%2FCMPT371GroupProjectTeam2%2FParietal%20minigame%20state%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed9583d7c%2D860f%2D48de%2Dbe62%2D4b53bfb1cd54 
+https://usaskca1-my.sharepoint.com/personal/lol699_usask_ca/_layouts/15/stream.aspx?id=%2Fpersonal%2Flol699%5Fusask%5Fca%2FDocuments%2FCMPT371GroupProjectTeam2%2FParietal%20minigame%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Edfabc1bf%2D6c5f%2D4a42%2Dbf14%2D6e400b2f6315
 
 Additional feature: Tooltips applied onto neuron wall design
 
