@@ -8,10 +8,11 @@ place and not miss any. Note that each file will also appear later in the Wiki
 in a more sensible location (appearing next to related material) and note too
 that the order of appearance is the same for each.
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Guide for Professor Osgood + Lauresa to Our PRs
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 # Accountable Roles and Responsibilities
 
@@ -43,7 +44,6 @@ listed **_italicized_** beneath the accountable individual.
   - Connor Hamelin (crh082)
   - Leif Benson (xpr548)
 
-
 ## Test Team
 
 - **Lead** John Thoms (gvr812) <br>
@@ -56,26 +56,27 @@ listed **_italicized_** beneath the accountable individual.
   - Reynan Jr. Castro (rnc947)
   - Logan Fossenier (hzv143) <br>
 
-
 ## Buddy Programming Pairs
 
 Dev - Test
 
 - Antoinette ⇄ Charles
--  ⇄ 
--  ⇄
--  ⇄
--  ⇄ 
--  ⇄
--  ⇄ 
+- ⇄
+- ⇄
+- ⇄
+- ⇄
+- ⇄
+- ⇄
 
 # Group Logs
 
 ### AI Use Log
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### Activity Log
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### Meeting Log
 
@@ -83,41 +84,47 @@ Dev - Test
 
 ### Other Logs
 
-**Addressed Osgood Concerns**
-<h3><font color="red">TODO</font></h3>
+**Addressed Osgood Concerns** $${\color{red}TODO}$$
 
-**Knowledge Sharing Docs**
-<h3><font color="red">TODO</font></h3>
+**Knowledge Sharing Docs** $${\color{red}TODO}$$
 
 # Testing
 
 ## Manual Testing
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ## Property Based Testing
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ## System Tests
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ## Test Matrix
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ## Test Results
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### Test Strategy
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 # State of the system
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 # Carryover Work to be handed off to the stakeholders
-<h3><font color="red">TODO</font></h3>
 
+$${\color{red}TODO}$$
 
 # Frontal Lobe Logic Minigame
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 # Parietal Lobe Minigame
 
@@ -126,12 +133,11 @@ A floating bubble containing a 3D model of the parietal lobe added. Tooltips are
 https://github.com/user-attachments/assets/8ee7ba10-a331-4245-bf0f-b038aa28f91d
 
 Two components:
+
 - A BlockSpawner MVC component that spawns block prefabs on a designated area in the Parietal Lobe scene. It cycles through a list of fours block prefabs (in sequence), destroying the previously spawned block before instantiating the next one.
 - A SpawnButton VC (no model) component that calls on BlockSpawner events to spawn/instantiate block prefabs on button press.
 
 https://github.com/user-attachments/assets/93028f28-86a4-4119-8753-04a527deca25
-
-
 
 Due to time constraints, here is what was completed yet not included in id5:
 
@@ -145,28 +151,25 @@ https://github.com/user-attachments/assets/c2284649-d534-4f84-bfeb-fe3a4bee37b7
 
 Reason for not being included: 8 components were implemented and a handful of asset changes were made in the process of completion. The team was not able to review all due to other academic responsibilities as the end of the semester approaches.
 
-
 # Occipital Lobe Minigame
-<h3><font color="red">TODO</font></h3>
 
+$${\color{red}TODO}$$
 
 # Informational Tooltips
-glerp about addition of indigenous language being able to be added here with consultation of Whitecap
-<h3><font color="red">TODO</font></h3>
 
+glerp about addition of indigenous language being able to be added here with consultation of Whitecap $${\color{red}TODO}$$
 
 # Player Teleportation (doors + rig persistence + lobe rooms)
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Buildable Project
 
-<h3><font color="red">TODO</font></h3>
-
+$${\color{red}TODO}$$
 
 # Formal Specification
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Communication with Stakeholder
 
@@ -176,9 +179,10 @@ glerp about addition of indigenous language being able to be added here with con
 **Attendees:** Dr. Soo Kim, Dr. Stacey Lovo, entire team
 
 ### Major Items Discussed:
+
 - Full walk through of game completion up to date
 - Expectations of completion for remainder of project
-- Indigenous content inclusion plans 
+- Indigenous content inclusion plans
 - Adding multiple choice quizzes to parts of the brain with content that is related to that part of brain
 - Educational content on part of brain to be displayed also on top wall of rooms
 - Addition of neuron information
@@ -187,16 +191,17 @@ glerp about addition of indigenous language being able to be added here with con
 - What is to be documented for the stakeholders and left to be completed at another time
 
 ### Decisions Made
+
 - Presenting project to Whitecap reserve on April 14th, and would be nice to work with them to have help with what to include for indigenous content such as proper spelling and usage of language, and appropriate inclusion of indigenous symbols and content. ToolTips and shapes used in Occipital Lobe minigame will be easily changeable but changed on a later time by another member or group.
 - Quiz prefab will be complete and in place but proper functionality and inclusion will be documented and left for stakeholder. Will be a placeholder MVP for presenting to Whitecap
 - Educational content will be displayed on top wall in rooms. If not able to, the wall will be coloured the same colour as the brain to make the room look more full
 - Lower priority, but a nice addition if able to. Will only be added in one room as an example for presenting to Whitecap
 - Background music will be added, has to be free and open source to ensure no copyright issues. Music will be quiet background music for comfort
 - Pending ability to change prefab, not a major issue but would be nice to add pending time. Move frontal lobe more down and temporal lobes more forward along with it
-- Documentation to be left for them to be able to present to Whitecap and other reserves, and to download the game on to multiple other headsets prior to April 14th. 
+- Documentation to be left for them to be able to present to Whitecap and other reserves, and to download the game on to multiple other headsets prior to April 14th.
 - Team photos with stakeholders and some laughs
 
-Entire group was in attendance, and everybody got to show off their work and walk them through the entire experience. 
+Entire group was in attendance, and everybody got to show off their work and walk them through the entire experience.
 
 # Bug Party
 
@@ -204,88 +209,90 @@ We ran our stakeholder meeting as a Bug Party as well where we first walked the 
 
 <img width="435" height="301" alt="image" src="https://github.com/user-attachments/assets/c55affd3-0cb7-4331-bfa0-c647a6598b2f" />
 
-
 # ID4 Retrospective
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 ### What went well?
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### What went less well?
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### What do we want to try next?
-<h3><font color="red">TODO</font></h3>
+
+$${\color{red}TODO}$$
 
 ### What puzzles us?
-<h3><font color="red">TODO</font></h3>
 
+$${\color{red}TODO}$$
 
 # Planning Poker
 
 The team made an excel sheet that covered the members answers. We randomly distributed numbers to the members to use as their column. This helped with time, cost, and overall ease of use. This was an extremely effective way of doing such and will be done again for ID5. We used fibonacci numbers.
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Inspections and Peer Reviews
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Risk Document
 
 Our top 10 risk doc
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 ### Risks Realized
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 ### Risks Mitigated
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # CI/CD
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Backlog Grooming
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 # Requirements
 
-<h3><font color="red">TODO</font></h3>
+$${\color{red}TODO}$$
 
 ## Functional Requirements
 
 |        |                                                                                                                                                                                                                          |
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                             |
-| FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                             |
+| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             |
+| FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                                           |
 | FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
 | FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
 | FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     |
-| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                |
+| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                                |
 | FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore |
 | FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        |
 | FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        |
-| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                           |
+| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         |
 | FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         |
 
 ## Non – Functional
 
-|         |                                                                                |
-| ------- | ------------------------------------------------------------------------------ |
-| NFR-001 | The game must run natively (no tethered setup to another computer)             |
-| NFR-010 | UI displays must be readable within 1m distance                                |
-| NFR-004 | Game load within 5 seconds – no noticeable loadings                            |
-| NFR-008 | Minigame resets after player exits scene                                       |
-| NFR-009 | Minigame should be continuous when steps away from it temporarily              |
-| NFR-002 | The maximum storage space for this game (TBD)                                  |
-| NFR-011 | System is constructed in a way that makes it cohesive and extendible           |
-| NFR-003 | The game must deliver Educational Content                                      |
-| NFR-005 | Less than 5 second animation in between scene transitions                      |
-| NFR-006 | There must be accessibility for motion sickness                                |
-| NFR-007 | Minigame duration must not take longer than 5 mins                             |
+|         |                                                                      |
+| ------- | -------------------------------------------------------------------- |
+| NFR-001 | The game must run natively (no tethered setup to another computer)   |
+| NFR-010 | UI displays must be readable within 1m distance                      |
+| NFR-004 | Game load within 5 seconds – no noticeable loadings                  |
+| NFR-008 | Minigame resets after player exits scene                             |
+| NFR-009 | Minigame should be continuous when steps away from it temporarily    |
+| NFR-002 | The maximum storage space for this game (TBD)                        |
+| NFR-011 | System is constructed in a way that makes it cohesive and extendible |
+| NFR-003 | The game must deliver Educational Content                            |
+| NFR-005 | Less than 5 second animation in between scene transitions            |
+| NFR-006 | There must be accessibility for motion sickness                      |
+| NFR-007 | Minigame duration must not take longer than 5 mins                   |
