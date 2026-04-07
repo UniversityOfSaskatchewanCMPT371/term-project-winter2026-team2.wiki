@@ -1,3 +1,8 @@
+_**"ncremental deliverable 5 is similar to that for incremental deliverables 2-4 in contents, except that no**_
+_**summary of work to be accomplished prior to the next milestone is included. Incremental deliverable 5**_
+_**should, however, include detailed discussion of the lessons learned from the project.**_
+_**"**_
+
 Here is a list of every file in our hand-in so you can download all from one
 place and not miss any. Note that each file will also appear later in the Wiki
 in a more sensible location (appearing next to related material) and note too
