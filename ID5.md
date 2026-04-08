@@ -193,8 +193,15 @@ https://github.com/user-attachments/assets/c2284649-d534-4f84-bfeb-fe3a4bee37b7
 Reason for not being included: 8 components were implemented and a handful of asset changes were made in the process of completion. The team was not able to review all due to other academic responsibilities as the end of the semester approaches.
 
 ## Occipital Lobe Minigame
+<img width="1169" height="663" alt="Screenshot 2026-04-07 141643" src="https://github.com/user-attachments/assets/6fa106bc-5701-4291-970f-b8c66090105d" />
 
-$${\color{red}TODO}$$
+The Occipital Lobe game is almost completely finished in implementation, but remains lacking in visual polish. We determined that it would be best to complete the logic, as visuals can be changed later easily with a bit of work in the Unity editor and 3d modelling or assets. 
+From previous IDs, the user can start a level, move the blocks, place them in the guess box, and submit them. 
+
+This ID, a level system, scoring, and a tutorial template was added. At the main start, there are now two objects to grab. One starts the tutorial, and the other the main game. A player in the tutorial must grab a similar block again to leave. Once the player beats a level, they see their scores and must grab an item to confirm moving to the next level. 
+
+The implementation allows for easy additions of new levels and more items per level to make it easy to change with feedback that comes once the product is being used.
+
 
 
 ## Player Teleportation
