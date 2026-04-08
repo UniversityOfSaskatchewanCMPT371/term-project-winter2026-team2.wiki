@@ -145,6 +145,9 @@ conditions.
 
 $${\color{red}TODO}$$
 
+# UI Flow Diagram
+<img width="795" height="976" alt="VRGameUIFlow" src="https://github.com/user-attachments/assets/02182705-376a-4f1b-9748-43f031b2a653" />
+
 ## Hand-Off Work Left
 
 $${\color{red}TODO}$$
