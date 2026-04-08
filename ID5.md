@@ -108,11 +108,10 @@ $${\color{red}TODO}$$
 
 ### Property Based Testing
 
+This ID we extended our property test usage, with more FsCheck appearing. This
+is from John's PR #238.
+
 <img width="338" height="468" alt="image" src="https://github.com/user-attachments/assets/3f51ff25-8bcf-497a-a312-1fd6c93d0c33" />
-
-
-$${\color{red}TODO}$$
-Discuss the property based tests we added
 
 ### System Tests
 
