@@ -56,6 +56,8 @@ listed **_italicized_** beneath the accountable individual.
 
 ## Buddy Programming Pairs
 
+$${\color{red}TODO}$$
+
 Dev - Test
 
 - Antoinette ⇄ Charles
@@ -86,31 +88,53 @@ $${\color{red}TODO}$$
 
 **Knowledge Sharing Docs** $${\color{red}TODO}$$
 
-# Testing
+# Quality Assurance
+
+#### Test Matrix
+
+$${\color{red}TODO}$$
+pdf goes here
+
+#### Test Results
+
+$${\color{red}TODO}$$
+pdf goes here
+
+#### Test Strategy
+
+$${\color{red}TODO}$$
+pdf goes here <br>
+_(unchanged)_
 
 ## Manual Testing
 
 $${\color{red}TODO}$$
 
-## Property Based Testing
+## Automated Testing
+
+### Property Based Testing
 
 $${\color{red}TODO}$$
+Discuss the property based tests we added
 
-## System Tests
-
-$${\color{red}TODO}$$
-
-## Test Matrix
+### System Tests
 
 $${\color{red}TODO}$$
+Discuss the progress on automated system tests we made
 
-## Test Results
+## Specifications
+
+### Formal Method Level
 
 $${\color{red}TODO}$$
+Discuss the additional formal specs we added
 
-### Test Strategy
+### Informal Method Level
 
-$${\color{red}TODO}$$
+All methods merged into the repo continue to be accompanied by pre/post
+conditions.
+
+### Class level
 
 # State of the system
 
