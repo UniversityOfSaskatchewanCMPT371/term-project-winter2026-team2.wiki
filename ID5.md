@@ -61,7 +61,11 @@ listed **_italicized_** beneath the accountable individual.
 
 ### Activity Log
 
-$${\color{red}TODO}$$
+[ID5 Activity Log.pdf](https://github.com/user-attachments/files/26559028/ID5.Activity.Log.pdf)
+
+[Overall Project Activity Log.pdf](https://github.com/user-attachments/files/26559034/Overall.Project.Activity.Log.pdf)
+
+
 
 ### Meeting Log
 
