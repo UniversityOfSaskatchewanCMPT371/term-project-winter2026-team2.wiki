@@ -276,15 +276,7 @@ This deliverable, we had set up and planned to do planning poker but instead had
 
 Our top 10 risk doc
 
-$${\color{red}TODO}$$
-
-### Risks Realized
-
-$${\color{red}TODO}$$
-
-### Risks Mitigated
-
-$${\color{red}TODO}$$
+[ID5 Risk Doc.pdf](https://github.com/user-attachments/files/26559477/ID5.Risk.Doc.pdf)
 
 # CI/CD
 
