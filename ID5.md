@@ -307,13 +307,8 @@ $${\color{red}TODO}$$
 
 # Guide for Professor Osgood + Lauresa to Our PRs
 
-This section suggests how to review our PRs for the most user comfort. This PDF
-briefly describes all the PRs from this ID, so that you can choose the ones
-that will give the most value when reading.
+This section suggests how to review our PRs for the most user comfort.
 
-$${\color{red}TODO}$$
-
-It also has 3 suggested PRs that we think are worth your time to review our process (the below mentioned URL filter is applied in the hyperlink) $${\color{red}TODO}$$ [#173](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/173/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll), [#185](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/185/changes), and [#183](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team2/pull/183/changes?file-filters%5B%5D=.cs&file-filters%5B%5D=.feature&file-filters%5B%5D=.md&file-filters%5B%5D=No+extension&file-filters%5B%5D=.asmdef&file-filters%5B%5D=.dll).
 The following is copy-able and you should attach it at the end of the PR URL
 in your browser to add these filters (GitHub does not support us writing
 custom default filters for the repo) The reason why you should add these
