@@ -1,8 +1,3 @@
-_**"incremental deliverable 5 is similar to that for incremental deliverables
-2-4 in contents, except that no summary of work to be accomplished prior to the
-next milestone is included. Incremental deliverable 5 should, however, include
-detailed discussion of the lessons learned from the project."**_
-
 # Accountable Roles and Responsibilities
 
 For the accountable positions (Project Manager, Build Master, Risk Manager,
