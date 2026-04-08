@@ -61,10 +61,7 @@ listed **_italicized_** beneath the accountable individual.
 
 ### Activity Log
 
-[ID5 Activity Log.pdf](https://github.com/user-attachments/files/26558984/ID5.Activity.Log.pdf)
-
-[Overall Project Activity Log.pdf](https://github.com/user-attachments/files/26558980/Overall.Project.Activity.Log.pdf)
-
+$${\color{red}TODO}$$
 
 ### Meeting Log
 
@@ -84,8 +81,9 @@ $${\color{red}TODO}$$
 
 #### Test Matrix
 
-$${\color{red}TODO}$$
-pdf goes here
+
+[VR_Brain_Game_Test_Matrix.xlsx](https://github.com/user-attachments/files/26558986/VR_Brain_Game_Test_Matrix.xlsx)
+
 
 #### Test Results
 
