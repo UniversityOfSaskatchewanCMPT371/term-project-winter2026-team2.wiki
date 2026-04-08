@@ -126,6 +126,9 @@ Discuss the progress on automated system tests we made
 
 ### Formal Method Level
 
+<img width="631" height="462" alt="image" src="https://github.com/user-attachments/assets/9d122871-61a1-4323-8962-77ca9498c585" />
+
+
 $${\color{red}TODO}$$
 Discuss the additional formal specs we added
 
