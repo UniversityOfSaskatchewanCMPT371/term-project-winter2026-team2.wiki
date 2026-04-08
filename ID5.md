@@ -273,6 +273,28 @@ $${\color{red}TODO}$$
 
 # CI/CD
 
+The runner is versioned in the repo per GitHub standards​
+
+It runs tests on each PR before merging​
+
+All of our​
+
+- Unit tests​
+- Integration tests​
+- System tests​
+- Property tests​
+
+Run through the same tooling​
+
+(very extendable, property based testing added with just some
+import lines, no changes needed to the runner on GitHub)​
+
+Smoke tests are ALL the tests (not too expensive yet)​
+
+Linting / style checks proposed – not implemented​
+
+​
+
 $${\color{red}TODO}$$
 
 # Backlog Grooming
