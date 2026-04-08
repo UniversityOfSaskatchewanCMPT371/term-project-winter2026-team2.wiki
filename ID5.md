@@ -254,7 +254,7 @@ Teleportation logic is something that brought our team through a journey of lear
 # Planning Poker
 
 
-The team has continued the method of using an excel sheet that covered the members answers. We again randomly distributed numbers to the members to use as their column. This helps for time and overall ease of use. This has proven to be an extremely effective way of doing planning poker for free in a group setting such as ours. We used fibonacci numbers.
+The team has continued the method of using an excel sheet that covered the members answers. We again randomly distributed numbers to the members to use as their column. This helps for time and overall ease of use. This has proven to be an extremely effective way of doing planning poker for free in a group setting such as ours.
 
 This deliverable, we had set up and planned to do planning poker but instead had used that time to have a stakeholder meeting and present our entire project to them. We had gone through our remaining tasks with them, and we discussed what they find are priorities for the remaining tasks and gave some insight on what to add or not worry about adding. We found this was an extremely beneficial use of time as direct planning with the stakeholder in person is important and effective, especially given the limited remaining time in the project. 
 
