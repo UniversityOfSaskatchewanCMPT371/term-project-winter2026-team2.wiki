@@ -140,23 +140,28 @@ conditions.
 
 $${\color{red}TODO}$$
 
-# Carryover Work to be handed off to the stakeholders
+## Hand-Off Work Left
 
 $${\color{red}TODO}$$
 
-# Frontal Lobe Logic Minigame
+## Frontal Lobe Logic Minigame
 
 $${\color{red}TODO}$$
 
-# Parietal Lobe Minigame
+## Parietal Lobe Minigame
 
-A floating bubble containing a 3D model of the parietal lobe added. Tooltips are applied for some small educational (UI) content delivery. On object hover, the name of the lobe is displayed in front of the player.
+A floating bubble containing a 3D model of the parietal lobe added. Tooltips are
+applied for some small educational (UI) content delivery. On object hover, the
+name of the lobe is displayed in front of the player.
 
 https://github.com/user-attachments/assets/8ee7ba10-a331-4245-bf0f-b038aa28f91d
 
 Two components:
 
-- A BlockSpawner MVC component that spawns block prefabs on a designated area in the Parietal Lobe scene. It cycles through a list of fours block prefabs (in sequence), destroying the previously spawned block before instantiating the next one.
+- A BlockSpawner MVC component that spawns block prefabs on a designated area in
+  the Parietal Lobe scene. It cycles through a list of fours block prefabs (in
+  sequence), destroying the previously spawned block before instantiating the next
+  one.
 - A SpawnButton VC (no model) component that calls on BlockSpawner events to spawn/instantiate block prefabs on button press.
 
 https://github.com/user-attachments/assets/93028f28-86a4-4119-8753-04a527deca25
@@ -173,23 +178,20 @@ https://github.com/user-attachments/assets/c2284649-d534-4f84-bfeb-fe3a4bee37b7
 
 Reason for not being included: 8 components were implemented and a handful of asset changes were made in the process of completion. The team was not able to review all due to other academic responsibilities as the end of the semester approaches.
 
-# Occipital Lobe Minigame
+## Occipital Lobe Minigame
 
 $${\color{red}TODO}$$
 
-# Informational Tooltips
+## Informational Tooltips
 
 glerp about addition of indigenous language being able to be added here with consultation of Whitecap $${\color{red}TODO}$$
 
-# Player Teleportation (doors + rig persistence + lobe rooms)
+## Player Teleportation
 
 $${\color{red}TODO}$$
+Discuss (doors + rig persistence + lobe rooms)
 
-# Buildable Project
-
-$${\color{red}TODO}$$
-
-# Formal Specification
+## Project Builds
 
 $${\color{red}TODO}$$
 
