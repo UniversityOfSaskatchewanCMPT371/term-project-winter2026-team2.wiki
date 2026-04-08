@@ -189,9 +189,6 @@ Reason for not being included: 8 components were implemented and a handful of as
 
 $${\color{red}TODO}$$
 
-## Informational Tooltips
-
-glerp about addition of indigenous language being able to be added here with consultation of Whitecap $${\color{red}TODO}$$
 
 ## Player Teleportation
 
