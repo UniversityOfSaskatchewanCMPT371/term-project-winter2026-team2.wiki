@@ -147,6 +147,7 @@ $${\color{red}TODO}$$
 ## Frontal Lobe Logic Minigame
 
 <img width="520" height="229" alt="Picture1" src="https://github.com/user-attachments/assets/058be8df-5588-48b4-8fc6-9f00565c4791" />
+
 The Frontal Lobe’s logic minigame is 98% complete and able to be extended however needed. There are currently 6 puzzles implemented, along with a short tutorial text. Due to time constraints, only the right hand’s controller functions with the game. Implementing a dual-hand setup should be easy, as some code artifacts for this functionality are present in the code.
 
 ## Parietal Lobe Minigame
