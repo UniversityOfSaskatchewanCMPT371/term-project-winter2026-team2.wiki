@@ -107,7 +107,8 @@ _(unchanged)_
 
 ## Manual Testing
 
-$${\color{red}TODO}$$
+[VR manual testing.pdf](https://github.com/user-attachments/files/26558357/VR.manual.testing.pdf)
+
 
 ## Automated Testing
 
@@ -144,9 +145,6 @@ conditions.
 # State of the system
 
 $${\color{red}TODO}$$
-
-# UI Flow Diagram
-<img width="795" height="976" alt="VRGameUIFlow" src="https://github.com/user-attachments/assets/02182705-376a-4f1b-9748-43f031b2a653" />
 
 ## Hand-Off Work Left
 
