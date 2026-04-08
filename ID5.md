@@ -126,11 +126,12 @@ Discuss the progress on automated system tests we made
 
 ### Formal Method Level
 
+We use the .NET contracts for our formal specifications.
+
 <img width="631" height="462" alt="image" src="https://github.com/user-attachments/assets/9d122871-61a1-4323-8962-77ca9498c585" />
 
-
-$${\color{red}TODO}$$
-Discuss the additional formal specs we added
+We did not add any since ID4, but we have 3 classes across a component fully
+covered.
 
 ### Informal Method Level
 
