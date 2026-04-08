@@ -263,7 +263,8 @@ This deliverable, we had set up and planned to do planning poker but instead had
 
 # Inspections and Peer Reviews
 
-$${\color{red}TODO}$$
+[ID5_Inspections.pdf](https://github.com/user-attachments/files/26559090/ID5_Inspections.pdf)
+
 
 # Risk Document
 
