@@ -206,7 +206,7 @@ changes despite having one on each scene, keeping XR controls consistent.
 
 ## Project Builds
 
-$${\color{red}TODO}$$
+We have our final APK in the root folder of our Main branch. This includes the game and all features that we've worked on this semester.
 
 # Communication with Stakeholder
 
