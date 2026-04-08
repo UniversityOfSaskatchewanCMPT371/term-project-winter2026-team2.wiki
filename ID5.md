@@ -146,7 +146,11 @@ conditions.
 
 # State of the system
 
-$${\color{red}TODO}$$
+Final Scene is Added
+
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6211573f-0c12-45bc-8928-52f4437fd1e7" />
+
+Now all portals are properly represented by their respective brain rooms.
 
 ## Hand-Off Work Left
 
