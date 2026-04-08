@@ -69,8 +69,6 @@ listed **_italicized_** beneath the accountable individual.
 
 [ID5 - AI Log.pdf](https://github.com/user-attachments/files/26558207/ID5.-.AI.Log.pdf)
 
-$${\color{red}TODO}$$[text](url)
-![alt](url)
 ### Activity Log
 
 $${\color{red}TODO}$$
