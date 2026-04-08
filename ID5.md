@@ -81,6 +81,8 @@ $${\color{red}TODO}$$
 [ID5 Addressed Feedback From Osgood.pdf](https://github.com/user-attachments/files/26557568/ID5.Addressed.Feedback.From.Osgood.pdf)
 
 ### Knowledge Sharing Docs
+Updated:
+[ToolTips_Tutorial.pdf](https://github.com/user-attachments/files/26557922/How.to.Use.ToolTips.pdf)
 
 $${\color{red}TODO}$$
 
