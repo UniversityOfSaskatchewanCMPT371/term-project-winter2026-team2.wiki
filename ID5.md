@@ -108,6 +108,9 @@ $${\color{red}TODO}$$
 
 ### Property Based Testing
 
+<img width="338" height="468" alt="image" src="https://github.com/user-attachments/assets/3f51ff25-8bcf-497a-a312-1fd6c93d0c33" />
+
+
 $${\color{red}TODO}$$
 Discuss the property based tests we added
 
