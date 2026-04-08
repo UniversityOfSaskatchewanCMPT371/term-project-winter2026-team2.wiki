@@ -301,11 +301,8 @@ Linting / style checks proposed – not implemented​
 
 # Backlog Grooming
 
-$${\color{red}TODO}$$
+Our meeting with the stakeholders acted as a sort of backlog grooming meeting as our team had gone through our requirements to ensure we had met them, and we had refined issues that were to be done at a later time after consulting with Whitecap. Functional requirement FR-011 is one that will be consulted with Whitecap on using the correct words. Functional requirement Fr-009 was also prioritized and something that was easily included. It was decided with the stakeholder that we needed to use open source free audio and was to be background ambiance music.
 
-# Requirements
-
-$${\color{red}TODO}$$
 
 # Guide for Professor Osgood + Lauresa to Our PRs
 
@@ -332,6 +329,10 @@ Have (in addition to the usual `../changes`) the following
 
 at the end of the URL (so that you only see one file at a time). Copy and
 paste the filter line IMMEDIATELY before the `#diff` and after `changes`.
+
+# Requirements
+
+$${\color{red}TODO}$$
 
 ## Functional Requirements
 
