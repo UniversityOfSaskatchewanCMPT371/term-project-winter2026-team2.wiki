@@ -192,6 +192,10 @@ $${\color{red}TODO}$$
 
 
 ## Player Teleportation
+Players are able to walk through portals and teleport to the designated scenes they're
+connected to. The rig that the player controls stays persistent via DontDestroyOnLoad()
+from PlayerService component. This keeps the rig persistent and singleton across scene
+changes despite having one on each scene, keeping XR controls consistent.
 
 $${\color{red}TODO}$$
 Discuss (doors + rig persistence + lobe rooms)
