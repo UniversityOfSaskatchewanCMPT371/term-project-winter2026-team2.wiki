@@ -333,9 +333,9 @@ $${\color{red}TODO}$$
 
 ## Functional Requirements
 
-|        |                                                                                                                                                                                                                          |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             |
+|        |         |                                                                                                                                                                                                                   |
+| ------ | ---------------------------------------------------------------------------------------------------------- | ------------------------- |
+| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             | Complete |
 | FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                                           |
 | FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        |
 | FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          |
