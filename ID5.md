@@ -107,7 +107,7 @@ _(unchanged)_
 
 ## Manual Testing
 
-[VR manual testing.pdf](https://github.com/user-attachments/files/26558357/VR.manual.testing.pdf)
+[VR manual testing.pdf](https://github.com/user-attachments/files/26558439/VR.manual.testing.pdf)
 
 
 ## Automated Testing
