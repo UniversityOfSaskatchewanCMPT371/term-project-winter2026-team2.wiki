@@ -121,8 +121,7 @@ is from John's PR #238.
 
 ### System Tests
 
-$${\color{red}TODO}$$
-Discuss the progress on automated system tests we made
+More research was done in regards to automated system testing, but still no viable options were found. We stuck with our plan of using Unity's PlayMode Tests to simulate the user performing multiple actions within the game. These tests run automatically with the rest of our automated tests.
 
 ## Specifications
 
