@@ -61,9 +61,6 @@ listed **_italicized_** beneath the accountable individual.
 
 ### Activity Log
 
-[ID5 Activity Log.pdf](https://github.com/user-attachments/files/26558964/ID5.Activity.Log.pdf)
-
-
 $${\color{red}TODO}$$
 
 ### Meeting Log
@@ -89,8 +86,8 @@ pdf goes here
 
 #### Test Results
 
-$${\color{red}TODO}$$
-pdf goes here
+[test_output.xlsx](https://github.com/user-attachments/files/26558963/test_output.xlsx)
+
 
 #### Test Strategy
 
