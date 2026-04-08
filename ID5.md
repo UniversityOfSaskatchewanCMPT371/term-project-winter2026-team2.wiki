@@ -124,8 +124,11 @@ is from John's PR #238.
 More research was done in regards to automated system testing, but still no viable options were found. We stuck with our plan of using Unity's PlayMode Tests to simulate the user performing multiple actions within the game. These tests run automatically with the rest of our automated tests.
 
 For ID5, we have created a system test for part of Block Builder Minigame components. Particularly the SpawnButton and BlockSpawner component interaction. The way this works is by creating a fake interactor to simulate an XR controller.
+
 <img width="407" height="147" alt="Screenshot 2026-04-07 223703" src="https://github.com/user-attachments/assets/e41c00a6-3b15-40af-a0d4-3f24cf760061" />
+
 To emulate a button click by the controller, we pass in an argument with the interactable and interactor manually. This triggers any methods listening to selectEntered event, which the SpawnButton component is subscribed to.
+
 <img width="395" height="261" alt="Screenshot 2026-04-07 223618" src="https://github.com/user-attachments/assets/723cbf59-e307-421f-9ec4-9c888914ad3f" />
 
 ## Specifications
