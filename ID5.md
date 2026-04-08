@@ -334,8 +334,6 @@ paste the filter line IMMEDIATELY before the `#diff` and after `changes`.
 
 # Requirements
 
-$${\color{red}TODO}$$
-
 ## Functional Requirements
 
 |        |                                                                                                                                                                                                                          |                                                                                                                         |
