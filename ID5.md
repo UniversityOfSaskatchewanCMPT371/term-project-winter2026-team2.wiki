@@ -11,6 +11,7 @@ that the order of appearance is the same for each.
 $${\color{red}TODO}$$
 
 - [ID5 Meeting Log.pdf](https://github.com/user-attachments/files/26552304/ID5.Meeting.Log.pdf)
+- [ID5 - AI Log.pdf](https://github.com/user-attachments/files/26558207/ID5.-.AI.Log.pdf)
 
 # Accountable Roles and Responsibilities
 
@@ -66,8 +67,10 @@ listed **_italicized_** beneath the accountable individual.
 
 ### AI Use Log
 
-$${\color{red}TODO}$$
+[ID5 - AI Log.pdf](https://github.com/user-attachments/files/26558207/ID5.-.AI.Log.pdf)
 
+$${\color{red}TODO}$$[text](url)
+![alt](url)
 ### Activity Log
 
 $${\color{red}TODO}$$
