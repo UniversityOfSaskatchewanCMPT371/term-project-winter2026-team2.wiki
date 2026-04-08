@@ -283,7 +283,7 @@ $${\color{red}TODO}$$
 
 $${\color{red}TODO}$$
 
-# Guide for Professor Osgood + Lauressa to Our PRs
+# Guide for Professor Osgood + Lauresa to Our PRs
 
 This section suggests how to review our PRs for the most user comfort. This PDF
 briefly describes all the PRs from this ID, so that you can choose the ones
