@@ -78,9 +78,8 @@ $${\color{red}TODO}$$
 
 ### Other Logs
 
-**Addressed Osgood Concerns**
+**Addressed Osgood Concerns** <br>
 [ID5 Addressed Feedback From Osgood.pdf](https://github.com/user-attachments/files/26557568/ID5.Addressed.Feedback.From.Osgood.pdf)
-
 
 **Knowledge Sharing Docs** $${\color{red}TODO}$$
 
