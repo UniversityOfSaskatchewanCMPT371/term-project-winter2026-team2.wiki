@@ -235,23 +235,17 @@ We ran our stakeholder meeting as a Bug Party as well where we first walked the 
 
 # ID4 Retrospective
 
-$${\color{red}TODO}$$
-
 ### What went well?
-
-$${\color{red}TODO}$$
+The team did a great job by having strong initiative and self governance and the understanding of the project as a whole. Individuals required a lot less help with swapping roles and responsibilities, and knowing what to do. This helped with task paralysis and motivation. It seemed the more members understood, the more the members were likely to contribute more. As well, our members continued to do a great job with communication, meeting, being transparent with personal planning and availability, and attending classes, tutorials, and meetings consistently. Also having a manual test team was extremely beneficial. The team managed to find a lot of bugs and issues that are needing to be figured out for ID5. 
 
 ### What went less well?
-
-$${\color{red}TODO}$$
+Our project scope is quite large, and caused our members to overspend their time and efforts trying to meet requirements that are quite large for this semester. We had to do some backlog grooming for ID4 which is necessary and for par in these projects, but is a sign of over scoping. Though better, there was still an influx of contribution, some members are still not putting enough effort and time in to the project though making improvements from the previous ID. We also did not have enough members logging their AI usage, and not enough members reviewing the AI log. Lastly, mid/late semester burnout has caused motivation to slow which is something that will need to be corrected going in ID5.
 
 ### What do we want to try next?
-
-$${\color{red}TODO}$$
+We would like to try having more than 5 different members review an AI log submission. This is as per request and also believe more eyes on the AI document is beneficial and will mitigate potential AI usage risks and academic integrity. We would also like to try having a wider variety of members reviewing PR's. This will mitigate burnout and diversify eyes and people reviewing it. This would be beneficial to both the team, and to each member to gain more skills and confidence reviewing code and pull requests.
 
 ### What puzzles us?
-
-$${\color{red}TODO}$$
+Teleportation logic is something that brought our team through a journey of learning and tears. Figuring out the specifics and proper logic and physics of it was probably most puzzling as there were sometimes inconsistent issues such as the height of the teleporter being to high and falling endlessly. As well, making smaller, more manageable PR's is something that was giving us some grief but the clever idea of separating assets making the files changed and total changes to be much more manageable and likely that reviewers are actually fully reviewing the entire PR.
 
 # Planning Poker
 
