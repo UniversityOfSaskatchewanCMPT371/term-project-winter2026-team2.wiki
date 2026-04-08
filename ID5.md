@@ -76,12 +76,13 @@ $${\color{red}TODO}$$
 
 [ID5 Meeting Log.pdf](https://github.com/user-attachments/files/26552304/ID5.Meeting.Log.pdf)
 
-### Other Logs
+### Addressed Osgood Concerns
 
-**Addressed Osgood Concerns** <br>
 [ID5 Addressed Feedback From Osgood.pdf](https://github.com/user-attachments/files/26557568/ID5.Addressed.Feedback.From.Osgood.pdf)
 
-**Knowledge Sharing Docs** $${\color{red}TODO}$$
+### Knowledge Sharing Docs
+
+$${\color{red}TODO}$$
 
 # Quality Assurance
 
@@ -334,34 +335,32 @@ $${\color{red}TODO}$$
 
 ## Functional Requirements
 
-|        |      |                                                                                                                                                                                                                    |
-| ------ | --------------------------------------------------------------------------------------------------------------- |------------------------|
-| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                         | Completed |
-| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about | Completed |
-| FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game | Completed |
-| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give | Completed |
-| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                                | Completed |
-| FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore | Completed |
-| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        | Completed |
-| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         | Completed |
+|        |                                                                                                                                                                                                                          |                                                                                                                         |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| FR-005 | As a portal, when the player interacts with me, I want transport the player to another scene                                                                                                                             | Completed                                                                                                               |
+| FR-001 | As a 14–18-year-old user, I should be able to interact and explore a physical brain that is appropriate to my age so that I can gain positive benefit by visually interacting with components I am learning about        | Completed                                                                                                               |
+| FR-002 | As a 14–18-year-old user, I should be able to learn something that either I don’t know already or isn’t too complex for my age so that I can benefit academically from the game                                          | Completed                                                                                                               |
+| FR-003 | As a user, I should be able to physically interact with the VR Brain world beyond using non-VR controllers so that the game differentiates itself and leverages the advantage VR operations can give                     | Completed                                                                                                               |
+| FR-009 | As a user, I want audio feedback when interacting with the objects inside the game so it's more immersive                                                                                                                | Completed                                                                                                               |
+| FR-004 | As a user playing the game, I want to be able to have a main hub that I can see the brain in and navigate to any part I want so I don’t have to go through obstacles to navigate to parts of the brain I want to explore | Completed                                                                                                               |
+| FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        | Completed                                                                                                               |
+| FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         | Completed                                                                                                               |
 | FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                                           | ToolTips are set up and can have proper Indigenous language included after stakeholder consults with Whitecap next week |
-| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits   | Not needed as there is no wait time |
-| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        | To be completed at a future time |
-
+| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits                                                                         | Not needed as there is no wait time                                                                                     |
+| FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        | To be completed at a future time                                                                                        |
 
 ## Non – Functional
 
-|         |                                                                      |           |
-| ------- | -------------------------------------------------------------------- | --------- |
-| NFR-001 | The game must run natively (no tethered setup to another computer)   | Completed |
-| NFR-010 | UI displays must be readable within 1m distance                      | Completed |
+|         |                                                                      |                       |
+| ------- | -------------------------------------------------------------------- | --------------------- |
+| NFR-001 | The game must run natively (no tethered setup to another computer)   | Completed             |
+| NFR-010 | UI displays must be readable within 1m distance                      | Completed             |
 | NFR-004 | Game load within 5 seconds – no noticeable loadings                  | Completed once in APK |
-| NFR-008 | Minigame resets after player exits scene                             | Completed |
-| NFR-009 | Minigame should be continuous when steps away from it temporarily    | Completed |
-| NFR-002 | The maximum storage space for this game (TBD)                        | Undecided |
-| NFR-011 | System is constructed in a way that makes it cohesive and extendible | Completed |
-| NFR-003 | The game must deliver Educational Content                            | Completed |
-| NFR-005 | Less than 5 second animation in between scene transitions            | Not Needed |
-| NFR-006 | There must be accessibility for motion sickness                      | Completed |
-| NFR-007 | Minigame duration must not take longer than 5 mins                   | Completed |
-
+| NFR-008 | Minigame resets after player exits scene                             | Completed             |
+| NFR-009 | Minigame should be continuous when steps away from it temporarily    | Completed             |
+| NFR-002 | The maximum storage space for this game (TBD)                        | Undecided             |
+| NFR-011 | System is constructed in a way that makes it cohesive and extendible | Completed             |
+| NFR-003 | The game must deliver Educational Content                            | Completed             |
+| NFR-005 | Less than 5 second animation in between scene transitions            | Not Needed            |
+| NFR-006 | There must be accessibility for motion sickness                      | Completed             |
+| NFR-007 | Minigame duration must not take longer than 5 mins                   | Completed             |
