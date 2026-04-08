@@ -96,8 +96,7 @@ $${\color{red}TODO}$$
 
 #### Test Strategy
 
-$${\color{red}TODO}$$
-pdf goes here <br>
+[ID4.Test.Strategy.pdf](https://github.com/user-attachments/files/26559073/ID4.Test.Strategy.pdf) <br>
 _(unchanged)_
 
 ## Manual Testing
