@@ -107,7 +107,7 @@ _(unchanged)_
 
 ## Manual Testing
 
-[VR manual testing.pdf](https://github.com/user-attachments/files/26558357/VR.manual.testing.pdf)
+[VR manual testing.pdf](https://github.com/user-attachments/files/26558439/VR.manual.testing.pdf)
 
 
 ## Automated Testing
@@ -195,9 +195,6 @@ Players are able to walk through portals and teleport to the designated scenes t
 connected to. The rig that the player controls stays persistent via DontDestroyOnLoad()
 from PlayerService component. This keeps the rig persistent and singleton across scene
 changes despite having one on each scene, keeping XR controls consistent.
-
-$${\color{red}TODO}$$
-Discuss (doors + rig persistence + lobe rooms)
 
 ## Project Builds
 
