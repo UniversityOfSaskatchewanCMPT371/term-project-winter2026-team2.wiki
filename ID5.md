@@ -344,7 +344,7 @@ $${\color{red}TODO}$$
 | FR-008 | As a scene, I want the user to be able to retain immersion while playing the game by not allowing clipping through walls, minigames, objects, etc                                                                        | Completed |
 | FR-006 | As a user, I want colours and theming to enhance memory to recollect information about the brain                                                                                                                         | Completed |
 | FR-011 | As an Indigenous persons, I want to feel included and have my language displayed in the ToolTips so I can learn in my language                                                                                           | ToolTips are set up and can have proper Indigenous language included after stakeholder consults with Whitecap next week |
-| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits   | To be completed at a future time |
+| FR-010 | As a user, I want fun facts about parts of the brain during scene transitions so that the wait time is not boring and I’m learning quick tidbits   | Not needed as there is no wait time |
 | FR-007 | As a user, I want to have the brain incorporated into every room to instantly go to the ‘central hub’ such that other games are easily accessible                                                                        | To be completed at a future time |
 
 
