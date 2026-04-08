@@ -56,17 +56,11 @@ listed **_italicized_** beneath the accountable individual.
 
 ## Buddy Programming Pairs
 
-$${\color{red}TODO}$$
-
-Dev - Test
-
 - Antoinette ⇄ Charles
-- ⇄
-- ⇄
-- ⇄
-- ⇄
-- ⇄
-- ⇄
+- Logan F ⇄ John, Derek
+- Leif ⇄ Connor
+- Anish ⇄ Joseph
+- Reynan Jr ⇄ Purity
 
 # Group Logs
 
