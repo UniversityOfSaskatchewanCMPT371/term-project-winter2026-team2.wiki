@@ -197,9 +197,6 @@ connected to. The rig that the player controls stays persistent via DontDestroyO
 from PlayerService component. This keeps the rig persistent and singleton across scene
 changes despite having one on each scene, keeping XR controls consistent.
 
-$${\color{red}TODO}$$
-Discuss (doors + rig persistence + lobe rooms)
-
 ## Project Builds
 
 $${\color{red}TODO}$$
