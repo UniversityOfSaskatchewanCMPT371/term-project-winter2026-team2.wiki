@@ -154,7 +154,8 @@ Now all portals are properly represented by their respective brain rooms.
 
 ## Hand-Off Work Left
 
-$${\color{red}TODO}$$
+[Stakeholder Handoff.pdf](https://github.com/user-attachments/files/26559888/Stakeholder.Handoff.pdf)
+
 
 ## Frontal Lobe Logic Minigame
 
