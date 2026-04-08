@@ -146,15 +146,15 @@ conditions.
 
 # State of the system
 
+## Hand-Off Work Left
+
+[Stakeholder Handoff.pdf](https://github.com/user-attachments/files/26559888/Stakeholder.Handoff.pdf)
+
 Final Scene is Added
 
 <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/6211573f-0c12-45bc-8928-52f4437fd1e7" />
 
 Now all portals are properly represented by their respective brain rooms.
-
-## Hand-Off Work Left
-
-[Stakeholder Handoff.pdf](https://github.com/user-attachments/files/26559888/Stakeholder.Handoff.pdf)
 
 
 ## Frontal Lobe Logic Minigame
