@@ -79,7 +79,6 @@ listed **_italicized_** beneath the accountable individual.
 Updated:
 [ToolTips_Tutorial.pdf](https://github.com/user-attachments/files/26557922/How.to.Use.ToolTips.pdf)
 
-$${\color{red}TODO}$$
 
 # Quality Assurance
 
